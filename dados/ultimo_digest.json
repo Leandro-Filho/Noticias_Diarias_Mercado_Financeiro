@@ -1,223 +1,200 @@
 {
-  "gerado_em": "2026-11-29T11:19:12.912070+00:00",
+  "gerado_em": "2026-11-30T11:19:02.672179+00:00",
   "itens": [
     {
-      "title": "Petrobras (PETR4) e as ações favoritas para iniciar a semana; confira as recomendações",
+      "title": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda(30)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/petrobras-petr4-e-as-acoes-favoritas-para-iniciar-a-semana-confira-as-recomendacoes-jcav/",
+      "link": "https://www.moneytimes.com.br/mercado-segue-de-olho-em-anuncios-do-governo-enquanto-exterior-se-recupera-ibovespa-em-dolar-cai-nesta-segunda-feira-30-rens/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "Apesar de uma forte correção de 20% em novembro, a Petrobras segue entre as ações mais recomendadas por analistas para a próxima semana, empatada com Itaú e Axia, devido à expectativa de alto retorno em dividendos.",
-      "mecanismo": "A queda de 17% no preço do petróleo Brent e as preocupações com o novo plano de negócios de US$ 122 bilhões pressionaram o valor de mercado da estatal, mas a tese de investimento se sustenta na expectativa de um dividend yield de 10%, o que atrai investidores focados em renda passiva mesmo com a volatilidade recente.",
-      "implicacao": "Com a Selic projetada em 13,75% no fim do ano, o setor de energia tende a manter apelo para carteiras de curto prazo, já que a alta taxa de juros torna o dividendo de 10% competitivo frente a outras classes de ativos de renda fixa.",
-      "risco": "A execução do plano de investimentos de US$ 122 bilhões pode comprometer a geração de caixa e a sustentabilidade dos dividendos, invalidando a tese de compra se o fluxo de caixa livre cair abaixo do esperado.",
-      "proximo_evento": "Acompanhar a reação do mercado ao novo plano de negócios 2027-2031 e possíveis ajustes na política de dividendos da companhia nas próximas semanas.",
+      "resumo": "O mercado brasileiro opera com cautela após a nomeação de Luiz Carlos Trabuco para a Fazenda, enquanto o dólar acumula forte queda semanal e o Ibovespa corrige levemente após um rali recente.",
+      "mecanismo": "A escolha de um nome técnico para a Fazenda reduz a incerteza fiscal, o que, somado à recuperação global dos ativos de risco, atrai fluxo estrangeiro para o Brasil; isso pressiona o câmbio para baixo (dólar a R$ 5,5156) e sustenta a valorização das ações locais, apesar da realização de lucros pontual no Ibovespa.",
+      "implicacao": "Com a melhora no sentimento de risco e a queda do dólar, o setor de exportadoras e empresas com passivos em moeda estrangeira tende a se beneficiar, já que a desvalorização do real aumenta a competitividade dos preços no exterior e reduz o custo da dívida em dólar.",
+      "risco": "Um resultado fiscal primário de outubro pior que o esperado ou uma deterioração na trajetória da dívida/PIB pode reverter a confiança no novo comando da Fazenda, provocando uma reversão brusca no fluxo de capitais e alta do dólar.",
+      "proximo_evento": "Divulgação do resultado fiscal do setor público e da relação dívida/PIB de outubro, agendada para as 8h30 de hoje.",
       "key_numbers": [
-        "Queda em novembro: 20%",
-        "Queda do Brent: 17%",
-        "Plano de negócios: US$ 122 bilhões",
-        "Dividend yield esperado: 10%"
+        "Dólar à vista: R$ 5,5156",
+        "Ibovespa: 176.573,35 pontos",
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.1505%"
       ],
-      "sentiment": "neutral"
+      "sentiment": "up"
     },
     {
-      "title": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
+      "title": "Tempo real: Ibovespa acompanha Boletim Focus e Caged; veja os destaques desta segunda-feira (30)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
+      "link": "https://www.moneytimes.com.br/tempo-real-30-11-2026-davs/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "A indicação de Luiz Carlos Trabuco para a Fazenda e a inflação abaixo do esperado impulsionaram o Ibovespa em 6,1% e provocaram a maior queda semanal do dólar desde 2008.",
-      "mecanismo": "A percepção de maior responsabilidade fiscal com a nova liderança econômica, somada ao IPCA-15 de 0,22% (abaixo do consenso de 0,36%), reduziu o prêmio de risco soberano e os juros futuros, o que fortaleceu o real frente ao dólar e elevou o múltiplo de valuation das ações domésticas.",
-      "implicacao": "Com a queda dos juros futuros e a valorização do real, setores sensíveis ao custo de capital, como locadoras, construtoras e varejo, tendem a se beneficiar, pois a redução do custo de crédito melhora a margem e a demanda por bens duráveis.",
-      "risco": "A tese de recuperação fiscal pode ser invalidada se o novo ministro não conseguir apresentar um plano de ajuste crível rapidamente, ou se a escalada geopolítica no Oriente Médio elevar o petróleo e reavivar a inflação global.",
-      "proximo_evento": "Divulgação do IPCA oficial de novembro e a primeira reunião do Copom sob a nova gestão econômica para definir a trajetória da Selic.",
+      "resumo": "O mercado brasileiro reage positivamente à nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda em 2027, enquanto o Ibovespa acompanha a divulgação do Boletim Focus e indicadores fiscais de outubro.",
+      "mecanismo": "A escolha de um nome com histórico de gestão técnica e conservadora para a Fazenda tende a reduzir a prêmio de risco soberano e a incerteza sobre a trajetória fiscal, o que, somado às projeções do Focus de inflação (IPCA) em 5,15% e Selic em 13,75%, sugere que o mercado está precificando uma estabilização gradual da política econômica, beneficiando ativos locais sensíveis a juros e risco país.",
+      "implicacao": "Com a percepção de maior credibilidade fiscal e juros reais elevados (Selic projetada em 13,75% contra IPCA de 5,15%), o setor financeiro e empresas com forte geração de caixa tendem a se beneficiar, já que o custo de capital alto favorece rentabilidade sobre patrimônio líquido e a estabilidade política reduz o desconto aplicado aos múltiplos de valuation.",
+      "risco": "A nomeação pode ser vista como insuficiente se os dados fiscais de outubro (dívida e resultado primário) mostrarem deterioração da trajetória de endividamento, invalidando a tese de melhora na confiança e pressionando o câmbio e os juros.",
+      "proximo_evento": "Divulgação dos dados de dívida bruta e líquida em relação ao PIB de outubro e do resultado primário do setor público de outubro, além da próxima reunião do Copom para definição da taxa Selic.",
       "key_numbers": [
-        "Ibovespa semanal: +6,1%",
-        "Dólar semanal: -6,6%",
-        "IPCA-15 novembro: 0,22%",
-        "Selic (fim do ano): 13,75%"
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.1505%",
+        "PIB (crescimento no ano): 1.7018%",
+        "Câmbio R$/US$ (fim do ano): 5.55"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bolsas da Ásia ampliam ganhos com recuperação das ações de tecnologia",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-ampliam-ganhos-com-recuperacao-das-acoes-de-tecnologia-fets/",
       "categorias": [
-        "cripto"
-      ],
-      "resumo": "Uma conta com privilégios de governança explorou uma falha no token IBS da Pots Money na BNB Chain, emitindo 1 bilhão de unidades e drenando cerca de US$ 5,71 milhões em USDT da liquidez.",
-      "mecanismo": "O ataque utilizou uma conta autorizada para cunhar tokens ilimitados e trocá-los por USDT no pool de liquidez, esgotando os fundos disponíveis e causando a queda de 100% no preço do IBS, o que evidencia a fragilidade de mecanismos de governança centralizados em DeFi.",
-      "implicacao": "Com o aumento dos exploits em protocolos DeFi, a classe de ativos de tokens de utilidade com governança on-chain tende a sofrer desvalorização e perda de confiança, já que a segurança do smart contract e a gestão de privilégios administrativos são vetores de risco sistêmico para a liquidez.",
-      "risco": "A tese de desconfiança generalizada pode ser invalidada se a equipe de segurança demonstrar que a falha foi um erro isolado de configuração e não uma vulnerabilidade estrutural no código, permitindo a rápida recuperação da liquidez.",
-      "proximo_evento": "A divulgação de um plano de recuperação por parte da Pots Money e a identificação oficial dos provedores de liquidez afetados.",
-      "key_numbers": [
-        "Valor drenado: US$ 5,71 milhões",
-        "Tokens emitidos: 1 bilhão",
-        "Queda do IBS: 100%",
-        "Hacks no 3º trimestre: US$ 1,18 bilhão"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "Justin Sun, ex-investidor da World Liberty Financial, pediu a delistagem do token WLFI após uma queda de mais de 50% em 24 horas, coincidindo com a venda de cerca de US$ 20 milhões em criptoativos pela reserva estratégica da empresa.",
-      "mecanismo": "A perda de confiança dos investidores foi desencadeada pela venda massiva de ativos pela reserva estratégica da World Liberty Financial a um preço muito abaixo do mercado, o que sugere pressão de caixa ou desalinhamento de interesses, levando a uma corrida de vendas que derrubou o preço do token WLFI e motivou Sun a exigir transparência e restrição de depósitos nas exchanges.",
-      "implicacao": "O incidente reforça a percepção de risco em tokens ligados a figuras políticas e projetos de 'memecoins' institucionais, o que tende a aumentar a aversão ao risco em ativos de alta volatilidade e baixa liquidez, favorecendo a rotação de capital para ativos mais estabelecidos ou estáveis dentro do setor cripto.",
-      "risco": "A narrativa pode ser revertida se a World Liberty Financial demonstrar que a venda foi uma operação de gestão de portfólio legítima e não um sinal de insolvência, ou se a comunidade cripto ignorar as críticas de Sun e focar em novos utilitários do token.",
-      "proximo_evento": "Resposta oficial da World Liberty Financial sobre a venda de US$ 20 milhões e as alegações de fraude, além de possíveis ações judiciais cruzadas entre Sun e a empresa.",
-      "key_numbers": [
-        "Queda do WLFI: >50% em 24h",
-        "Preço do WLFI: $0.01923",
-        "Venda da reserva: ~US$ 20 milhões",
-        "Posição de Sun em TRUMP: ~US$ 18,5 milhões"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "South Korea may double stock rescue fund to $15 billion amid market rout",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
-      "categorias": [
-        "acoes",
         "exterior"
       ],
-      "resumo": "A Coreia do Sul está avaliando a expansão de seu fundo de resgate do mercado de ações para US$ 15 bilhões, uma medida de emergência diante da forte queda das cotações locais.",
-      "mecanismo": "O governo coreano busca estabilizar o mercado ao aumentar a liquidez disponível para compra de ativos, o que visa conter a espiral de vendas e restaurar a confiança dos investidores, interrompendo o fluxo de capitais para fora do país e reduzindo a volatilidade extrema.",
-      "implicacao": "A intervenção estatal tende a beneficiar o setor de tecnologia e semicondutores da Coreia do Sul, já que a injeção de liquidez direta pode reverter a desvalorização excessiva das ações de empresas líderes do setor, que são as mais expostas ao fluxo de capital global.",
-      "risco": "A medida pode ser insuficiente se a causa da queda for estrutural ou macroeconômica global, e a intervenção estatal pode gerar incerteza sobre a governança corporativa, afastando investidores institucionais de longo prazo.",
-      "proximo_evento": "A confirmação oficial do tamanho do fundo e o anúncio das primeiras operações de compra no mercado secundário pelas autoridades financeiras sul-coreanas.",
+      "resumo": "Os mercados asiáticos registraram forte alta nesta segunda-feira, impulsionados pela recuperação do setor de tecnologia e por medidas de estabilização financeira na Coreia do Sul e na China.",
+      "mecanismo": "A redução das preocupações com a rentabilidade dos investimentos em inteligência artificial, somada à liberação de recursos do fundo de estabilização sul-coreano e ao sinal de liquidez abundante da China, inverteu o sentimento de aversão ao risco, levando a uma recompra agressiva de ações de tecnologia que haviam acumulado perdas recentes.",
+      "implicacao": "Com o retorno do apetite por risco global, a classe de ativos de tecnologia e semicondutores tende a se valorizar, já que a melhora no humor do investidor reduz o prêmio de risco exigido para papéis de maior volatilidade e crescimento.",
+      "risco": "A fragilidade da atividade econômica chinesa, evidenciada pelos PMIs fracos de novembro, pode limitar a sustentabilidade do rali se as medidas de estímulo não gerarem demanda real suficiente para sustentar os lucros corporativos.",
+      "proximo_evento": "A divulgação dos dados oficiais de inflação e atividade econômica dos EUA e a confirmação de que os ganhos em Wall Street se sustentam na sessão regular desta segunda-feira.",
       "key_numbers": [
-        "Fundo de resgate proposto: US$ 15 bilhões"
+        "Kospi: 6,21%",
+        "Nikkei: 2,32%",
+        "Taiex: 4,61%",
+        "Fundo de estabilização Coreia: US$ 8,07 bilhões"
       ],
       "sentiment": "up"
     },
     {
-      "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/south-korean-stocks-face-uncertain-2027-as-aidriven-rally-unravels-5054483",
+      "title": "Petróleo sobe, mas caminha para registrar a primeira perda mensal em cinco meses",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/petroleo-sobe-mas-caminha-para-registrar-a-primeira-perda-mensal-em-cinco-meses-fets/",
       "categorias": [
-        "acoes",
         "exterior"
       ],
-      "resumo": "O mercado acionário da Coreia do Sul enfrenta um cenário de incerteza para 2027, marcado pelo desmonte da valorização impulsionada pela inteligência artificial.",
-      "mecanismo": "A reversão do rali de IA indica que os fluxos de capital estão saindo de ativos de alta volatilidade e crescimento acelerado em direção a uma postura mais defensiva, o que tende a pressionar os múltiplos de avaliação das empresas de tecnologia coreanas e reduzir a liquidez no setor, independentemente do desempenho macroeconômico local.",
-      "implicacao": "Com a perda de fôlego do setor de tecnologia, o capital tende a rotacionar para setores defensivos e de valor, como utilidades e consumo básico, já que investidores buscam proteção contra a volatilidade e retornos mais previsíveis em um ambiente de incerteza.",
-      "risco": "A tese de incerteza pode ser invalidada se novas inovações em IA gerarem um novo ciclo de crescimento robusto, reavivando o apetite por risco e puxando os índices de volta para patamares recordes.",
-      "proximo_evento": "Divulgação dos relatórios trimestrais das principais empresas de tecnologia e semicondutores da Coreia do Sul no início de 2027, que confirmarão se a desaceleração é estrutural ou cíclica.",
-      "key_numbers": [],
+      "resumo": "O petróleo Brent e WTI operam em alta nesta segunda-feira, mas seguem no caminho para uma queda mensal de cerca de 19% em novembro, a primeira em cinco meses, apesar da escalada de tensões no Oriente Médio.",
+      "mecanismo": "A manutenção das exportações do Golfo Pérsico em níveis recordes (15 milhões de barris/dia) e o aumento das travessias no Estreito de Ormuz estão superando o prêmio de risco geopolítico, o que impede o Brent de sustentar patamares acima de US$ 100 e favorece a formação de estoques globais no curto prazo.",
+      "implicacao": "Com a oferta global robusta limitando a alta dos preços, o setor de energia tende a enfrentar pressão sobre margens, enquanto a volatilidade persiste, o que pode beneficiar estratégias de hedge ou ativos defensivos em um cenário de inflação de commodities moderada.",
+      "risco": "Uma escalada súbita dos conflitos que interrompa efetivamente os fluxos de petróleo pelo Estreito de Ormuz ou danifique instalações sauditas, revertendo a dinâmica de oferta e provocando um salto abrupto nos preços.",
+      "proximo_evento": "A próxima reunião da Opep+ para definir a política de produção para 2027, que ficou sem acordo na última sessão devido ao bloqueio do Iraque.",
+      "key_numbers": [
+        "Brent: US$ 95,94",
+        "WTI: US$ 83,71",
+        "Queda mensal estimada: 19%",
+        "Exportações Golfo: 15 milhões de barris/dia"
+      ],
       "sentiment": "down"
     },
     {
-      "title": "Impax Core Bond Fund Q3 2026 Commentary",
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O Bitcoin registrou seu pior desempenho mensal desde 2018, caindo 23% em novembro e fechando a semana abaixo de US$ 60.000, enquanto o mercado aguarda dados de emprego dos EUA e audiências do CEO da Nvidia no Congresso.",
+      "mecanismo": "A pressão vendedora intensificou-se devido à incerteza regulatória e de segurança nacional envolvendo a Nvidia, que atua como termômetro do setor de IA, somada à expectativa de um aumento de 0,25 p.p. nos juros pela Federal Reserve, o que eleva o custo de capital e desestimula ativos de risco como criptomoedas.",
+      "implicacao": "Com o Bitcoin em zona de sobrevenda técnica (RSI abaixo de 30) e forte queda mensal, a classe de ativos criptomoedas tende a buscar um alívio técnico de curto prazo, já que correções severas costumam ser seguidas por rallies de 15% a 40% nas semanas seguintes, desde que não haja um choque macroeconômico negativo adicional.",
+      "risco": "A tese de um rally de alívio pode ser invalidada se os dados de emprego dos EUA mostrarem uma economia mais forte do que o esperado, reforçando a necessidade de alta de juros, ou se as audiências da Nvidia resultarem em sanções severas que derrubem o setor de tecnologia.",
+      "proximo_evento": "Divulgação dos dados de emprego dos EUA (payroll) e as audiências públicas e fechadas de Jensen Huang no Congresso dos EUA nesta semana.",
+      "key_numbers": [
+        "Queda mensal do BTC: 23%",
+        "Fechamento semanal BTC: US$ 59.925",
+        "RSI diário do BTC: 27.9",
+        "Queda YTD do BTC: 31.9%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "Os ETFs de Bitcoin à vista nos EUA registraram saídas líquidas de US$ 5,78 bilhões em novembro, encerrando o mês com o pior desempenho histórico e uma queda de 27% no patrimônio total para US$ 71,34 bilhões.",
+      "mecanismo": "A combinação da queda de 22,8% no preço do Bitcoin e a incerteza sobre a política monetária dos EUA, associada à fraqueza no setor de IA, está provocando uma retirada massiva de capital dos ETFs, o que reduz a liquidez e a demanda institucional pelo ativo, pressionando ainda mais os preços em um ciclo de feedback negativo.",
+      "implicacao": "Com a saída de capital institucional e a queda de preço, a classe de ativos criptoativos tende a enfrentar maior volatilidade e pressão vendedora no curto prazo, já que a redução da liquidez nos ETFs amplifica os movimentos de preço e afasta investidores de curto prazo.",
+      "risco": "A tese de queda pode ser invalidada se a incerteza sobre a política monetária dos EUA se dissipar ou se houver uma reversão súbita no setor de tecnologia, atraindo novamente capital para ativos de risco como o Bitcoin.",
+      "proximo_evento": "A sessão de negociação final de novembro (segunda-feira) e a divulgação dos dados de fluxo dos ETFs para o mês de dezembro, que confirmará se a tendência de saída se mantém ou se reverte.",
+      "key_numbers": [
+        "Saídas líquidas em novembro: US$ 5,78 bilhões",
+        "Patrimônio líquido total: US$ 71,34 bilhões",
+        "Queda no preço do Bitcoin (1 mês): 22,8%",
+        "Preço do Bitcoin: US$ 59.640"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Fidelity Tax-Free Bond Fund Q3 2026 Commentary",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4972818-impax-core-bond-fund-q3-2026-commentary?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4973037-fidelity-tax-free-bond-fund-q3-2026-commentary?source=feed_all_articles",
       "categorias": [
         "renda_fixa"
       ],
-      "resumo": "O fundo de renda fixa da Impax superou seu benchmark no terceiro trimestre de 2026, impulsionado principalmente pela seleção de ativos em produtos securitizados, apesar do desempenho inferior da alocação geral em um cenário de curva de juros dos EUA mais alta.",
-      "mecanismo": "A curva de rendimentos dos Treasuries subiu em todas as maturidades, mas a estratégia de manter superpeso em crédito securitizado (CMBS e ABS) gerou um prêmio de spread sobre os títulos do governo, enquanto a preferência por maturidades de 2 a 7 anos capturou o carry elevado em um ambiente onde os aumentos de juros já estão amplamente precificados pelo mercado.",
-      "implicacao": "Com a Selic projetada em 13,75% e a inflação brasileira em 5,15% (Focus), a tese de diversificação via crédito securitizado de alta qualidade nos EUA sugere que investidores globais podem buscar alfa em ativos com prêmio de risco estrutural, enquanto a cautela com o longo prazo indica que títulos de duration estendida podem enfrentar pressão de preços se a volatilidade de juros permanecer elevada.",
-      "risco": "Um novo choque de preços de energia ou uma postura mais agressiva do Fed do que o esperado poderia aumentar a volatilidade das taxas de juros, invalidando a premissa de que os aumentos já estão precificados e penalizando a posição em corporates e securitizados.",
-      "proximo_evento": "Próximos relatórios de inflação nos EUA e resultados corporativos, que a gestora citou como gatilhos para avaliar a manutenção de sua posição levemente subponderada no longo prazo da curva de juros.",
+      "resumo": "O mercado de títulos municipais dos EUA sofreu forte queda no terceiro trimestre de 2026, impulsionado por um aumento de 25 pontos-base na taxa de juros da Fed e por uma oferta elevada de novos papéis, resultando em retornos negativos no ano.",
+      "mecanismo": "O Fed elevou a taxa de juros em 16 de setembro e sinalizou mais aumentos, o que, somado à alta oferta de emissões municipais, pressionou os preços dos títulos para baixo e elevou os rendimentos nominais para níveis altos, tornando-os mais atrativos para quem busca renda isenta de impostos, apesar da volatilidade de preços.",
+      "implicacao": "Com os rendimentos isentos de impostos em níveis elevados, a classe de ativos de renda fixa municipal tende a atrair capital de investidores focados em proteção fiscal, desde que a volatilidade de juros não supere o prêmio de risco, já que a duração alta (7,9 anos) amplifica a sensibilidade a mudanças na política monetária.",
+      "risco": "A tese de atratividade pode ser invalidada se a Fed continuar elevando juros agressivamente, o que causaria novas quedas nos preços dos títulos de longa duração, superando os ganhos de rendimento.",
+      "proximo_evento": "Próxima reunião do Federal Open Market Committee (FOMC) para definição da trajetória de juros e divulgação dos dados de inflação (CPI/PCE) dos EUA.",
       "key_numbers": [
-        "Selic (fim 2026): 13.75%",
-        "IPCA (fim 2026): 5.15%",
-        "Juros hipotecários EUA: >7%",
-        "AUM Impax: £36.9 bilhões"
+        "Retorno Q3 Bloomberg Muni: -6.35%",
+        "Yield equivalente a imposto: 7.25%",
+        "Duração da carteira: 7.90 anos",
+        "Selic (fim de 2026): 13.75%"
       ],
-      "sentiment": "up"
+      "sentiment": "down"
     },
     {
-      "title": "Easterly Government Properties: An 8.2% Yield With Refinancing Risks Appearing Priced In",
+      "title": "Can Bonds Outperform Stocks In 2027?",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4972815-easterly-government-properties-reit-8-2-percent-yield-with-refinancing-risks-appearing-priced-in?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4972987-can-bonds-outperform-stocks-in-2027?source=feed_all_articles",
       "categorias": [
-        "imobiliario"
+        "renda_fixa"
       ],
-      "resumo": "O artigo argumenta que o risco de refinanciamento da Easterly Government Properties já está precificado no mercado, sustentando um rendimento atrativo de 8,2% para investidores de curto e médio prazo.",
-      "mecanismo": "A tese baseia-se na premissa de que o mercado já descontou a incerteza sobre a capacidade da empresa de renovar suas dívidas, o que significa que o prêmio de risco embutido no preço da ação compensa a exposição ao custo de capital, mantendo o yield elevado sem exigir um prêmio adicional por incerteza não precificada.",
-      "implicacao": "Para o setor de REITs (Empresas de Propriedade Imobiliária), a tese sugere que ativos com yields elevados podem ser subvalorizados se o mercado estiver superdimensionando riscos operacionais específicos, desde que a tese de 'risco precificado' se mantenha válida.",
-      "risco": "O raciocínio é invalidado se o custo de refinanciamento subir drasticamente acima do esperado ou se a empresa não conseguir renovar as dívidas nos termos atuais, o que pressionaria o preço da ação além do nível atual.",
-      "proximo_evento": "Próximos relatórios financeiros trimestrais ou anúncios oficiais sobre a estrutura de dívida e prazos de vencimento dos empréstimos da empresa.",
+      "resumo": "O artigo questiona se a classe de ativos de renda fixa terá desempenho superior ao de ações no próximo ano, analisando o cenário macroeconômico atual.",
+      "mecanismo": "A análise sugere que a atratividade relativa dos títulos de dívida pode superar a das ações se a trajetória de juros e inflação favorecer a preservação de capital e rendimentos nominais, especialmente considerando que a mediana do IPCA para 2026 está projetada em 5,15% e a Selic em 13,75%, o que impacta diretamente o custo de oportunidade do investidor.",
+      "implicacao": "Se a tese de outperformance de bonds se confirmar, a classe de ativos de renda fixa tende a atrair fluxos em detrimento de ações, já que a relação risco-retorno se torna mais favorável para títulos em um ambiente de juros elevados e inflação persistente.",
+      "risco": "O raciocínio pode ser invalidado se a economia apresentar crescimento do PIB acima do projetado (1,70%) ou se a inflação acelerar além das expectativas, forçando um aperto monetário mais agressivo que penalize os preços dos títulos.",
+      "proximo_evento": "Próximas divulgações de dados de inflação (IPCA) e decisões de política monetária que confirmem ou alterem a trajetória projetada no Boletim Focus.",
       "key_numbers": [
-        "Yield: 8.2%",
-        "Data da análise: 29/11/2026"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "IGD: Attractive Monthly Pay, But Discount Remains Narrow",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4972807-igd-attractive-monthly-pay-but-discount-remains-narrow?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "O fundo fechado IGD oferece uma renda mensal atrativa, mas o desconto em relação ao seu valor patrimonial líquido permanece estreito, limitando o potencial de ganho de capital imediato.",
-      "mecanismo": "A estrutura de dividendos mensais do fundo atrai investidores focados em fluxo de caixa, porém a persistência de um desconto estreito indica que o mercado já precifica grande parte do valor intrínseco do ativo, reduzindo a margem de segurança e o potencial de arbitragem entre o preço de mercado e o valor líquido.",
-      "implicacao": "Para a classe de ativos de fundos fechados (CEFs) com foco em renda, a manutenção de descontos estreitos sugere que o prêmio de risco já foi absorvido, o que tende a limitar o retorno total em comparação com CEFs que operam com descontos mais amplos ou com ágio.",
-      "risco": "Uma reversão no apetite por renda fixa ou um aumento nos juros de referência poderia ampliar o desconto do fundo, resultando em perdas de capital que superariam a renda mensal gerada.",
-      "proximo_evento": "Próxima divulgação do valor patrimonial líquido (NAV) do fundo e anúncio da data de pagamento do próximo dividendo mensal.",
-      "key_numbers": [
-        "Desconto: Estreito",
-        "Pagamento: Mensal"
+        "Selic (fim 2026): 13,75%",
+        "IPCA (fim 2026): 5,15%",
+        "PIB (2026): 1,70%",
+        "Câmbio (fim 2026): 5,55 R$/US$"
       ],
       "sentiment": "neutral"
-    },
-    {
-      "title": "HYMB: Solid Higher-Yield Muni Bond ETF, Improved Conditions, Weak Track-Record",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4972802-hymb-solid-higher-yield-muni-bond-etf-improved-conditions-weak-track-record?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O ETF HYMB, focado em títulos municipais de alta renda, apresenta uma oportunidade atrativa devido ao alargamento recente dos spreads de crédito, que eleva a renda ajustada ao risco para investidores em contas tributáveis.",
-      "mecanismo": "O alargamento dos spreads de crédito para níveis próximos a máximos de vários anos aumenta o prêmio de risco embutido nos títulos de alta renda, o que, somado à isenção fiscal de 4,8% dos munis, melhora o retorno esperado em relação a outras classes de ativos de renda fixa, tornando o fundo mais competitivo no cenário atual de incerteza creditícia.",
-      "implicacao": "Com os spreads de crédito em expansão, a classe de ativos de títulos de alta renda (high-yield) tende a se valorizar em termos de retorno ajustado ao risco, já que o prêmio de risco maior compensa a percepção de maior probabilidade de default, atraindo capital para ETFs especializados como o HYMB.",
-      "risco": "O raciocínio pode ser invalidado se o alargamento dos spreads for causado por uma deterioração fundamental e sistêmica da qualidade de crédito, levando a defaults em massa que superem o prêmio de risco oferecido.",
-      "proximo_evento": "Próximos relatórios de crédito dos EUA e dados de inadimplência corporativa que possam confirmar ou reverter a tendência de alargamento dos spreads.",
-      "key_numbers": [
-        "Rendimento tributável: 4.8%",
-        "Spreads de crédito: Próximos a máximos de vários anos"
-      ],
-      "sentiment": "up"
     }
   ],
   "outras_noticias_por_categoria": {
     "renda_fixa": [
-      "O resumo original da notícia sobre o Thrivent High Yield Fund Q3 2026 Commentary está vazio, não contendo informações factuais para análise."
+      "O BNY Mellon Global Fixed Income Fund publicou seu comentário referente ao terceiro trimestre de 2026.",
+      "O Franklin Income Fund publicou seu comentário referente ao terceiro trimestre de 2026."
     ],
     "acoes": [
-      "A seção de notícias da Seeking Alpha referente a 29/11/26 aborda a relação entre política e mercados.",
-      "A seção de notícias de mercado da Street Calls of the Week apresenta as recomendações da semana."
+      "A Ágora Investimentos manteve sua Carteira Dividendos inalterada para dezembro, composta por cinco ações com perfil defensivo e foco na previsibilidade da geração de caixa e distribuição de proventos.",
+      "Rogério Xavier, da SPX Capital, avalia que a chegada de Luiz Carlos Trabuco ao Ministério da Fazenda pode ser o início de uma mudança na percepção dos investidores sobre o Brasil, potencialmente causando forte reprecificação nos preços.",
+      "O JPMorgan indicou o que seria necessário para aumentar sua confiança em um rali do mercado de ações.",
+      "Os futuros de Wall Street subiram enquanto o comércio de IA se estabilizou após uma execução volátil."
     ],
     "cripto": [
-      "O Ministério da Justiça treinou 40 delegados da Polícia Civil e da Polícia Federal em criptomoedas e IA durante uma capacitação de 12 dias no Rio Grande do Norte.",
-      "A Justiça da Argentina condenou uma carteira de criptomoedas após o bloqueio de um turista em Florianópolis."
+      "O Senado francês avançou com o orçamento de 2027, que propõe multas mais altas para o setor de criptomoedas.",
+      "Relatório indica que quiosques de ATM de criptomoedas enfrentam um prazo potencial em janeiro em Massachusetts.",
+      "A ação da Coinbase está em alta hoje.",
+      "A ação da Circle Internet está em alta hoje."
     ],
     "debentures": [],
     "exterior": [
-      "Gastos online dos consumidores nos EUA durante a Black Friday saltaram 11%, atingindo um recorde de 13,1 bilhões de dólares.",
-      "A análise busca determinar o impacto do acordo de redefinição das relações entre o Reino Unido e a União Europeia no PIB.",
-      "Reformas no Reino Unido podem obrigar espectadores da Netflix e Amazon a pagar a taxa de licença da BBC, segundo o jornal Times.",
-      "Os suíços votarão sobre o afrouxamento das exportações de armas, o que representará um teste para a política de neutralidade do país."
+      "Os futuros de Wall Street subem enquanto a negociação relacionada à inteligência artificial se estabiliza após uma trajetória volátil.",
+      "As ações da Índia encerraram o pregão em alta, com o índice Nifty 50 avançando 2,12%.",
+      "Segundo o WSJ, uma fusão entre SpaceX e Tesla poderia ocorrer tão cedo quanto no final do ano.",
+      "Um artigo no Seeking Alpha argumenta a falta de entusiasmo do autor em relação a uma possível fusão entre SpaceX e Tesla."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O cenário de renda fixa global mostra uma dinâmica de ajuste na curva de juros, com aumentos amplamente precificados e spreads de crédito em níveis que aumentam o prêmio de risco, especialmente em títulos de alta renda e securitizados. Para o investidor, o foco deve permanecer nos próximos relatórios de inflação nos EUA e nos dados de inadimplência corporativa, que são os gatilhos citados para avaliar a manutenção de posições subponderadas no longo prazo e a competitividade dos fundos de crédito.",
-    "acoes": "O mercado brasileiro deve reagir à combinação do novo plano de negócios da Petrobras e da expectativa de dividend yield de 10%, enquanto o fortalecimento do real e a queda dos juros futuros impulsionam o Ibovespa. Investidores devem monitorar a divulgação do IPCA oficial de novembro e a primeira reunião do Copom sob a nova gestão econômica para definir a trajetória da Selic, além de observar como a reversão do rali de IA na Coreia do Sul e a criação de fundos de resgate afetam o apetite global por risco.",
-    "cripto": "A categoria apresenta um cenário de tensão entre a expansão dos riscos de segurança em DeFi, evidenciada pelo exploit da Pots Money e a crise de confiança no token WLFI, e o avanço da regulação e repressão estatal, ilustrado pelo treinamento de delegados brasileiros e pela condenação judicial na Argentina. O foco deve permanecer na resposta oficial das empresas afetadas pelos exploits e vendas massivas, bem como no impacto prático das novas capacitações policiais e decisões judiciais internacionais sobre a operabilidade de carteiras e exchanges.",
+    "renda_fixa": "A análise da categoria deve focar na divergência entre a trajetória de juros no Brasil, com Selic projetada em 13,75% e IPCA em 5,15%, e a política monetária dos EUA, onde o Fed elevou taxas em setembro e sinalizou novos aumentos. É essencial monitorar as próximas divulgações de inflação (IPCA no Brasil e CPI/PCE nos EUA) e as decisões de política monetária para avaliar a atratividade relativa dos títulos de dívida frente às ações e o impacto da alta oferta de emissões municipais nos rendimentos nominais.",
+    "acoes": "O mercado brasileiro segue sensível à redução da incerteza fiscal impulsionada pela nomeação de um perfil técnico para a Fazenda, o que, somado à recuperação global dos ativos de risco, sustenta a valorização das ações locais e pressiona o câmbio para baixo. Enquanto isso, a estratégia de investidores locais se divide entre a busca por segurança em carteiras de dividendos defensivos e a expectativa de uma reprecificação mais ampla dos ativos brasileiros, enquanto o exterior monitora a estabilização do setor de inteligência artificial.",
+    "cripto": "O cenário regulatório está se intensificando com a aprovação de multas mais severas no orçamento francês de 2027 e a possibilidade de um prazo para ATMs de cripto em Massachusetts em janeiro, o que adiciona pressão institucional ao lado das saídas massivas de capital dos ETFs de Bitcoin. Enquanto o mercado digere a incerteza sobre a política monetária dos EUA e a fraqueza no setor de IA, a alta das ações de Coinbase e Circle sugere uma divergência entre o desempenho das empresas listadas e a pressão vendedora no preço do ativo subjacente.",
     "debentures": "",
-    "exterior": "O cenário global combina sinais de resiliência no consumo doméstico dos EUA, com recordes de gastos online, com tensões geopolíticas e regulatórias na Europa, evidenciadas pelo debate suíço sobre neutralidade e pelas mudanças no mercado de mídia britânico. Enquanto isso, a Coreia do Sul enfrenta a reversão do rali de IA e a necessidade de intervenção estatal para estabilizar o mercado, indicando que os investidores devem monitorar tanto a sustentabilidade do consumo americano quanto a volatilidade estrutural nos mercados asiáticos e as implicações macroeconômicas dos novos acordos comerciais europeus.",
-    "imobiliario": "O foco permanece na avaliação de como o mercado precifica riscos específicos, como a capacidade de refinanciamento de dívidas e a estreiteza do desconto entre o preço de mercado e o valor patrimonial líquido. É essencial monitorar os próximos relatórios financeiros trimestrais e as divulgações oficiais sobre a estrutura de dívida, bem como a próxima divulgação do valor patrimonial líquido (NAV) e os anúncios de pagamento de dividendos mensais."
+    "exterior": "O mercado global observa a sustentação dos ganhos em Wall Street e a recuperação das ações de tecnologia, impulsionada pela redução das preocupações com a rentabilidade da IA e pela liquidez abundante na Ásia. Enquanto isso, a dinâmica do petróleo segue pressionada pela manutenção das exportações do Golfo Pérsico em níveis recordes, que superam o prêmio de risco geopolítico e impedem o Brent de sustentar patamares acima de US$ 100, aguardando-se a definição da política de produção da Opep+ para 2027.",
+    "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 29/11\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Consumer Services (+5,59% na média) · que mais caiu: Communications (-2,46%)\n• Ações líquidas da B3: média de +2,07% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +1,42%\n\n📈 Maiores altas — ações (top 20):\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +16,54% (R$ 1,48)\n• SIMH3 (SIMPAR S.A.) +16,35% (R$ 7,97)\n• TEND3 (CONSTRUTORA TENDA S.A.) +13,02% (R$ 18,66)\n• MOVI3 (MOVIDA PARTICIPACOES SA) +11,98% (R$ 7,57)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) +11,07% (R$ 5,92)\n• ANIM3 (ANIMA HOLDING S.A.) +10,62% (R$ 3,02)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) +10,15% (R$ 2,93)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +10,00% (R$ 7,15)\n• MGLU3 (MAGAZINE LUIZA S.A.) +9,74% (R$ 10,59)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +8,33% (R$ 16,25)\n• VVEO3 (CM HOSPITALAR S.A.) +8,16% (R$ 0,53)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) +8,07% (R$ 11,12)\n• RAPT4 (RANDONCORP S.A.) +8,01% (R$ 4,45)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) +7,68% (R$ 17,81)\n• LAVV3 (LAVVI EMPREENDIMENTOS IMOBILIÁ) +7,68% (R$ 8,97)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +7,45% (R$ 20,49)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +7,44% (R$ 3,32)\n• COGN3 (COGNA EDUCAÇÃO S.A.) +7,10% (R$ 1,96)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +7,06% (R$ 11,83)\n• B3SA3 (B3 S.A. - BRASIL. BOLSA. BALCÃ) +6,62% (R$ 17,23)\n📉 Maiores baixas — ações (top 20):\n• PMAM3 (PARANAPANEMA S.A.) -9,52% (R$ 0,19)\n• NATU3 (NATURA COSMETICOS S.A.) -6,54% (R$ 4,86)\n• BRKM5 (BRASKEM S.A.) -6,45% (R$ 2,03)\n• SUZB3 (SUZANO S.A.) -5,27% (R$ 51,98)\n• RAIZ55 (RAIZEN S.A.) -4,59% (R$ 0,17)\n• TIMS3 (TIM S.A.) -4,48% (R$ 21,96)\n• EMBJ3 (EMBRAER S.A.) -3,88% (R$ 101,93)\n• USIM5 (USINAS SID DE MINAS GERAIS S.A) -3,69% (R$ 4,96)\n• TUPY3 (TUPY S.A.) -3,42% (R$ 20,64)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) -3,14% (R$ 47,55)\n• VBBR3 (VIBRA ENERGIA S.A.) -2,93% (R$ 34,17)\n• VIVT3 (TELEFÔNICA BRASIL S.A) -2,91% (R$ 35,00)\n• WEGE3 (WEG S.A.) -2,90% (R$ 49,87)\n• LIGT3 (LIGHT S.A.) -2,88% (R$ 2,70)\n• SLCE3 (SLC AGRICOLA S.A.) -2,79% (R$ 16,74)\n• AZZA3 (AZZAS 2154 S.A.) -2,77% (R$ 16,47)\n• RADL3 (RAIA DROGASIL S.A.) -2,75% (R$ 16,98)\n• VALE3 (VALE S.A.) -2,62% (R$ 57,19)\n• CXSE3 (CAIXA SEGURIDADE PARTICIPAÇÕES) -2,61% (R$ 20,52)\n• GOAU4 (METALURGICA GERDAU S.A.) -2,60% (R$ 11,63)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNAM11 (FNAM11) +21,54% (R$ 0,79)\n• LIFE11 (LIFE CAPITAL PARTNERS FUNDO DE) +9,98% (R$ 6,39)\n• CNES11 (CENESP FUNDO DE INVESTIMENTO I) +9,88% (R$ 1,78)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) +8,13% (R$ 69,39)\n• HGBS11 (HEDGE BRASIL SHOPPING FUNDO DE — tijolo: shoppings) +5,70% (R$ 17,81)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +5,56% (R$ 90,25)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) +5,26% (R$ 4,20)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) +5,10% (R$ 84,74)\n• TRXF11 (TRX REAL ESTATE FUNDO DE INVES — renda urbana) +4,99% (R$ 57,07)\n• PNPR11 (PANORAMA PROPERTIES FUNDO DE I) +4,79% (R$ 49,25)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• QETH11 (QR CME CF ETHER REFERENCE RATE) -5,70% (R$ 6,62)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -5,03% (R$ 34,00)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -4,78% (R$ 42,07)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) -4,37% (R$ 55,84)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -4,14% (R$ 26,37)\n• ACWI11 (TREND ETF BLOOMBERG ALL COUNTR) -2,49% (R$ 17,62)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -2,36% (R$ 75,20)\n• QQQI11 (BUENA VISTA NASDAQ-100 NEOS HI) -2,26% (R$ 92,00)\n• WRLD11 (INVESTO FTSE GLOBAL EQUITIES E) -1,97% (R$ 150,96)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -1,68% (R$ 20,52)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +1,60%\n• Nasdaq (EUA): +2,31%\n• Dow Jones (EUA): +1,18%\n• Euro Stoxx 50 (Europa): +1,24%\n• Nikkei 225 (Japão): +2,11%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -1,13% (US$ 58,653)\n• Ethereum: -1,43% (US$ 1,622)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 03/11 · DY 12m ~10,0%"
+  "radar": "📊 Radar do Mercado · 30/11\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Consumer Services (+5,59% na média) · que mais caiu: Communications (-2,46%)\n• Ações líquidas da B3: média de +2,07% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +1,42%\n\n📈 Maiores altas — ações (top 20):\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +16,54% (R$ 1,48)\n• SIMH3 (SIMPAR S.A.) +16,35% (R$ 7,97)\n• TEND3 (CONSTRUTORA TENDA S.A.) +13,02% (R$ 18,66)\n• MOVI3 (MOVIDA PARTICIPACOES SA) +11,98% (R$ 7,57)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) +11,07% (R$ 5,92)\n• ANIM3 (ANIMA HOLDING S.A.) +10,62% (R$ 3,02)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) +10,15% (R$ 2,93)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +10,00% (R$ 7,15)\n• MGLU3 (MAGAZINE LUIZA S.A.) +9,74% (R$ 10,59)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +8,33% (R$ 16,25)\n• VVEO3 (CM HOSPITALAR S.A.) +8,16% (R$ 0,53)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) +8,07% (R$ 11,12)\n• RAPT4 (RANDONCORP S.A.) +8,01% (R$ 4,45)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) +7,68% (R$ 17,81)\n• LAVV3 (LAVVI EMPREENDIMENTOS IMOBILIÁ) +7,68% (R$ 8,97)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +7,45% (R$ 20,49)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +7,44% (R$ 3,32)\n• COGN3 (COGNA EDUCAÇÃO S.A.) +7,10% (R$ 1,96)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +7,06% (R$ 11,83)\n• B3SA3 (B3 S.A. - BRASIL. BOLSA. BALCÃ) +6,62% (R$ 17,23)\n📉 Maiores baixas — ações (top 20):\n• PMAM3 (PARANAPANEMA S.A.) -9,52% (R$ 0,19)\n• NATU3 (NATURA COSMETICOS S.A.) -6,54% (R$ 4,86)\n• BRKM5 (BRASKEM S.A.) -6,45% (R$ 2,03)\n• SUZB3 (SUZANO S.A.) -5,27% (R$ 51,98)\n• RAIZ55 (RAIZEN S.A.) -4,59% (R$ 0,17)\n• TIMS3 (TIM S.A.) -4,48% (R$ 21,96)\n• EMBJ3 (EMBRAER S.A.) -3,88% (R$ 101,93)\n• USIM5 (USINAS SID DE MINAS GERAIS S.A) -3,69% (R$ 4,96)\n• TUPY3 (TUPY S.A.) -3,42% (R$ 20,64)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) -3,14% (R$ 47,55)\n• VBBR3 (VIBRA ENERGIA S.A.) -2,93% (R$ 34,17)\n• VIVT3 (TELEFÔNICA BRASIL S.A) -2,91% (R$ 35,00)\n• WEGE3 (WEG S.A.) -2,90% (R$ 49,87)\n• LIGT3 (LIGHT S.A.) -2,88% (R$ 2,70)\n• SLCE3 (SLC AGRICOLA S.A.) -2,79% (R$ 16,74)\n• AZZA3 (AZZAS 2154 S.A.) -2,77% (R$ 16,47)\n• RADL3 (RAIA DROGASIL S.A.) -2,75% (R$ 16,98)\n• VALE3 (VALE S.A.) -2,62% (R$ 57,19)\n• CXSE3 (CAIXA SEGURIDADE PARTICIPAÇÕES) -2,61% (R$ 20,52)\n• GOAU4 (METALURGICA GERDAU S.A.) -2,60% (R$ 11,63)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNAM11 (FNAM11) +21,54% (R$ 0,79)\n• LIFE11 (LIFE CAPITAL PARTNERS FUNDO DE) +9,98% (R$ 6,39)\n• CNES11 (CENESP FUNDO DE INVESTIMENTO I) +9,88% (R$ 1,78)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) +8,13% (R$ 69,39)\n• HGBS11 (HEDGE BRASIL SHOPPING FUNDO DE — tijolo: shoppings) +5,70% (R$ 17,81)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +5,56% (R$ 90,25)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) +5,26% (R$ 4,20)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) +5,10% (R$ 84,74)\n• TRXF11 (TRX REAL ESTATE FUNDO DE INVES — renda urbana) +4,99% (R$ 57,07)\n• PNPR11 (PANORAMA PROPERTIES FUNDO DE I) +4,79% (R$ 49,25)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• QETH11 (QR CME CF ETHER REFERENCE RATE) -5,70% (R$ 6,62)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -5,03% (R$ 34,00)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -4,78% (R$ 42,07)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) -4,37% (R$ 55,84)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -4,14% (R$ 26,37)\n• ACWI11 (TREND ETF BLOOMBERG ALL COUNTR) -2,49% (R$ 17,62)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -2,36% (R$ 75,20)\n• QQQI11 (BUENA VISTA NASDAQ-100 NEOS HI) -2,26% (R$ 92,00)\n• WRLD11 (INVESTO FTSE GLOBAL EQUITIES E) -1,97% (R$ 150,96)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -1,68% (R$ 20,52)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +1,60%\n• Nasdaq (EUA): +2,31%\n• Dow Jones (EUA): +1,18%\n• Euro Stoxx 50 (Europa): +0,34%\n• Nikkei 225 (Japão): +2,32%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -0,64% (US$ 59,579)\n• Ethereum: +0,45% (US$ 1,662)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 03/11 · DY 12m ~10,0%"
 }
