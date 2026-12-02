@@ -1,199 +1,176 @@
 {
-  "gerado_em": "2026-12-02T08:59:07.778352+00:00",
+  "gerado_em": "2026-12-02T11:19:07.744422+00:00",
   "itens": [
     {
-      "title": "Ibovespa fecha em queda e perde os 175 mil pontos após discurso de Trabuco",
+      "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/",
+      "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O Ibovespa recuou e perdeu a marca dos 175 mil pontos após o discurso do futuro ministro da Fazenda, Luiz Carlos Trabuco, que priorizou o crescimento econômico, enquanto o dólar subiu a R$ 5,5865.",
-      "mecanismo": "A falta de detalhes concretos sobre a política fiscal no discurso de Trabuco, somada a uma polêmica sobre sua formação acadêmica, reduziu o apetite por risco dos investidores, gerando realização de lucros após a alta de 6,21% em novembro e pressionando o câmbio para cima, apesar da mediana do Focus para o dólar em 2026 estar em R$ 5,60.",
-      "implicacao": "Com a cautela em relação à responsabilidade fiscal e a perda de confiança inicial, o setor de bancos tende a enfrentar volatilidade, já que a incerteza sobre a equipe econômica pode afetar as expectativas de crédito e a percepção de risco sistêmico, enquanto setores cíclicos sofrem com a aversão a risco.",
-      "risco": "A indicação de um perfil técnico para a liderança do Banco do Brasil e a autonomia de Trabuco para montar a equipe podem reverter a percepção de risco e fortalecer a confiança do mercado, invalidando a tese de cautela prolongada.",
-      "proximo_evento": "Divulgação do Produto Interno Bruto (PIB) do terceiro trimestre, prevista para amanhã (2 de dezembro).",
+      "resumo": "A expectativa de contração do PIB brasileiro no terceiro trimestre, somada à incerteza sobre a postura do Federal Reserve diante de dados de emprego fortes nos EUA, pressionou o Ibovespa e fortaleceu o dólar nesta quarta-feira.",
+      "mecanismo": "A combinação de atividade econômica em desaceleração (PIB projetado em queda) com inflação acima do teto da meta (IPCA projetado em 5,17%) reforça a tese de estagflação, o que limita o espaço para cortes agressivos de juros pelo Copom; simultaneamente, um mercado de trabalho resiliente nos EUA pode exigir uma postura mais dura do Fed, elevando as taxas globais e pressionando o câmbio e os juros domésticos.",
+      "implicacao": "Com a perspectiva de juros reais elevados por mais tempo devido à estagflação, ativos sensíveis a taxas de juros, como o setor imobiliário e empresas de capital intensivo, tendem a enfrentar pressão de valuation, enquanto commodities como petróleo (Brent a US$ 96,14) podem se beneficiar do cenário de incerteza global e demanda resiliente.",
+      "risco": "O cenário de estagflação pode ser invalidado se o PIB oficial mostrar resiliência maior que a projetada ou se o Fed sinalizar tolerância a inflação mais alta, o que poderia reverter a pressão sobre o câmbio e aliviar as expectativas de juros altos.",
+      "proximo_evento": "Divulgação oficial do PIB do terceiro trimestre do Brasil, prevista para as 9h desta quarta-feira (2).",
       "key_numbers": [
-        "Ibovespa: 175.000 pontos",
-        "Dólar: R$ 5,5865",
-        "Selic (Focus): 13,75%",
-        "IPCA (Focus): 5,17%"
+        "PIB 3T (projeção): -0,2%",
+        "IPCA 2026 (Focus): 5,17%",
+        "Selic 2026 (Focus): 13,75%",
+        "Dólar à vista: R$ 5,5865"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Dólar fecha em alta com pressão fiscal e fortalecimento global da moeda",
+      "title": "Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-fecha-em-alta-com-pressao-fiscal-e-fortalecimento-global-da-moeda-davs/",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O dólar subiu 0,33% frente ao real, encerrando o dia a R$ 5,5865, impulsionado pela aversão ao risco doméstica após o discurso do futuro ministro da Fazenda e pelo fortalecimento global da moeda americana.",
-      "mecanismo": "A falta de sinais concretos sobre ajustes fiscais no discurso de Trabuco aumentou a cautela dos investidores em ativos brasileiros, enquanto o dólar global se fortalecia (DXY em alta) devido à expectativa de alta de juros nos EUA, o que pressionou o câmbio local para cima, desviando-se da mediana do Focus de R$ 5,60 para o fim do ano.",
-      "implicacao": "Com a pressão fiscal elevando o prêmio de risco e o dólar em alta, ativos de renda fixa atrelados ao câmbio (como DI em dólar ou ETFs de dólar) tendem a se valorizar, enquanto ações de empresas exportadoras podem sofrer com a margem comprimida ou a desvalorização do real, já que o custo de importação de insumos tende a subir.",
-      "risco": "A tese de alta do dólar pode ser invalidada se o novo governo apresentar rapidamente um pacote fiscal robusto e credível, revertendo a aversão ao risco, ou se os dados de emprego dos EUA vierem fracos, enfraquecendo a expectativa de alta de juros pelo Fed.",
-      "proximo_evento": "Divulgação dos dados do mercado de trabalho dos EUA (payroll) na sexta-feira (4) e a decisão de juros do Federal Reserve na próxima semana.",
-      "key_numbers": [
-        "Dólar: R$ 5,5865",
-        "DXY: 104,7320",
-        "Selic (Focus): 13.75%",
-        "IPCA (Focus): 5.1715%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "XP vê Ibovespa aos 205 mil pontos em 2027; confira as ações favoritas",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/xp-ve-o-ibovespa-aos-205-mil-pontos-em-2027-confira-as-acoes-favoritas-davs/",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "A XP Research elevou sua projeção para o Ibovespa em 2027, apontando um cenário base de 205 mil pontos, impulsionado pela melhora no ambiente político e pelo fluxo estrangeiro atraído pelo alto dividend yield, embora mantenha recomendação neutra devido à perda do desconto de valuation.",
-      "mecanismo": "A recuperação do índice em novembro, somada à entrada de capital estrangeiro fugindo da correção no setor de IA global, erodiu o desconto histórico de valuation do Brasil frente ao MSCI EM; com a Selic projetada em 13,75% e inflação em 5,17% (Focus), o custo de capital permanece elevado, limitando a expansão múltiplos, mas o dividend yield de 7,3% e o ROE de 19% sustentam o fluxo de caixa e a atratividade para investidores de renda, justificando a manutenção da tese de qualidade e dividendos.",
-      "implicacao": "Com o desconto de valuation frente aos emergentes praticamente zerado e a Selic mantida em patamar restritivo (13,75%), o setor de bancos e empresas pagadoras de dividendos tende a se beneficiar mais que o mercado em geral, já que a atratividade migrou de 'valorização por desconto' para 'geração de caixa e retorno ao acionista', enquanto a exposição a commodities se torna mais seletiva devido à incerteza macroeconômica global.",
-      "risco": "O cenário pessimista de 152 mil pontos pode se materializar se a inflação persistir acima do esperado, forçando a Selic a permanecer mais alta por mais tempo, o que pressionaria os múltiplos de lucro e reduziria o apetite por risco em ativos locais.",
-      "proximo_evento": "Próxima divulgação do IPCA e reunião do Copom para definição da taxa Selic, além do anúncio oficial da nomeação de Luiz Carlos Trabuco Cappi para o Ministério da Fazenda.",
+      "resumo": "O mercado brasileiro enfrenta a divulgação de um PIB do terceiro trimestre em contração, o que, somado à inflação acima do teto da meta, intensifica o debate sobre um cenário de estagflação para o próximo ano.",
+      "mecanismo": "A combinação de atividade econômica em queda (PIB negativo) com inflação persistente (IPCA projetado em 5,17% no Focus) cria um dilema para o Banco Central: cortar juros para estimular a economia pode piorar a inflação, enquanto mantê-los altos (Selic projetada em 13,75%) pode aprofundar a recessão, pressionando a rentabilidade de ativos de risco e a confiança do investidor.",
+      "implicacao": "Em um cenário de estagflação com juros reais elevados, o setor de consumo discricionário e empresas alavancadas tendem a sofrer, pois o custo de capital alto e a renda estagnada limitam a capacidade de investimento e o consumo das famílias.",
+      "risco": "O risco principal é que a contração do PIB seja interpretada como um choque temporário que force o Banco Central a antecipar cortes na Selic, o que poderia reverter a pressão negativa sobre os ativos de risco e fortalecer a tese de recuperação.",
+      "proximo_evento": "Divulgação do IPC-Fipe de novembro e do fluxo cambial semanal pelo Banco Central nesta quarta-feira (2), além do relatório ADP de empregos nos EUA.",
       "key_numbers": [
-        "Ibovespa (projeção 2027): 205.000 pontos",
-        "Dividend Yield projetado: 7,3%",
-        "Selic (fim de 2026): 13,75%",
-        "PIB (projeção 2027): 0,3%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "Os ETFs de Bitcoin à vista nos EUA registraram saídas líquidas de US$ 4,18 bilhões em 10 dias, aproximando-se do recorde histórico, enquanto investidores enfrentam perdas não realizadas de 25%.",
-      "mecanismo": "A queda de 23,1% no preço do Bitcoin em novembro forçou hedge funds a encerrar posições de hedge (que lucram independentemente da direção do preço), o que explica até 40% dos saques recentes; essa saída de capital institucional reduz a liquidez e a demanda de suporte, pressionando ainda mais o preço do ativo em um ciclo de feedback negativo.",
-      "implicacao": "Com a saída massiva de capital institucional e a perda de confiança dos holders, a classe de ativos criptoativos tende a enfrentar maior volatilidade e pressão vendedora, já que a redução da liquidez amplifica os movimentos de preço em ambos os sentidos.",
-      "risco": "O raciocínio de continuidade da queda pode ser invalidado se novos fluxos de entrada de capital institucional ou uma mudança macroeconômica favorável (como cortes de juros nos EUA) reverterem a tendência de saída dos hedge funds.",
-      "proximo_evento": "Monitorar se a sequência de saques ultrapassará o recorde histórico de US$ 4,37 bilhões e acompanhar os dados semanais de fluxo líquido dos ETFs para verificar se a saída de hedge funds está se estabilizando.",
-      "key_numbers": [
-        "Saídas líquidas (10 dias): US$ 4,18 bilhões",
-        "Perda não realizada média: 25%",
-        "Queda do Bitcoin em novembro: 23,1%",
-        "Preço do Bitcoin: US$ 60.161"
+        "PIB 3T (projeção): -0,2%",
+        "IPCA 2026 (Focus): 5,17%",
+        "Selic 2026 (Focus): 13,75%",
+        "JCP Vibra: R$ 0,4655 por ação"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "O Bitcoin recuou abaixo de US$ 61.000 após relatos de que Israel planejava atacar o Irã, movimento que elevou o preço do petróleo e os rendimentos dos títulos do Tesouro dos EUA.",
-      "mecanismo": "O temor de um conflito militar no Oriente Médio elevou o preço do petróleo, o que pressionou os rendimentos dos Treasuries de 10 anos para acima de 5%, aumentando o custo de oportunidade para ativos de risco como criptomoedas e limitando o espaço para alta do Bitcoin.",
-      "implicacao": "Com a incerteza geopolítica elevando a aversão ao risco e os juros reais, a classe de ativos de criptomoedas tende a enfrentar pressão vendedora, já que o fluxo de capital busca refúgio em ativos mais seguros ou em commodities energéticas.",
-      "risco": "A negação oficial de Israel sobre os planos de ataque pode dissipar rapidamente o prêmio de risco, revertendo a queda do petróleo e permitindo que o Bitcoin recupere o suporte de US$ 61.400.",
-      "proximo_evento": "Divulgação do relatório de empregos dos EUA (payroll) na sexta-feira, que pode definir a direção do mercado de spot.",
-      "key_numbers": [
-        "Bitcoin: US$ 61.428",
-        "Petróleo Brent: US$ 94,90",
-        "Yield 10 anos EUA: 5%",
-        "Suporte Bitcoin: US$ 55.500"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007",
-      "categorias": [
-        "acoes",
-        "exterior"
-      ],
-      "resumo": "Warren Buffett, o principal investidor da Berkshire Hathaway, faleceu aos 96 anos, encerrando uma era de liderança no mercado de capitais global.",
-      "mecanismo": "A saída do gestor mais influente do mundo remove um pilar de confiança institucional e pode gerar volatilidade imediata nos ativos da Berkshire Hathaway, pois o mercado reprecifica a incerteza sobre a continuidade da estratégia de alocação de capital e a sucessão da gestão, impactando a percepção de risco de ativos de qualidade que dependiam de sua curadoria.",
-      "implicacao": "Com a incerteza sobre a gestão futura, o setor de grandes empresas de capital aberto (blue chips) tende a sofrer pressão de venda temporária, já que a ausência de Buffett elimina um 'selo de qualidade' que historicamente sustentava múltiplos premium em seus principais holdings.",
-      "risco": "O mercado pode interpretar a sucessão como uma transição suave e profissional, mantendo a confiança na tese de longo prazo da empresa e minimizando o impacto negativo nos preços das ações.",
-      "proximo_evento": "Anúncio oficial da Berkshire Hathaway sobre a sucessão da presidência e a nova estrutura de governança corporativa.",
-      "key_numbers": [
-        "Idade de Buffett: 96 anos"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-pause-near-2week-highs-as-nvidia-scrutiny-ecb-speeches-temper-5060460",
+      "title": "Bolsas da Ásia fecham sem direção única após recuperação de ações de tecnologia em NY",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-sem-direcao-unica-apos-recuperacao-de-acoes-de-tecnologia-em-ny-fets/",
       "categorias": [
         "exterior"
       ],
-      "resumo": "As bolsas europeias registraram uma pausa em seus níveis mais altos das últimas duas semanas, impulsionadas por uma cautela temporária diante do escrutínio sobre a Nvidia e de discursos de membros do Banco Central Europeu.",
-      "mecanismo": "A combinação de incertezas regulatórias ou de mercado em torno de um gigante da tecnologia (Nvidia) e a necessidade de calibrar expectativas sobre a política monetária futura por parte do BCE gerou uma pausa no rali, fazendo com que os investidores realizassem lucros ou adotassem uma postura mais defensiva antes de novos catalisadores.",
-      "implicacao": "Com a cautela em ativos de crescimento e tecnologia, o fluxo de capital tende a se realocar para setores defensivos e de valor, já que a incerteza sobre a sustentabilidade do rali em ações de alta volatilidade favorece a busca por segurança e dividendos estáveis.",
-      "risco": "O cenário de pausa pode ser revertido rapidamente se o escrutínio sobre a Nvidia se intensificar para uma investigação formal ou se os discursos do BCE sinalizarem uma postura mais restritiva do que o mercado precifica, o que poderia pressionar os índices para baixo.",
-      "proximo_evento": "Próximos discursos de membros do BCE e divulgação de novos dados macroeconômicos da zona do euro que possam confirmar ou refutar a trajetória atual da política monetária.",
+      "resumo": "Os mercados asiáticos encerraram o pregão de forma mista, com alta em Coreia do Sul, Japão e China continental, mas queda em Hong Kong e Taiwan, refletindo a recuperação seletiva do setor de tecnologia após o forte desempenho em Nova York.",
+      "mecanismo": "A recuperação das ações de tecnologia e IA em Wall Street impulsionou os pares asiáticos, mas o teto de alta foi limitado pelas preocupações regulatórias surgidas após o depoimento do CEO da Nvidia ao Congresso dos EUA, o que sugere que o apetite por risco no setor de semicondutores está condicionado à clareza sobre a fiscalização futura.",
+      "implicacao": "Com a incerteza regulatória pairando sobre o setor, a classe de ativos de tecnologia e semicondutores tende a operar com maior volatilidade e dispersão, já que o fluxo de capital está se tornando mais seletivo e sensível a riscos de compliance e fiscalização governamental.",
+      "risco": "A tese de recuperação do setor pode ser invalidada se a fiscalização regulatória sobre as fabricantes de chips se intensificar de forma concreta, resultando em restrições de exportação ou multas que impactem diretamente a margem de lucro das empresas.",
+      "proximo_evento": "Novos desdobramentos regulatórios ou declarações de parlamentares dos EUA sobre a audiência com a Nvidia, além dos próximos relatórios trimestrais das grandes empresas de semicondutores asiáticas.",
       "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.1715%",
-        "Câmbio R$/US$ (fim do ano): 5.6%",
-        "PIB (crescimento no ano): 1.6952%"
+        "Nikkei 225: 60.632,73 pontos",
+        "Kospi: 5.348,86 pontos",
+        "Xangai Composto: 3.667,76 pontos",
+        "PIB Austrália (trimestral): 0,3%"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Fed's Standing Repo Operations Is Back At Work With Usage Above USD 23 Billion For 3 Days",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4973846-fed-standing-repo-operations-back-at-work-with-usage-above-usd-23-billion-for-3-days?source=feed_all_articles",
+      "title": "BC fará leilões de linha no total de até US$ 2 bilhões nesta quarta-feira",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/bc-fara-leiloes-de-linha-no-total-de-ate-us-2-bilhoes-nesta-quarta-feira-fets/",
       "categorias": [
         "renda_fixa"
       ],
-      "resumo": "O Fed voltou a utilizar suas operações de repurchase fixas (SRP) para injetar liquidez no sistema financeiro, com volumes diários superiores a 23 bilhões de dólares nos últimos três dias úteis, atingindo um pico de 41,7 bilhões em 30 de novembro.",
-      "mecanismo": "A combinação de restrições regulatórias no fim do mês e o assentamento de títulos do Tesouro drenou 82 bilhões de dólares das reservas bancárias, elevando o SOFR acima de 4% e incentivando os bancos a recorrerem à facilidade do Fed, o que pode levar a autoridade monetária a retomar as compras de títulos de curto prazo (RMP) para repor a liquidez, um movimento que tende a sustentar a demanda por Treasuries de curto prazo e limitar a alta de juros de curto prazo nos EUA.",
-      "implicacao": "Com a possibilidade de o Fed retomar a injeção de liquidez via compra de T-bills, a classe de ativos de renda fixa de curto prazo nos EUA tende a se beneficiar de maior demanda e estabilidade de preços, enquanto a pressão sobre o dólar pode ser mitigada, o que historicamente favorece ativos de risco e commodities denominados em moeda americana.",
-      "risco": "O uso elevado das SRP pode ser interpretado pelo mercado como um sinal de estresse estrutural na liquidez do sistema bancário, o que poderia levar a uma reprecificação de risco e a uma alta mais persistente dos juros de curto prazo do que o esperado.",
-      "proximo_evento": "A decisão do Federal Reserve sobre a retomada das operações de compra de títulos de curto prazo (Reserve Management Purchases), que estão pausadas desde meados de agosto.",
+      "resumo": "O Banco Central anunciou a realização de dois leilões de linha nesta quarta-feira, com volume total de até US$ 2 bilhões, visando a liquidação em janeiro de 2027 e recompras escalonadas até outubro do mesmo ano.",
+      "mecanismo": "A oferta de dólares no mercado à vista por parte do BC busca reduzir a liquidez em moeda estrangeira disponível para arbitragem e especulação, o que tende a pressionar o câmbio para baixo no curto prazo, alinhando-se à mediana de fechamento de 2026 projetada em 5,60 reais por dólar no Boletim Focus.",
+      "implicacao": "Com a intervenção direta do BC para conter a valorização do real, ativos dolarizados e exportadores tendem a enfrentar pressão negativa, enquanto importadores e detentores de dívida em moeda estrangeira podem se beneficiar da estabilidade ou desvalorização cambial.",
+      "risco": "Se o mercado interpretar a operação como sinal de fragilidade nas reservas ou de necessidade de intervenção constante, pode haver aumento da aversão ao risco e pressão sobre o câmbio no sentido oposto ao esperado.",
+      "proximo_evento": "Resultado dos leilões e volume efetivamente contratado nesta quarta-feira (2), seguido pela liquidação das operações em 4 de janeiro de 2027.",
       "key_numbers": [
-        "Uso diário SRP: >23 bilhões USD",
-        "Pico uso 30/nov: 41,7 bilhões USD",
-        "Dreno de reservas: 82 bilhões USD",
-        "SOFR: >4%"
+        "Volume total dos leilões: US$ 2 bilhões",
+        "Liquidação das vendas: 4 de janeiro de 2027",
+        "Recompra Leilão A: 2 de fevereiro de 2027",
+        "Recompra Leilão B: 4 de outubro de 2027"
       ],
       "sentiment": "neutral"
+    },
+    {
+      "title": "Preços do petróleo sobem cerca de 1% após ataques a embarcações no Estreito de Ormuz",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/precos-do-petroleo-sobem-cerca-de-1-apos-ataques-a-embarcacoes-no-estreito-de-ormuz-fets/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "Ataques com minas marítimas no Estreito de Ormuz elevaram o prêmio de risco geopolítico, impulsionando os preços do petróleo Brent e WTI em aproximadamente 1% nesta quarta-feira.",
+      "mecanismo": "A interrupção física do fluxo de petróleo por um ponto estratégico de estrangulamento adiciona um prêmio de risco imediato aos contratos futuros, superando temporariamente os fundamentos de oferta que, segundo a ExxonMobil, tendem a aumentar em 2027 com novos projetos na Guiana e no Permiano.",
+      "implicacao": "Com a elevação do prêmio de risco geopolítico, o setor de energia e as commodities tendem a se valorizar, já que a incerteza sobre a continuidade do abastecimento global pressiona os preços à frente, beneficiando produtores e exportadores de petróleo.",
+      "risco": "O cenário de alta pode ser invalidado se a oferta global aumentar mais rápido que o esperado ou se a demanda chinesa, que pode ter atingido seu pico, continuar fraca, anulando o impacto do prêmio de risco.",
+      "proximo_evento": "Novos comunicados da Guarda Revolucionária do Irã sobre a navegação no Estreito de Ormuz e a divulgação dos dados oficiais de estoques de petróleo dos EUA pela EIA.",
+      "key_numbers": [
+        "Brent: US$ 96,13",
+        "WTI: US$ 87,81",
+        "Alta Brent: 1,41%",
+        "Alta WTI: 1,62%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O regulador bancário dos EUA (OCC) iniciou uma investigação sobre a perda temporária da paridade do stablecoin USD1, ligado à família Trump, enquanto a empresa busca uma carta de banco nacional para assumir a emissão da moeda digital da BitGo.",
+      "mecanismo": "A desvalorização do USD1 para $0,94 ocorreu porque credores retiraram fundos da plataforma Dolomite, onde a World Liberty usava seu token de governança (WLFI) como colateral, gerando uma corrida de saques que expôs a fragilidade da estrutura de reservas e a dependência de arranjos de 'white label' supervisionados pela OCC.",
+      "implicacao": "Com a incerteza regulatória e a exposição a riscos de contraparte em plataformas de empréstimo descentralizadas, a classe de ativos de stablecoins ligados a projetos políticos ou com estruturas de governança complexas tende a sofrer desvalorização e perda de liquidez, já que a confiança dos investidores institucionais é sensível a falhas de paridade e opacidade nas reservas.",
+      "risco": "A investigação da OCC pode resultar apenas em ajustes administrativos sem impacto na solvência, e a recuperação da paridade do USD1 pode ocorrer rapidamente se a BitGo ou a World Liberty injetarem liquidez adicional, invalidando a tese de colapso estrutural.",
+      "proximo_evento": "A decisão final da OCC sobre a concessão da carta de banco nacional (national trust bank charter) para a World Liberty Trust Company, que pode ser modificada, suspensa ou revogada com base nos resultados da revisão do depeg.",
+      "key_numbers": [
+        "USD1 (mínimo): $0.94",
+        "Queda do WLFI (7 dias): -66%",
+        "Queda do WLFI (sábado): -50%",
+        "Desvio da paridade: 6 centavos"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "A Fireblocks divulgou um novo protocolo, o PQB, que reduz drasticamente o custo computacional para realizar pagamentos em Bitcoin com proteção contra ataques quânticos, tornando a tecnologia viável para uso imediato na rede principal.",
+      "mecanismo": "O protocolo PQB substitui a infraestrutura de assinaturas digitais vulneráveis por um esquema de provas matemáticas que custa cerca de US$ 3 por transação, em vez dos US$ 60 do método anterior da StarkWare, permitindo que usuários protejam seus fundos contra futuros computadores quânticos sem a necessidade de uma atualização de protocolo (soft fork) da rede Bitcoin.",
+      "implicacao": "Com a redução de custos e a viabilidade técnica de proteção quântica sem alterar a rede, o setor de infraestrutura de custódia e segurança cripto tende a ganhar relevância, já que a capacidade de oferecer soluções de 'quantum-proofing' acessíveis torna-se um diferencial competitivo para empresas que gerenciam grandes volumes de ativos digitais.",
+      "risco": "O código do PQB é classificado como software de pesquisa não auditado e não recomendado para guardar fundos em produção, além de exigir que as transações sejam enviadas diretamente a mineradores específicos, o que pode limitar sua adoção em larga escala e a segurança prática dos usuários.",
+      "proximo_evento": "Acompanhar o desenvolvimento e a possível adoção da proposta BIP-360 ou do sistema de assinaturas SHRINCS+, cuja proposta concreta é esperada para 2027, que definiriam a solução padrão de longo prazo para a segurança quântica do Bitcoin.",
+      "key_numbers": [
+        "Custo por pagamento PQB: US$ 3",
+        "Custo por pagamento QSB: US$ 60",
+        "Redução de custo: 95%"
+      ],
+      "sentiment": "up"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [
-      "O Franklin New York Intermediate-Term Tax-Free Income Fund publicou seu comentário do terceiro trimestre de 2026.",
-      "O Invesco Short Duration High Yield Municipal Fund publicou seu comentário do terceiro trimestre de 2026.",
-      "O BlackRock Advantage CoreAlpha Bond Fund publicou seu comentário do terceiro trimestre de 2026.",
-      "O Franklin U.S. Government Securities Fund publicou seu comentário do terceiro trimestre de 2026."
-    ],
+    "renda_fixa": [],
     "acoes": [
-      "O Itaú BBA elevou a recomendação das ações do Inter (INBR34) de neutra para outperform e incluiu o banco em sua lista de apostas para 2027, ao lado de Pine (PINE4).",
-      "As bolsas de Nova York fecharam em alta nesta terça-feira (1), com o Dow Jones subindo 0,22% e o S&P 500 avançando 0,81%, impulsionadas pelo setor de tecnologia.",
-      "A aposta de Buffett em empresas de comércio do Japão ajudou a impulsionar a alta do índice Nikkei."
+      "O JPMorgan elevou a recomendação para as ações da Yara, citando demanda favorável e redução de riscos.",
+      "Uma análise destaca que o estilo de investimento de longo prazo de Buffett é mais relevante do que nunca.",
+      "A Inditex, dona da Zara, manteve sua vantagem competitiva com um forte início na temporada de pico de vendas.",
+      "O texto disponibiliza a transcrição da chamada de resultados do terceiro trimestre de 2026 da Industria de Diseño Textil, S.A. (IDEXY)."
     ],
     "cripto": [
-      "A Bowman do Fed alertou que as regras para stablecoins podem não ser finalizadas a tempo da data de início da GENIUS Act.",
-      "A nova liderança bipartidária da CFTC enfrenta desafios antigos na tentativa de entregar resultados para o setor de criptomoedas.",
-      "Um juiz apoiou um prazo de seis semanas para o retorno das criptomoedas envolvidas no hack da Binance.",
-      "A Trump Media tomou emprestados US$ 450 milhões usando Bitcoin como garantia para quitar dívida conversível."
+      "Binance admitiu um atraso na demissão de um executivo relacionado a transferências suspeitas.",
+      "O maior banco da Rússia lançou carteiras com suporte para BTC, ETH e USDT.",
+      "A CryptoQuant relata que as exchanges de criptomoedas mantêm US$ 13,9 bilhões em Bitcoin fora do armazenamento a frio.",
+      "Um pesquisador da Blockstream espera uma proposta de Bitcoin seguro contra quânticos em 2027."
     ],
     "debentures": [],
     "exterior": [
-      "Ações asiáticas perderam momentum enquanto o escrutínio sobre a Nvidia reacende preocupações no comércio de IA.",
-      "O FTSE 100 subiu levemente com a extensão da sequência de alta das mineradoras para a quarta sessão consecutiva.",
-      "A ExxonMobil planeja um aumento de 10% na produção em 2027, atingindo o nível mais alto em pelo menos 50 anos.",
-      "Líderes financeiros afirmam que a saga 'louca' da Nvidia oferece lições sobre governança e segurança nacional."
+      "Petróleo fechou em alta de 4% na terça-feira (1) devido ao aumento das tensões no Oriente Médio, ataques a instalações na Arábia Saudita e a embarcações no Estreito de Ormuz.",
+      "Futuros do Nasdaq e do S&P caíram após a recuada das ações da Nvidia, no contexto da aparição de Huang perante legisladores.",
+      "Ações da Índia encerraram o pregão em queda, com o índice Nifty 50 recuando 0,86%.",
+      "Warren Buffett, investidor bilionário e ícone da Berkshire, faleceu aos 96 anos."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "A atenção deve se concentrar na decisão do Federal Reserve sobre a retomada das operações de compra de títulos de curto prazo (RMP) e na divulgação dos dados de mercado de trabalho dos EUA (payroll) na sexta-feira (4), eventos que podem influenciar a liquidez e a trajetória dos juros de curto prazo. Paralelamente, a cautela com o cenário fiscal brasileiro e o fortalecimento global do dólar continuam pressionando o câmbio local, desviando-o da mediana do Focus para o fim do ano.",
-    "acoes": "O mercado brasileiro enfrenta a pressão de realização de lucros após a alta de novembro e a incerteza sobre a política fiscal, com o PIB do terceiro trimestre sendo o próximo catalisador imediato. Enquanto isso, o fluxo de capital estrangeiro segue ativo, migrando para o Brasil em busca de dividendos e qualidade, o que sustenta a tese de valorização do Ibovespa e a entrada de novos nomes, como o Inter, nas carteiras recomendadas. A recuperação global do apetite por risco, liderada pelo setor de tecnologia em Nova York, oferece um pano de fundo favorável, mas a atenção permanece voltada para a definição da taxa Selic e a nomeação oficial do novo ministro da Fazenda.",
-    "cripto": "O cenário regulatório dos EUA está em transição, com a CFTC buscando eficácia sob nova liderança e o Fed sinalizando atrasos na implementação das regras da GENIUS Act, o que adiciona incerteza institucional ao mercado. Enquanto isso, a pressão de liquidez persiste devido aos saques recorde dos ETFs de Bitcoin e ao uso de criptoativos como colateral para dívidas corporativas, como visto na Trump Media, indicando que a demanda de suporte pode continuar frágil diante dos riscos macroeconômicos.",
+    "renda_fixa": "O foco permanece nos leilões de linha do Banco Central, que visam reduzir a liquidez em moeda estrangeira para pressionar o câmbio para baixo, alinhando-se à mediana de fechamento de 2026 projetada em 5,60 reais por dólar no Boletim Focus. O próximo evento a ser monitorado é o resultado desses leilões e o volume efetivamente contratado nesta quarta-feira (2), seguido pela liquidação das operações em 4 de janeiro de 2027.",
+    "acoes": "O cenário doméstico permanece pressionado pela combinação de PIB em queda e inflação acima da meta, o que limita o espaço para cortes agressivos de juros pelo Copom e reforça a tese de estagflação. Enquanto o mercado aguarda a divulgação oficial do PIB do terceiro trimestre e o IPC-Fipe de novembro, o fluxo de notícias internacionais foca em fundamentos corporativos específicos, como a alta de recomendação da Yara e o desempenho da Inditex, sem novos gatilhos macroeconômicos globais imediatos além do relatório ADP já monitorado.",
+    "cripto": "A categoria apresenta uma dinâmica de tensão entre a infraestrutura institucional e os riscos de segurança e conformidade, evidenciada pela expansão de carteiras cripto em bancos russos e pela exposição de US$ 13,9 bilhões em Bitcoin fora de armazenamento a frio nas exchanges. Enquanto isso, a regulação e a governança corporativa seguem sob escrutínio, com a Binance admitindo falhas no processo de demissão de um executivo e a World Liberty Trust Company aguardando a decisão final da OCC sobre sua carta de banco nacional após o depeg do USD1. No horizonte técnico, a atenção se volta para a segurança quântica, com a expectativa de uma proposta concreta para o Bitcoin em 2027 e a redução de custos computacionais para a proteção de fundos.",
     "debentures": "",
-    "exterior": "O mercado global enfrenta uma combinação de tensões regulatórias e de segurança nacional em torno da Nvidia, que está gerando volatilidade e pausas nos ralis tanto na Ásia quanto na Europa, enquanto a incerteza sobre a sucessão da gestão da Berkshire Hathaway adiciona um fator de risco à confiança institucional. Ao mesmo tempo, o setor de energia mostra força com planos de expansão de produção da ExxonMobil, sugerindo uma rotação de capital para ativos de commodities e infraestrutura. A atenção deve se manter na evolução do escrutínio sobre a Nvidia e nos anúncios de governança corporativa que possam estabilizar a percepção de risco dos investidores.",
+    "exterior": "O mercado global enfrenta uma convergência de choques geopolíticos e de liderança corporativa, com o petróleo subindo 4% devido a ataques na Arábia Saudita e no Estreito de Ormuz, enquanto o setor de tecnologia sofre pressão após o recuo da Nvidia e o falecimento de Warren Buffett. A atenção deve se concentrar na reação dos futuros de ações à audiência de Huang e na evolução das tensões no Oriente Médio, que continuam a adicionar prêmio de risco às commodities energéticas.",
     "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 02/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Technology Services (+0,90% na média) · que mais caiu: Industrial Services (-9,79%)\n• Ações líquidas da B3: média de -2,27% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -1,69%\n\n📈 Maiores altas — ações (top 20):\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +8,67% (R$ 8,27)\n• MEAL3 (INTERNATIONAL MEAL COMPANY ALI) +7,94% (R$ 0,68)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +6,99% (R$ 1,53)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +6,21% (R$ 1,54)\n• MLAS3 (GRUPO MULTI S.A.) +6,09% (R$ 2,44)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) +5,07% (R$ 3,94)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) +4,23% (R$ 0,74)\n• BBAS3 (BCO BRASIL S.A.) +2,82% (R$ 17,15)\n• AMER3 (AMERICANAS S.A) +2,34% (R$ 4,38)\n• LWSA3 (LWSA S.A.) +2,00% (R$ 3,57)\n• PINE4 (BCO PINE S.A.) +1,96% (R$ 11,95)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) +1,92% (R$ 25,00)\n• PRIO3 (PRIO S.A.) +1,49% (R$ 63,99)\n• RECV3 (PETRORECÔNCAVO S.A.) +1,44% (R$ 10,58)\n• SLCE3 (SLC AGRICOLA S.A.) +1,19% (R$ 16,98)\n• BRAV3 (BRAVA ENERGIA S.A.) +1,15% (R$ 13,25)\n• LIGT3 (LIGHT S.A.) +1,14% (R$ 2,66)\n• SEER3 (SER EDUCACIONAL S.A.) +0,85% (R$ 13,11)\n• SANB11 (BCO SANTANDER (BRASIL) S.A.) +0,73% (R$ 27,70)\n• RAIZ55 (RAIZEN S.A.) +0,71% (R$ 0,17)\n📉 Maiores baixas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) -18,79% (R$ 11,50)\n• PMAM3 (PARANAPANEMA S.A.) -15,00% (R$ 0,17)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -12,53% (R$ 7,05)\n• SIMH3 (SIMPAR S.A.) -10,96% (R$ 7,23)\n• RENT3 (LOCALIZA RENT A CAR S.A.) -9,38% (R$ 31,60)\n• SBFG3 (GRUPO SBF SA) -8,43% (R$ 4,67)\n• CAML3 (CAMIL ALIMENTOS S.A.) -8,17% (R$ 5,06)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -7,58% (R$ 0,61)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) -7,20% (R$ 16,51)\n• NATU3 (NATURA COSMETICOS S.A.) -6,57% (R$ 4,41)\n• CEAB3 (CEA MODAS S.A.) -6,11% (R$ 8,61)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) -5,93% (R$ 10,63)\n• AZZA3 (AZZAS 2154 S.A.) -5,90% (R$ 15,80)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) -5,71% (R$ 6,27)\n• BEEF3 (MINERVA S.A.) -5,71% (R$ 3,80)\n• SOJA3 (BOA SAFRA SEMENTES S.A.) -5,56% (R$ 4,93)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) -5,50% (R$ 5,50)\n• TOTS3 (TOTVS S.A.) -5,38% (R$ 35,53)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -5,22% (R$ 11,63)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -5,16% (R$ 3,86)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) +4,36% (R$ 32,07)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) +4,25% (R$ 27,23)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) +4,06% (R$ 43,31)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) +2,26% (R$ 20,40)\n• NASD11 (TREND ETF NASDAQ 100 CLASSE DE) +2,14% (R$ 21,45)\n• IVVB11 (ISHARES S&amp;P 500 CLASSE DE ÍNDI) +1,62% (R$ 468,30)\n• SPXB11 (BTG PACTUAL S&amp;P 500 FUNDO DE Í) +1,55% (R$ 18,31)\n• SPXI11 (IT NOW S&amp;P500® TRN FUNDO DE ÍN) +1,53% (R$ 56,96)\n• SPXU11 (SPXU11) +1,37% (R$ 17,81)\n• ACWI11 (TREND ETF BLOOMBERG ALL COUNTR) +1,18% (R$ 17,98)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VRTM11 (FATOR VERITÀ MULTIESTRATÉGIA F) -13,09% (R$ 5,18)\n• FNOR11 (FNOR11) -9,09% (R$ 0,50)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) -7,35% (R$ 63,00)\n• AAZQ11 (AZ QUEST SOLE FIAGRO - IMOBILI — Fiagro (CRA)) -6,84% (R$ 5,31)\n• SNME11 (SUNO MULTIESTRATÉGIA FUNDO DE ) -5,43% (R$ 8,89)\n• BTCI11 (BTG PACTUAL CRÉDITO IMOBILIÁRI — papel) -5,27% (R$ 8,09)\n• HFOF11 (HEDGE TOP FOFII 3 FUNDO DE INV — FOF) -5,04% (R$ 5,65)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) -5,03% (R$ 4,15)\n• TGAR11 (FUNDO DE INVESTIMENTO IMOBILIÁ) -4,90% (R$ 32,00)\n• RURA11 (ITAÚ ASSET RURAL FIAGRO RESPON — Fiagro (CRA)) -4,77% (R$ 7,38)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,81%\n• Nasdaq (EUA): +1,31%\n• Dow Jones (EUA): +0,22%\n• Euro Stoxx 50 (Europa): +0,51%\n• Nikkei 225 (Japão): +0,46%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +0,87% (US$ 60,142)\n• Ethereum: +1,26% (US$ 1,683)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 03/11 · DY 12m ~10,2%"
+  "radar": "📊 Radar do Mercado · 02/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Technology Services (+0,90% na média) · que mais caiu: Industrial Services (-9,79%)\n• Ações líquidas da B3: média de -2,27% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -1,69%\n\n📈 Maiores altas — ações (top 20):\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +8,67% (R$ 8,27)\n• MEAL3 (INTERNATIONAL MEAL COMPANY ALI) +7,94% (R$ 0,68)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +6,99% (R$ 1,53)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +6,21% (R$ 1,54)\n• MLAS3 (GRUPO MULTI S.A.) +6,09% (R$ 2,44)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) +5,07% (R$ 3,94)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) +4,23% (R$ 0,74)\n• BBAS3 (BCO BRASIL S.A.) +2,82% (R$ 17,15)\n• AMER3 (AMERICANAS S.A) +2,34% (R$ 4,38)\n• LWSA3 (LWSA S.A.) +2,00% (R$ 3,57)\n• PINE4 (BCO PINE S.A.) +1,96% (R$ 11,95)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) +1,92% (R$ 25,00)\n• PRIO3 (PRIO S.A.) +1,49% (R$ 63,99)\n• RECV3 (PETRORECÔNCAVO S.A.) +1,44% (R$ 10,58)\n• SLCE3 (SLC AGRICOLA S.A.) +1,19% (R$ 16,98)\n• BRAV3 (BRAVA ENERGIA S.A.) +1,15% (R$ 13,25)\n• LIGT3 (LIGHT S.A.) +1,14% (R$ 2,66)\n• SEER3 (SER EDUCACIONAL S.A.) +0,85% (R$ 13,11)\n• SANB11 (BCO SANTANDER (BRASIL) S.A.) +0,73% (R$ 27,70)\n• RAIZ55 (RAIZEN S.A.) +0,71% (R$ 0,17)\n📉 Maiores baixas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) -18,79% (R$ 11,50)\n• PMAM3 (PARANAPANEMA S.A.) -15,00% (R$ 0,17)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -12,53% (R$ 7,05)\n• SIMH3 (SIMPAR S.A.) -10,96% (R$ 7,23)\n• RENT3 (LOCALIZA RENT A CAR S.A.) -9,38% (R$ 31,60)\n• SBFG3 (GRUPO SBF SA) -8,43% (R$ 4,67)\n• CAML3 (CAMIL ALIMENTOS S.A.) -8,17% (R$ 5,06)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -7,58% (R$ 0,61)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) -7,20% (R$ 16,51)\n• NATU3 (NATURA COSMETICOS S.A.) -6,57% (R$ 4,41)\n• CEAB3 (CEA MODAS S.A.) -6,11% (R$ 8,61)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) -5,93% (R$ 10,63)\n• AZZA3 (AZZAS 2154 S.A.) -5,90% (R$ 15,80)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) -5,71% (R$ 6,27)\n• BEEF3 (MINERVA S.A.) -5,71% (R$ 3,80)\n• SOJA3 (BOA SAFRA SEMENTES S.A.) -5,56% (R$ 4,93)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) -5,50% (R$ 5,50)\n• TOTS3 (TOTVS S.A.) -5,38% (R$ 35,53)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -5,22% (R$ 11,63)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -5,16% (R$ 3,86)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) +4,36% (R$ 32,07)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) +4,25% (R$ 27,23)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) +4,06% (R$ 43,31)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) +2,26% (R$ 20,40)\n• NASD11 (TREND ETF NASDAQ 100 CLASSE DE) +2,14% (R$ 21,45)\n• IVVB11 (ISHARES S&amp;P 500 CLASSE DE ÍNDI) +1,62% (R$ 468,30)\n• SPXB11 (BTG PACTUAL S&amp;P 500 FUNDO DE Í) +1,55% (R$ 18,31)\n• SPXI11 (IT NOW S&amp;P500® TRN FUNDO DE ÍN) +1,53% (R$ 56,96)\n• SPXU11 (SPXU11) +1,37% (R$ 17,81)\n• ACWI11 (TREND ETF BLOOMBERG ALL COUNTR) +1,18% (R$ 17,98)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VRTM11 (FATOR VERITÀ MULTIESTRATÉGIA F) -13,09% (R$ 5,18)\n• FNOR11 (FNOR11) -9,09% (R$ 0,50)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) -7,35% (R$ 63,00)\n• AAZQ11 (AZ QUEST SOLE FIAGRO - IMOBILI — Fiagro (CRA)) -6,84% (R$ 5,31)\n• SNME11 (SUNO MULTIESTRATÉGIA FUNDO DE ) -5,43% (R$ 8,89)\n• BTCI11 (BTG PACTUAL CRÉDITO IMOBILIÁRI — papel) -5,27% (R$ 8,09)\n• HFOF11 (HEDGE TOP FOFII 3 FUNDO DE INV — FOF) -5,04% (R$ 5,65)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) -5,03% (R$ 4,15)\n• TGAR11 (FUNDO DE INVESTIMENTO IMOBILIÁ) -4,90% (R$ 32,00)\n• RURA11 (ITAÚ ASSET RURAL FIAGRO RESPON — Fiagro (CRA)) -4,77% (R$ 7,38)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,81%\n• Nasdaq (EUA): +1,31%\n• Dow Jones (EUA): +0,22%\n• Euro Stoxx 50 (Europa): +0,63%\n• Nikkei 225 (Japão): +0,46%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +0,08% (US$ 59,669)\n• Ethereum: +0,41% (US$ 1,668)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 03/11 · DY 12m ~10,2%"
 }
