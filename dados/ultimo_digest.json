@@ -1,176 +1,237 @@
 {
-  "gerado_em": "2026-12-02T11:19:07.744422+00:00",
+  "gerado_em": "2026-12-03T11:20:31.622604+00:00",
   "itens": [
     {
-      "title": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
+      "title": "OceanPact (OPCT3) aprova emissão de R$ 500 milhões em debêntures para reorganizar dívidas e reforçar caixa",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
+      "link": "https://www.moneytimes.com.br/oceanpact-opct3-aprova-emissao-de-r-500-milhoes-em-debentures-para-reorganizar-dividas-e-reforcar-caixa-bdap/",
+      "categorias": [
+        "debentures"
+      ],
+      "resumo": "A OceanPact aprovou a emissão de R$ 500 milhões em debêntures para antecipar o resgate de passivos de curto prazo e reforçar sua liquidez. A operação visa reduzir a pressão sobre o caixa da companhia e reestruturar sua dívida.",
+      "mecanismo": "Ao emitir dívida de longo prazo (5 anos) para quitar obrigações de curto prazo (notas comerciais e NCE), a empresa estica a maturidade de sua dívida e elimina o risco de refinanciamento imediato. Isso melhora a estrutura de capital e a capacidade de pagamento, o que tende a ser visto positivamente pelo mercado, reduzindo a percepção de risco de crédito e potencialmente estreitando o spread exigido em futuras captações, mesmo com a Selic projetada em 13,75%.",
+      "implicacao": "Para o setor de infraestrutura e serviços marítimos, a capacidade de reorganizar passivos com sucesso sugere que empresas com boa governança e fluxo de caixa resiliente conseguem acessar o mercado de dívida mesmo em ambiente de juros elevados, o que pode sustentar a valorização de ativos do setor que demonstrem solidez financeira.",
+      "risco": "O principal risco é a execução da oferta, caso a demanda dos investidores profissionais seja fraca, forçando a companhia a aceitar um spread máximo de 1,75% a.a. sobre o DI, o que aumentaria significativamente o custo da dívida e pressionaria a rentabilidade futura.",
+      "proximo_evento": "Conclusão do bookbuilding para definição do spread final da remuneração e a data de integralização das debêntures, que deve ocorrer em breve após o registro automático na CVM.",
+      "key_numbers": [
+        "Valor da emissão: R$ 500 milhões",
+        "Vencimento: 2031",
+        "Spread máximo: 1,75% a.a.",
+        "Selic (Focus): 13.75%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Tempo real: Ibovespa acompanha dados de produção industrial",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "A expectativa de contração do PIB brasileiro no terceiro trimestre, somada à incerteza sobre a postura do Federal Reserve diante de dados de emprego fortes nos EUA, pressionou o Ibovespa e fortaleceu o dólar nesta quarta-feira.",
-      "mecanismo": "A combinação de atividade econômica em desaceleração (PIB projetado em queda) com inflação acima do teto da meta (IPCA projetado em 5,17%) reforça a tese de estagflação, o que limita o espaço para cortes agressivos de juros pelo Copom; simultaneamente, um mercado de trabalho resiliente nos EUA pode exigir uma postura mais dura do Fed, elevando as taxas globais e pressionando o câmbio e os juros domésticos.",
-      "implicacao": "Com a perspectiva de juros reais elevados por mais tempo devido à estagflação, ativos sensíveis a taxas de juros, como o setor imobiliário e empresas de capital intensivo, tendem a enfrentar pressão de valuation, enquanto commodities como petróleo (Brent a US$ 96,14) podem se beneficiar do cenário de incerteza global e demanda resiliente.",
-      "risco": "O cenário de estagflação pode ser invalidado se o PIB oficial mostrar resiliência maior que a projetada ou se o Fed sinalizar tolerância a inflação mais alta, o que poderia reverter a pressão sobre o câmbio e aliviar as expectativas de juros altos.",
-      "proximo_evento": "Divulgação oficial do PIB do terceiro trimestre do Brasil, prevista para as 9h desta quarta-feira (2).",
+      "resumo": "O mercado brasileiro monitora os dados de produção industrial de outubro e as falas do presidente Lula sobre a PEC da Segurança Pública, buscando sinais sobre a sustentabilidade fiscal e a atividade econômica.",
+      "mecanismo": "A produção industrial é um termômetro da atividade econômica que, somada às sinalizações do governo sobre o controle das contas públicas, influencia a percepção de risco soberano e a trajetória da Selic, que o mercado projeta em 13,75% ao final de 2026, impactando diretamente o custo de capital e a valuation das ações.",
+      "implicacao": "Se os dados industriais confirmarem resiliência e as falas do governo reforçarem a disciplina fiscal, o setor de bancos e empresas de consumo tendem a se beneficiar, pois a confiança no arcabouço fiscal reduz o prêmio de risco e sustenta o crescimento projetado de 1,69% para o PIB.",
+      "risco": "Falhas na produção industrial ou declarações do governo que sugiram relaxamento no controle fiscal podem elevar o prêmio de risco, pressionar o câmbio e forçar o mercado a revisar para cima as expectativas de inflação, que já estão em 5,17%.",
+      "proximo_evento": "Divulgação dos dados de produção industrial de outubro e dos índices PMI de serviços e composto do Brasil, além das falas do presidente Lula na sessão solene do Congresso.",
       "key_numbers": [
-        "PIB 3T (projeção): -0,2%",
-        "IPCA 2026 (Focus): 5,17%",
-        "Selic 2026 (Focus): 13,75%",
-        "Dólar à vista: R$ 5,5865"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/",
-      "categorias": [
-        "acoes"
-      ],
-      "resumo": "O mercado brasileiro enfrenta a divulgação de um PIB do terceiro trimestre em contração, o que, somado à inflação acima do teto da meta, intensifica o debate sobre um cenário de estagflação para o próximo ano.",
-      "mecanismo": "A combinação de atividade econômica em queda (PIB negativo) com inflação persistente (IPCA projetado em 5,17% no Focus) cria um dilema para o Banco Central: cortar juros para estimular a economia pode piorar a inflação, enquanto mantê-los altos (Selic projetada em 13,75%) pode aprofundar a recessão, pressionando a rentabilidade de ativos de risco e a confiança do investidor.",
-      "implicacao": "Em um cenário de estagflação com juros reais elevados, o setor de consumo discricionário e empresas alavancadas tendem a sofrer, pois o custo de capital alto e a renda estagnada limitam a capacidade de investimento e o consumo das famílias.",
-      "risco": "O risco principal é que a contração do PIB seja interpretada como um choque temporário que force o Banco Central a antecipar cortes na Selic, o que poderia reverter a pressão negativa sobre os ativos de risco e fortalecer a tese de recuperação.",
-      "proximo_evento": "Divulgação do IPC-Fipe de novembro e do fluxo cambial semanal pelo Banco Central nesta quarta-feira (2), além do relatório ADP de empregos nos EUA.",
-      "key_numbers": [
-        "PIB 3T (projeção): -0,2%",
-        "IPCA 2026 (Focus): 5,17%",
-        "Selic 2026 (Focus): 13,75%",
-        "JCP Vibra: R$ 0,4655 por ação"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bolsas da Ásia fecham sem direção única após recuperação de ações de tecnologia em NY",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-sem-direcao-unica-apos-recuperacao-de-acoes-de-tecnologia-em-ny-fets/",
-      "categorias": [
-        "exterior"
-      ],
-      "resumo": "Os mercados asiáticos encerraram o pregão de forma mista, com alta em Coreia do Sul, Japão e China continental, mas queda em Hong Kong e Taiwan, refletindo a recuperação seletiva do setor de tecnologia após o forte desempenho em Nova York.",
-      "mecanismo": "A recuperação das ações de tecnologia e IA em Wall Street impulsionou os pares asiáticos, mas o teto de alta foi limitado pelas preocupações regulatórias surgidas após o depoimento do CEO da Nvidia ao Congresso dos EUA, o que sugere que o apetite por risco no setor de semicondutores está condicionado à clareza sobre a fiscalização futura.",
-      "implicacao": "Com a incerteza regulatória pairando sobre o setor, a classe de ativos de tecnologia e semicondutores tende a operar com maior volatilidade e dispersão, já que o fluxo de capital está se tornando mais seletivo e sensível a riscos de compliance e fiscalização governamental.",
-      "risco": "A tese de recuperação do setor pode ser invalidada se a fiscalização regulatória sobre as fabricantes de chips se intensificar de forma concreta, resultando em restrições de exportação ou multas que impactem diretamente a margem de lucro das empresas.",
-      "proximo_evento": "Novos desdobramentos regulatórios ou declarações de parlamentares dos EUA sobre a audiência com a Nvidia, além dos próximos relatórios trimestrais das grandes empresas de semicondutores asiáticas.",
-      "key_numbers": [
-        "Nikkei 225: 60.632,73 pontos",
-        "Kospi: 5.348,86 pontos",
-        "Xangai Composto: 3.667,76 pontos",
-        "PIB Austrália (trimestral): 0,3%"
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.1715%",
+        "PIB (crescimento no ano): 1.6952%",
+        "Câmbio R$/US$ (fim do ano): 5.6%"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "BC fará leilões de linha no total de até US$ 2 bilhões nesta quarta-feira",
+      "title": "Bolsas de NY fecham sem direção única em meio à pressão do setor de tecnologia",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bc-fara-leiloes-de-linha-no-total-de-ate-us-2-bilhoes-nesta-quarta-feira-fets/",
+      "link": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-sem-direcao-unica-em-meio-a-pressao-do-setor-de-tecnologia-davs/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "Os mercados de Nova York encerraram a sessão com resultados mistos, impulsionados por ganhos em setores de energia e mineração, enquanto o setor de tecnologia sofreu perdas devido a investigações sobre a Nvidia e ao aumento dos rendimentos dos Treasurys.",
+      "mecanismo": "A pressão sobre as ações de tecnologia, liderada pela Nvidia após acusações de desvio de chips para a China e intimação do Departamento de Justiça, combinada com a alta nos yields dos Treasurys, limitou a recuperação do Nasdaq; simultaneamente, a intensificação das tensões geopolíticas no Oriente Médio elevou os preços do petróleo, beneficiando empresas do setor de energia e metais, o que resultou em um fechamento sem direção única para os principais índices.",
+      "implicacao": "Com a incerteza regulatória pressionando o setor de tecnologia e a alta dos juros de referência nos EUA limitando a expansão de múltiplos, a rotação de capital tende a favorecer setores defensivos e commodities, como energia e mineração, que se beneficiam da tensão geopolítica e da recuperação dos preços das matérias-primas.",
+      "risco": "Se a investigação sobre a Nvidia se expandir para outras grandes empresas de semicondutores ou se a alta dos yields for interpretada como sinal de inflação persistente e não de crescimento, o setor de tecnologia pode sofrer uma correção mais acentuada, arrastando o mercado como um todo para baixo.",
+      "proximo_evento": "Novos desdobramentos da investigação do Departamento de Justiça dos EUA sobre a Nvidia e possíveis atualizações nas expectativas de inflação que impactem os yields dos Treasurys.",
+      "key_numbers": [
+        "Dow Jones: 51.257,32 pontos",
+        "S&P 500: 7.401,26 pontos",
+        "Nasdaq: 24.689,01 pontos",
+        "Nvidia: -3%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Ibovespa fecha em queda de 1,15% com PIB abaixo das expectativas",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-115-com-pib-abaixo-das-expectativas-davs/",
+      "categorias": [
+        "acoes"
+      ],
+      "resumo": "O Ibovespa recuou 1,15% após a divulgação de que a economia brasileira encolheu 0,4% no terceiro trimestre, um resultado pior do que o esperado pelo mercado. A queda refletiu o impacto imediato da desaceleração econômica sobre as expectativas de lucro das empresas, especialmente no varejo.",
+      "mecanismo": "A contração do PIB acima do previsto sinaliza uma demanda doméstica mais fraca, o que pressiona os lucros corporativos no curto prazo e aumenta a aversão a risco em ativos cíclicos. Embora esse cenário possa antecipar discussões sobre cortes na Selic (atualmente projetada em 13,75% para o fim de 2026), o efeito imediato foi negativo para a bolsa, enquanto o dólar permaneceu estável em R$ 5,5873, indicando que o mercado ainda não precifica totalmente a mudança de ciclo de juros.",
+      "implicacao": "Com a economia desacelerando e a Selic mantida em patamares elevados (mediana de 13,75%), o setor de varejo tende a enfrentar margens comprimidas e menor consumo, enquanto setores defensivos e exportadores, menos sensíveis à demanda interna, podem atrair fluxos de capital em busca de proteção.",
+      "risco": "A falta de medidas concretas de ajuste fiscal pode elevar o prêmio de risco soberano, invalidando a tese de que a queda do PIB levará rapidamente a cortes de juros, o que manteria o custo de crédito alto e pressionaria ainda mais os ativos de risco.",
+      "proximo_evento": "Reunião do Federal Reserve (Fed) na próxima semana, que pode resultar em alta dos juros americanos, e a divulgação dos próximos dados de inflação (IPCA) para avaliar a trajetória da Selic.",
+      "key_numbers": [
+        "Ibovespa: -1,15%",
+        "PIB 3T26: -0,4%",
+        "Dólar: R$ 5,5873",
+        "Selic (Focus): 13,75%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Petróleo fecha em alta com ataques a embarcações no Estreito de Ormuz e novas ameaças do Irã",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/petroleo-fecha-em-alta-com-ataques-a-embarcacoes-no-estreito-de-ormuz-e-novas-ameacas-do-ira-davs/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "O petróleo encerrou a sessão em alta, estendendo os ganhos da véspera, impulsionado pela escalada das tensões no Estreito de Ormuz e por novas ameaças iranianas contra a infraestrutura energética regional.",
+      "mecanismo": "Os ataques a embarcações no Estreito de Ormuz e as ameaças de Teerã introduzem um prêmio de risco geopolítico significativo nos preços, pois elevam a percepção de risco de interrupção no fluxo de suprimentos do Golfo Pérsico, mesmo que o sistema de escolta naval e oleodutos alternativos esteja, por ora, mantendo o escoamento e limitando a valorização extrema.",
+      "implicacao": "Com a manutenção de preços elevados e incerteza geopolítica, o setor de energia e as commodities tendem a se beneficiar de prêmios de risco, enquanto a pressão sobre o custo de insumos pode reforçar a rigidez inflacionária, desafiando a trajetória de queda da Selic projetada em 13,75% para o fim de 2026.",
+      "risco": "A tese de alta de preços pode ser invalidada se as negociações entre EUA e Irã avançarem rapidamente ou se o escoamento via escolta naval e oleodutos se mostrar suficiente para garantir um excedente de oferta global, anulando o prêmio de risco.",
+      "proximo_evento": "Novas atualizações sobre a segurança no Estreito de Ormuz, possíveis respostas militares ou diplomáticas dos EUA e do Irã, e a divulgação dos próximos dados de estoques de petróleo nos EUA.",
+      "key_numbers": [
+        "WTI (janeiro): US$ 86,99",
+        "Brent (fevereiro): US$ 95,33",
+        "Selic (fim de 2026): 13,75%",
+        "IPCA (fim de 2026): 5,1715%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Dólar fecha perto da estabilidade, a R$ 5,5873, após PIB fraco e intervenções do BC",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/dolar-fecha-perto-da-estabilidade-a-r-55873-apos-pib-fraco-e-intervencoes-do-bc-davs/",
       "categorias": [
         "renda_fixa"
       ],
-      "resumo": "O Banco Central anunciou a realização de dois leilões de linha nesta quarta-feira, com volume total de até US$ 2 bilhões, visando a liquidação em janeiro de 2027 e recompras escalonadas até outubro do mesmo ano.",
-      "mecanismo": "A oferta de dólares no mercado à vista por parte do BC busca reduzir a liquidez em moeda estrangeira disponível para arbitragem e especulação, o que tende a pressionar o câmbio para baixo no curto prazo, alinhando-se à mediana de fechamento de 2026 projetada em 5,60 reais por dólar no Boletim Focus.",
-      "implicacao": "Com a intervenção direta do BC para conter a valorização do real, ativos dolarizados e exportadores tendem a enfrentar pressão negativa, enquanto importadores e detentores de dívida em moeda estrangeira podem se beneficiar da estabilidade ou desvalorização cambial.",
-      "risco": "Se o mercado interpretar a operação como sinal de fragilidade nas reservas ou de necessidade de intervenção constante, pode haver aumento da aversão ao risco e pressão sobre o câmbio no sentido oposto ao esperado.",
-      "proximo_evento": "Resultado dos leilões e volume efetivamente contratado nesta quarta-feira (2), seguido pela liquidação das operações em 4 de janeiro de 2027.",
+      "resumo": "O dólar fechou estável a R$ 5,5873 após o PIB do 3º trimestre de 2026 registrar queda de 0,4% na base trimestral, resultado inferior ao esperado pelo mercado, enquanto o Banco Central realizou leilões de venda de dólares para conter a volatilidade cambial.",
+      "mecanismo": "A surpresa negativa do PIB (queda de 0,4% vs. expectativa de -0,2%) reforça a visão de uma economia em desaceleração, o que historicamente pressiona a moeda local; contudo, a intervenção direta do BC com a venda de até US$ 2 bilhões em swaps atuou como âncora, evitando que o fluxo de saída de capitais provocasse uma alta mais acentuada do câmbio, mantendo-o próximo da mediana do Focus (R$ 5,60).",
+      "implicacao": "Com a atividade econômica mais fraca que o projetado, o setor de crédito e empresas sensíveis ao ciclo econômico tendem a enfrentar pressão, já que a combinação de PIB em queda e Selic elevada (mediana de 13,75% no Focus) restringe o acesso a financiamento e reduz a demanda por bens duráveis.",
+      "risco": "A intervenção do BC pode ser vista como insuficiente se o fluxo cambial negativo persistir, o que poderia levar a uma desvalorização mais abrupta do real e a uma escalada na inflação importada, invalidando a tese de estabilidade cambial.",
+      "proximo_evento": "Próxima divulgação do IPCA (inflação oficial) e a reunião do Copom para definição da taxa Selic, dado que a fraqueza do PIB pode influenciar a trajetória de juros.",
       "key_numbers": [
-        "Volume total dos leilões: US$ 2 bilhões",
-        "Liquidação das vendas: 4 de janeiro de 2027",
-        "Recompra Leilão A: 2 de fevereiro de 2027",
-        "Recompra Leilão B: 4 de outubro de 2027"
+        "Dólar: R$ 5,5873",
+        "PIB 3T26 (t/t): -0,4%",
+        "Intervenção BC: US$ 2 bilhões",
+        "Selic (Focus): 13,75%"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Preços do petróleo sobem cerca de 1% após ataques a embarcações no Estreito de Ormuz",
+      "title": "Ouro fecha em alta de 1,43% apesar das apostas de aumento dos juros nos EUA; saiba o que puxou o preço",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/precos-do-petroleo-sobem-cerca-de-1-apos-ataques-a-embarcacoes-no-estreito-de-ormuz-fets/",
+      "link": "https://www.moneytimes.com.br/ouro-fecha-em-alta-de-143-apesar-das-apostas-de-aumento-dos-juros-nos-eua-davs/",
       "categorias": [
-        "exterior"
+        "renda_fixa"
       ],
-      "resumo": "Ataques com minas marítimas no Estreito de Ormuz elevaram o prêmio de risco geopolítico, impulsionando os preços do petróleo Brent e WTI em aproximadamente 1% nesta quarta-feira.",
-      "mecanismo": "A interrupção física do fluxo de petróleo por um ponto estratégico de estrangulamento adiciona um prêmio de risco imediato aos contratos futuros, superando temporariamente os fundamentos de oferta que, segundo a ExxonMobil, tendem a aumentar em 2027 com novos projetos na Guiana e no Permiano.",
-      "implicacao": "Com a elevação do prêmio de risco geopolítico, o setor de energia e as commodities tendem a se valorizar, já que a incerteza sobre a continuidade do abastecimento global pressiona os preços à frente, beneficiando produtores e exportadores de petróleo.",
-      "risco": "O cenário de alta pode ser invalidado se a oferta global aumentar mais rápido que o esperado ou se a demanda chinesa, que pode ter atingido seu pico, continuar fraca, anulando o impacto do prêmio de risco.",
-      "proximo_evento": "Novos comunicados da Guarda Revolucionária do Irã sobre a navegação no Estreito de Ormuz e a divulgação dos dados oficiais de estoques de petróleo dos EUA pela EIA.",
+      "resumo": "O ouro subiu 1,43% nesta quarta-feira, alcançando US$ 3.679,50, mesmo com o dólar forte e yields elevados nos EUA, impulsionado por dados econômicos robustos e tensões geopolíticas no Oriente Médio.",
+      "mecanismo": "Dados fortes de PMI e emprego nos EUA elevaram o dólar e o yield da T-note de 10 anos acima de 5%, o que normalmente pressiona o ouro; contudo, a demanda por proteção contra a guerra no Irã e a expectativa de altas de juros do Fed criaram um cenário misto onde o metal manteve alta moderada, enquanto a prata avançou mais (3,35%) refletindo sensibilidade a riscos de inflação e oferta.",
+      "implicacao": "Com o dólar forte e juros reais elevados nos EUA, a classe de ativos de metais preciosos tende a enfrentar resistência de curto prazo, já que o custo de oportunidade de segurar ouro (sem rendimento) aumenta, embora a demanda estratégica de bancos centrais possa sustentar preços no longo prazo.",
+      "risco": "Um relatório de emprego (payroll) mais fraco do que o esperado nos EUA poderia reverter a expectativa de altas de juros, enfraquecendo o dólar e permitindo um avanço mais expressivo do ouro, invalidando a tese de resistência de curto prazo.",
+      "proximo_evento": "Reunião do Federal Reserve (Fed) na próxima semana, onde o mercado precifica uma alta de juros, seguida de outras duas antes de junho.",
       "key_numbers": [
-        "Brent: US$ 96,13",
-        "WTI: US$ 87,81",
-        "Alta Brent: 1,41%",
-        "Alta WTI: 1,62%"
+        "Ouro (fev): US$ 3.679,50",
+        "Prata (mar): US$ 44,725",
+        "Yield T-note 10 anos: >5%",
+        "Projeção UBS ouro 2027: US$ 5.000"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "O regulador bancário dos EUA (OCC) iniciou uma investigação sobre a perda temporária da paridade do stablecoin USD1, ligado à família Trump, enquanto a empresa busca uma carta de banco nacional para assumir a emissão da moeda digital da BitGo.",
-      "mecanismo": "A desvalorização do USD1 para $0,94 ocorreu porque credores retiraram fundos da plataforma Dolomite, onde a World Liberty usava seu token de governança (WLFI) como colateral, gerando uma corrida de saques que expôs a fragilidade da estrutura de reservas e a dependência de arranjos de 'white label' supervisionados pela OCC.",
-      "implicacao": "Com a incerteza regulatória e a exposição a riscos de contraparte em plataformas de empréstimo descentralizadas, a classe de ativos de stablecoins ligados a projetos políticos ou com estruturas de governança complexas tende a sofrer desvalorização e perda de liquidez, já que a confiança dos investidores institucionais é sensível a falhas de paridade e opacidade nas reservas.",
-      "risco": "A investigação da OCC pode resultar apenas em ajustes administrativos sem impacto na solvência, e a recuperação da paridade do USD1 pode ocorrer rapidamente se a BitGo ou a World Liberty injetarem liquidez adicional, invalidando a tese de colapso estrutural.",
-      "proximo_evento": "A decisão final da OCC sobre a concessão da carta de banco nacional (national trust bank charter) para a World Liberty Trust Company, que pode ser modificada, suspensa ou revogada com base nos resultados da revisão do depeg.",
+      "resumo": "O Bitcoin recuou abaixo de US$ 56 mil após agências de segurança dos EUA alertarem para a necessidade urgente de adotar criptografia resistente a ataques quânticos, desencadeando uma onda de liquidações no mercado de criptoativos.",
+      "mecanismo": "O alerta da NSA sobre vulnerabilidades em sistemas criptográficos, impulsionado por avanços em modelos de IA, gerou pânico imediato entre traders, resultando em US$ 810 milhões em liquidações em 24 horas e pressionando o preço para baixo, enquanto o volume de vendas em futuros supera o de compras nas principais exchanges, indicando que o fluxo de capital está saindo do ativo em meio ao medo de obsolescência tecnológica.",
+      "implicacao": "Com o sentimento em 'medo extremo' e pressão vendedora dominante, a classe de ativos de criptomoedas de alta volatilidade tende a sofrer desvalorização adicional no curto prazo, já que a incerteza regulatória e tecnológica afasta capital de risco em favor de ativos mais seguros, enquanto o mercado aguarda clareza sobre a real ameaça à segurança digital.",
+      "risco": "O raciocínio de queda pode ser invalidado se as agências confirmarem rapidamente que as vulnerabilidades são teóricas e não exploráveis na prática, o que poderia reverter o fluxo de capital e provocar um 'short squeeze' violento.",
+      "proximo_evento": "Acompanhar a reação do preço ao nível de suporte de US$ 53.000 (preço realizado) e possíveis novos comunicados técnicos da NSA ou CISA detalhando o escopo das vulnerabilidades descobertas.",
       "key_numbers": [
-        "USD1 (mínimo): $0.94",
-        "Queda do WLFI (7 dias): -66%",
-        "Queda do WLFI (sábado): -50%",
-        "Desvio da paridade: 6 centavos"
+        "Bitcoin: US$ 55.768",
+        "Liquidações 24h: US$ 810 milhões",
+        "Índice Medo e Ganância: 13/100",
+        "Suporte Realizado: US$ 53.000"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "A Fireblocks divulgou um novo protocolo, o PQB, que reduz drasticamente o custo computacional para realizar pagamentos em Bitcoin com proteção contra ataques quânticos, tornando a tecnologia viável para uso imediato na rede principal.",
-      "mecanismo": "O protocolo PQB substitui a infraestrutura de assinaturas digitais vulneráveis por um esquema de provas matemáticas que custa cerca de US$ 3 por transação, em vez dos US$ 60 do método anterior da StarkWare, permitindo que usuários protejam seus fundos contra futuros computadores quânticos sem a necessidade de uma atualização de protocolo (soft fork) da rede Bitcoin.",
-      "implicacao": "Com a redução de custos e a viabilidade técnica de proteção quântica sem alterar a rede, o setor de infraestrutura de custódia e segurança cripto tende a ganhar relevância, já que a capacidade de oferecer soluções de 'quantum-proofing' acessíveis torna-se um diferencial competitivo para empresas que gerenciam grandes volumes de ativos digitais.",
-      "risco": "O código do PQB é classificado como software de pesquisa não auditado e não recomendado para guardar fundos em produção, além de exigir que as transações sejam enviadas diretamente a mineradores específicos, o que pode limitar sua adoção em larga escala e a segurança prática dos usuários.",
-      "proximo_evento": "Acompanhar o desenvolvimento e a possível adoção da proposta BIP-360 ou do sistema de assinaturas SHRINCS+, cuja proposta concreta é esperada para 2027, que definiriam a solução padrão de longo prazo para a segurança quântica do Bitcoin.",
+      "resumo": "O Bitcoin recuou para abaixo de US$ 60 mil, atingindo um mínimo intradiário de US$ 59.165, impulsionado pela queda nas ações de tecnologia dos EUA após controvérsias envolvendo o CEO da Nvidia em depoimento ao Congresso.",
+      "mecanismo": "A admissão do CEO da Nvidia de que chips foram desviados para a China, contradizendo declarações anteriores, gerou desconfiança no setor de semicondutores e IA, levando a uma venda generalizada em ações de tecnologia que arrastou o Bitcoin, dado o forte correlacionamento entre ativos de risco e o apetite por tecnologia no mercado atual.",
+      "implicacao": "Com a pressão sobre o setor de semicondutores e a percepção de que o tema de IA pode ter atingido um pico, ativos de alta beta e criptomoativas tendem a sofrer com a redução do apetite por risco, enquanto commodities como petróleo podem se beneficiar de tensões geopolíticas paralelas que sustentam preços elevados.",
+      "risco": "A correlação entre Bitcoin e ações de tecnologia pode se romper se o mercado interpretar a queda da Nvidia como um evento isolado regulatório, permitindo que o Bitcoin recupere sua narrativa independente de alta liquidez global.",
+      "proximo_evento": "Divulgação dos dados de emprego não agrícola (Nonfarm Payrolls) dos EUA para novembro, agendada para sexta-feira às 13h30 UTC, que pode servir de catalisador para nova volatilidade.",
       "key_numbers": [
-        "Custo por pagamento PQB: US$ 3",
-        "Custo por pagamento QSB: US$ 60",
-        "Redução de custo: 95%"
+        "BTC intraday low: US$ 59.165",
+        "Nvidia stock drop: 4%",
+        "Brent crude: US$ 96.55",
+        "US 10-year Treasury yield: 5.09%"
       ],
-      "sentiment": "up"
+      "sentiment": "down"
+    },
+    {
+      "title": "Alexandria Real Estate Equities, Inc. (ARE) Analyst/Investor Day - Slideshow",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4974392-alexandria-real-estate-equities-inc-are-analyst-investor-day-slideshow?source=feed_all_articles",
+      "categorias": [
+        "imobiliario"
+      ],
+      "resumo": "A Alexandria Real Estate Equities publicou o material de apresentação de seu dia de analistas e investidores, um evento corporativo focado em detalhar a estratégia e as métricas da empresa.",
+      "mecanismo": "A divulgação do slide deck serve para alinhar as expectativas do mercado sobre a performance da companhia, mas o texto fornecido não contém dados financeiros específicos, projeções de crescimento ou mudanças na estratégia que permitam deduzir um impacto imediato nos preços dos ativos ou na dinâmica setorial.",
+      "implicacao": "Como o evento é corporativo e não há dados macroeconômicos ou setoriais novos no texto, não há impacto direto identificável na classe de ativos de REITs ou no setor imobiliário em geral, mantendo a neutralidade até a confirmação dos resultados financeiros.",
+      "risco": "O risco principal é a interpretação equivocada de que a simples publicação do material implica uma mudança positiva na tese de investimento, quando na verdade pode haver divergência entre as projeções apresentadas e a execução real da empresa.",
+      "proximo_evento": "A divulgação dos resultados trimestrais oficiais da empresa ou a próxima reunião de balanço, onde os números apresentados no dia de analistas serão validados contra as metas.",
+      "key_numbers": [],
+      "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [],
+    "renda_fixa": [
+      "O artigo 'Rates Spark' discute como as taxas reais elevaram os rendimentos globais enquanto os spreads franceses se estreitaram.",
+      "O texto 'The Cost Of Disruption' aborda o que está oculto dentro dos ETFs de títulos.",
+      "O comentário do BlackRock New Jersey Municipal Bond Fund refere-se ao terceiro trimestre de 2026.",
+      "O 'November Income Review' lista 14 pagadores de renda de alto rendimento, indicando que a maioria está disponível para compra."
+    ],
     "acoes": [
-      "O JPMorgan elevou a recomendação para as ações da Yara, citando demanda favorável e redução de riscos.",
-      "Uma análise destaca que o estilo de investimento de longo prazo de Buffett é mais relevante do que nunca.",
-      "A Inditex, dona da Zara, manteve sua vantagem competitiva com um forte início na temporada de pico de vendas.",
-      "O texto disponibiliza a transcrição da chamada de resultados do terceiro trimestre de 2026 da Industria de Diseño Textil, S.A. (IDEXY)."
+      "O Ibovespa em dólar caiu nesta quinta-feira (3) enquanto o mercado local acompanhava a participação do presidente Lula na sessão solene de promulgação da PEC da Segurança Pública no Congresso.",
+      "O BB Investimentos promoveu quatro mudanças em sua carteira recomendada de dividendos para o período de dezembro de 2026 a fevereiro de 2027, removendo Banco ABC Brasil, Marcopolo, Axia e Vibra Energia e incluindo elétricas.",
+      "A ação da Stellantis caiu 5% após a UBS apontar queima prolongada de caixa e recuperação fraca nos Estados Unidos.",
+      "A ação da Coinbase está em queda hoje, conforme noticiado, sem detalhes adicionais fornecidos no resumo."
     ],
     "cripto": [
-      "Binance admitiu um atraso na demissão de um executivo relacionado a transferências suspeitas.",
-      "O maior banco da Rússia lançou carteiras com suporte para BTC, ETH e USDT.",
-      "A CryptoQuant relata que as exchanges de criptomoedas mantêm US$ 13,9 bilhões em Bitcoin fora do armazenamento a frio.",
-      "Um pesquisador da Blockstream espera uma proposta de Bitcoin seguro contra quânticos em 2027."
+      "Preços de criptomoedas caem após empresas de tecnologia dos EUA emitirem alertas sobre segurança quântica.",
+      "A CoinShares afirma que o Bitcoin pode permanecer na faixa de US$ 60 mil a US$ 90 mil até que a inflação se alivie.",
+      "Os dados da CryptoQuant indicam que o volume de negociação à vista de Bitcoin aumentou 46% em novembro.",
+      "O parlamento sul-coreano aprovou um projeto de lei que adia a tributação de criptomoedas até 2029."
     ],
     "debentures": [],
     "exterior": [
-      "Petróleo fechou em alta de 4% na terça-feira (1) devido ao aumento das tensões no Oriente Médio, ataques a instalações na Arábia Saudita e a embarcações no Estreito de Ormuz.",
-      "Futuros do Nasdaq e do S&P caíram após a recuada das ações da Nvidia, no contexto da aparição de Huang perante legisladores.",
-      "Ações da Índia encerraram o pregão em queda, com o índice Nifty 50 recuando 0,86%.",
-      "Warren Buffett, investidor bilionário e ícone da Berkshire, faleceu aos 96 anos."
+      "O iene atingiu o menor nível em quatro meses frente ao dólar, chegando a 161,48 ienes por dólar na manhã de quarta-feira, o que reacendeu o temor de uma nova intervenção cambial por parte do Japão.",
+      "A Amazon anunciou a compra de 120 lançamentos de foguetes da Blue Origin para seus satélites de internet atualizados.",
+      "A Cloudflare é descrita como uma das ações mais quentes do dia, embora o resumo não especifique os motivos ou números envolvidos.",
+      "A Austrália registrou quedas acentuadas na produção e no emprego, reflexo do crescente impacto dos juros mais altos."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O foco permanece nos leilões de linha do Banco Central, que visam reduzir a liquidez em moeda estrangeira para pressionar o câmbio para baixo, alinhando-se à mediana de fechamento de 2026 projetada em 5,60 reais por dólar no Boletim Focus. O próximo evento a ser monitorado é o resultado desses leilões e o volume efetivamente contratado nesta quarta-feira (2), seguido pela liquidação das operações em 4 de janeiro de 2027.",
-    "acoes": "O cenário doméstico permanece pressionado pela combinação de PIB em queda e inflação acima da meta, o que limita o espaço para cortes agressivos de juros pelo Copom e reforça a tese de estagflação. Enquanto o mercado aguarda a divulgação oficial do PIB do terceiro trimestre e o IPC-Fipe de novembro, o fluxo de notícias internacionais foca em fundamentos corporativos específicos, como a alta de recomendação da Yara e o desempenho da Inditex, sem novos gatilhos macroeconômicos globais imediatos além do relatório ADP já monitorado.",
-    "cripto": "A categoria apresenta uma dinâmica de tensão entre a infraestrutura institucional e os riscos de segurança e conformidade, evidenciada pela expansão de carteiras cripto em bancos russos e pela exposição de US$ 13,9 bilhões em Bitcoin fora de armazenamento a frio nas exchanges. Enquanto isso, a regulação e a governança corporativa seguem sob escrutínio, com a Binance admitindo falhas no processo de demissão de um executivo e a World Liberty Trust Company aguardando a decisão final da OCC sobre sua carta de banco nacional após o depeg do USD1. No horizonte técnico, a atenção se volta para a segurança quântica, com a expectativa de uma proposta concreta para o Bitcoin em 2027 e a redução de custos computacionais para a proteção de fundos.",
-    "debentures": "",
-    "exterior": "O mercado global enfrenta uma convergência de choques geopolíticos e de liderança corporativa, com o petróleo subindo 4% devido a ataques na Arábia Saudita e no Estreito de Ormuz, enquanto o setor de tecnologia sofre pressão após o recuo da Nvidia e o falecimento de Warren Buffett. A atenção deve se concentrar na reação dos futuros de ações à audiência de Huang e na evolução das tensões no Oriente Médio, que continuam a adicionar prêmio de risco às commodities energéticas.",
-    "imobiliario": ""
+    "renda_fixa": "Com o PIB brasileiro apresentando queda e o Banco Central realizando intervenções cambiais, o foco permanece na próxima divulgação do IPCA e na reunião do Copom para definição da taxa Selic, dado que a fraqueza econômica pode influenciar a trajetória de juros. No cenário externo, a atenção se volta para a reunião do Federal Reserve, onde o mercado precifica uma alta de juros, além de monitorar o impacto das taxas reais globais e a dinâmica de spreads soberanos, como os da França, sobre os rendimentos de títulos.",
+    "acoes": "O mercado brasileiro segue sensível à combinação de dados macroeconômicos, como a produção industrial e o PIB, com as sinalizações políticas do governo, que impactam a percepção de risco soberano e a trajetória da Selic projetada em 13,75% para o fim de 2026. Enquanto a bolsa local reage a esses fatores domésticos e à véspera do payroll, o cenário global é marcado por pressões setoriais específicas, como a queda da Stellantis por questões de caixa e a volatilidade em ativos de tecnologia como a Coinbase.",
+    "cripto": "O mercado de criptomoedas enfrenta pressão vendedora impulsionada por alertas de segurança quântica e controvérsias no setor de semicondutores, com o Bitcoin testando níveis de suporte críticos após quedas recentes. Enquanto a narrativa de risco tecnológico domina o fluxo de capital, a aprovação de medidas regulatórias favoráveis na Coreia do Sul e o aumento significativo no volume de negociação à vista em novembro sugerem uma divergência entre o sentimento de curto prazo e a atividade estrutural de mercado.",
+    "debentures": "O mercado de crédito privado segue atento à conclusão do bookbuilding das debêntures da OceanPact, etapa crucial para a definição do spread final e a data de integralização. Esse processo é determinante para validar a estratégia de alongamento de maturidade da empresa, que busca reduzir o risco de refinanciamento e estreitar a percepção de risco de crédito em um cenário de Selic projetada em 13,75%.",
+    "exterior": "O cenário global permanece volátil, com a pressão sobre o setor de tecnologia nos EUA e a tensão geopolítica no Oriente Médio elevando o prêmio de risco nos mercados. Simultaneamente, a fragilidade cambial do iene e o impacto dos juros altos na economia australiana indicam que os investidores devem monitorar de perto possíveis intervenções monetárias e os efeitos colaterais das políticas de aperto monetário em outras economias-chave.",
+    "imobiliario": "O foco permanece na validação das expectativas alinhadas durante o Investor Day da Alexandria Real Estate Equities, aguardando a divulgação dos resultados trimestrais oficiais para conferir se os números apresentados no dia de analistas correspondem às metas estabelecidas."
   },
-  "radar": "📊 Radar do Mercado · 02/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Technology Services (+0,90% na média) · que mais caiu: Industrial Services (-9,79%)\n• Ações líquidas da B3: média de -2,27% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -1,69%\n\n📈 Maiores altas — ações (top 20):\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +8,67% (R$ 8,27)\n• MEAL3 (INTERNATIONAL MEAL COMPANY ALI) +7,94% (R$ 0,68)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +6,99% (R$ 1,53)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +6,21% (R$ 1,54)\n• MLAS3 (GRUPO MULTI S.A.) +6,09% (R$ 2,44)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) +5,07% (R$ 3,94)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) +4,23% (R$ 0,74)\n• BBAS3 (BCO BRASIL S.A.) +2,82% (R$ 17,15)\n• AMER3 (AMERICANAS S.A) +2,34% (R$ 4,38)\n• LWSA3 (LWSA S.A.) +2,00% (R$ 3,57)\n• PINE4 (BCO PINE S.A.) +1,96% (R$ 11,95)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) +1,92% (R$ 25,00)\n• PRIO3 (PRIO S.A.) +1,49% (R$ 63,99)\n• RECV3 (PETRORECÔNCAVO S.A.) +1,44% (R$ 10,58)\n• SLCE3 (SLC AGRICOLA S.A.) +1,19% (R$ 16,98)\n• BRAV3 (BRAVA ENERGIA S.A.) +1,15% (R$ 13,25)\n• LIGT3 (LIGHT S.A.) +1,14% (R$ 2,66)\n• SEER3 (SER EDUCACIONAL S.A.) +0,85% (R$ 13,11)\n• SANB11 (BCO SANTANDER (BRASIL) S.A.) +0,73% (R$ 27,70)\n• RAIZ55 (RAIZEN S.A.) +0,71% (R$ 0,17)\n📉 Maiores baixas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) -18,79% (R$ 11,50)\n• PMAM3 (PARANAPANEMA S.A.) -15,00% (R$ 0,17)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -12,53% (R$ 7,05)\n• SIMH3 (SIMPAR S.A.) -10,96% (R$ 7,23)\n• RENT3 (LOCALIZA RENT A CAR S.A.) -9,38% (R$ 31,60)\n• SBFG3 (GRUPO SBF SA) -8,43% (R$ 4,67)\n• CAML3 (CAMIL ALIMENTOS S.A.) -8,17% (R$ 5,06)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -7,58% (R$ 0,61)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) -7,20% (R$ 16,51)\n• NATU3 (NATURA COSMETICOS S.A.) -6,57% (R$ 4,41)\n• CEAB3 (CEA MODAS S.A.) -6,11% (R$ 8,61)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) -5,93% (R$ 10,63)\n• AZZA3 (AZZAS 2154 S.A.) -5,90% (R$ 15,80)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) -5,71% (R$ 6,27)\n• BEEF3 (MINERVA S.A.) -5,71% (R$ 3,80)\n• SOJA3 (BOA SAFRA SEMENTES S.A.) -5,56% (R$ 4,93)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) -5,50% (R$ 5,50)\n• TOTS3 (TOTVS S.A.) -5,38% (R$ 35,53)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -5,22% (R$ 11,63)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -5,16% (R$ 3,86)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) +4,36% (R$ 32,07)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) +4,25% (R$ 27,23)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) +4,06% (R$ 43,31)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) +2,26% (R$ 20,40)\n• NASD11 (TREND ETF NASDAQ 100 CLASSE DE) +2,14% (R$ 21,45)\n• IVVB11 (ISHARES S&amp;P 500 CLASSE DE ÍNDI) +1,62% (R$ 468,30)\n• SPXB11 (BTG PACTUAL S&amp;P 500 FUNDO DE Í) +1,55% (R$ 18,31)\n• SPXI11 (IT NOW S&amp;P500® TRN FUNDO DE ÍN) +1,53% (R$ 56,96)\n• SPXU11 (SPXU11) +1,37% (R$ 17,81)\n• ACWI11 (TREND ETF BLOOMBERG ALL COUNTR) +1,18% (R$ 17,98)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VRTM11 (FATOR VERITÀ MULTIESTRATÉGIA F) -13,09% (R$ 5,18)\n• FNOR11 (FNOR11) -9,09% (R$ 0,50)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) -7,35% (R$ 63,00)\n• AAZQ11 (AZ QUEST SOLE FIAGRO - IMOBILI — Fiagro (CRA)) -6,84% (R$ 5,31)\n• SNME11 (SUNO MULTIESTRATÉGIA FUNDO DE ) -5,43% (R$ 8,89)\n• BTCI11 (BTG PACTUAL CRÉDITO IMOBILIÁRI — papel) -5,27% (R$ 8,09)\n• HFOF11 (HEDGE TOP FOFII 3 FUNDO DE INV — FOF) -5,04% (R$ 5,65)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) -5,03% (R$ 4,15)\n• TGAR11 (FUNDO DE INVESTIMENTO IMOBILIÁ) -4,90% (R$ 32,00)\n• RURA11 (ITAÚ ASSET RURAL FIAGRO RESPON — Fiagro (CRA)) -4,77% (R$ 7,38)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,81%\n• Nasdaq (EUA): +1,31%\n• Dow Jones (EUA): +0,22%\n• Euro Stoxx 50 (Europa): +0,63%\n• Nikkei 225 (Japão): +0,46%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +0,08% (US$ 59,669)\n• Ethereum: +0,41% (US$ 1,668)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 03/11 · DY 12m ~10,2%"
+  "radar": "📊 Radar do Mercado · 03/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Communications (+1,03% na média) · que mais caiu: Non-Energy Minerals (-3,93%)\n• Ações líquidas da B3: média de -2,25% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,21%\n\n📈 Maiores altas — ações (top 20):\n• MEAL3 (INTERNATIONAL MEAL COMPANY ALI) +13,24% (R$ 0,77)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) +6,25% (R$ 6,80)\n• EMBJ3 (EMBRAER S.A.) +3,47% (R$ 110,39)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +2,24% (R$ 7,31)\n• VIVT3 (TELEFÔNICA BRASIL S.A) +2,03% (R$ 35,19)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +1,93% (R$ 8,96)\n• ORVR3 (ORIZON VALORIZACAO DE RESIDUOS) +1,92% (R$ 19,67)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +1,64% (R$ 0,62)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +1,55% (R$ 4,58)\n• BPAC11 (BCO BTG PACTUAL S.A.) +1,11% (R$ 59,00)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) +1,10% (R$ 64,58)\n• TIMS3 (TIM S.A.) +1,06% (R$ 21,96)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +0,85% (R$ 8,34)\n• SAUD3 (BRADSAUDE S.A.) +0,83% (R$ 15,77)\n• ABEV3 (AMBEV S.A.) +0,70% (R$ 15,90)\n• CPFE3 (CPFL ENERGIA S.A.) +0,64% (R$ 43,94)\n• VALE3 (VALE S.A.) +0,28% (R$ 57,25)\n• BEEF3 (MINERVA S.A.) +0,26% (R$ 3,81)\n• LAVV3 (LAVVI EMPREENDIMENTOS IMOBILIÁ) +0,22% (R$ 8,98)\n• TAEE11 (TRANSMISSORA ALIANÇA DE ENERGI) +0,12% (R$ 40,33)\n📉 Maiores baixas — ações (top 20):\n• LJQQ3 (LOJAS QUERO-QUERO S/A) -14,29% (R$ 1,32)\n• MGLU3 (MAGAZINE LUIZA S.A.) -11,13% (R$ 10,70)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -8,89% (R$ 0,82)\n• GRND3 (GRENDENE S.A.) -8,50% (R$ 3,77)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -8,14% (R$ 3,50)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -7,52% (R$ 6,52)\n• TEND3 (CONSTRUTORA TENDA S.A.) -7,39% (R$ 16,05)\n• LIGT3 (LIGHT S.A.) -7,14% (R$ 2,47)\n• BRKM5 (BRASKEM S.A.) -7,04% (R$ 1,85)\n• JSLG3 (JSL S.A.) -6,99% (R$ 6,52)\n• RENT3 (LOCALIZA RENT A CAR S.A.) -6,93% (R$ 29,41)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,86% (R$ 5,43)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) -6,77% (R$ 3,03)\n• SIMH3 (SIMPAR S.A.) -6,64% (R$ 6,75)\n• PMAM3 (PARANAPANEMA S.A.) -5,88% (R$ 0,16)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -5,58% (R$ 3,72)\n• POMO3 (MARCOPOLO S.A.) -5,52% (R$ 3,25)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) -5,41% (R$ 0,70)\n• GOAU4 (METALURGICA GERDAU S.A.) -5,31% (R$ 11,23)\n• CYRE3 (CYRELA BRAZIL REALTY S.A.EMPRE) -5,30% (R$ 20,92)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) +40,00% (R$ 0,70)\n• RZTR11 (FUNDO DE INVESTIMENTO IMOBILIÁ) +4,43% (R$ 69,99)\n• HGCR11 (PÁTRIA RECEBÍVEIS IMOBILIÁRIOS — papel) +2,76% (R$ 90,00)\n• JSRE11 (JS REAL ESTATE MULTIGESTÃO FUN — tijolo: lajes/híbrido) +2,36% (R$ 59,97)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) +2,25% (R$ 8,65)\n• LVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: logística) +2,12% (R$ 102,23)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) +1,63% (R$ 21,22)\n• BODI11 (BOCAINA INFRA CDI FIC DE FUNDO) +1,40% (R$ 10,14)\n• CDII11 (SPARTA INFRA CDI FI FINANCEIRO) +1,35% (R$ 90,00)\n• FNAM11 (FNAM11) +1,25% (R$ 0,81)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) -4,32% (R$ 81,11)\n• VCRI11 (VINCI CREDIT SECURITIES FUNDO ) -2,94% (R$ 6,60)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) -2,83% (R$ 61,22)\n• RBVA11 (RIO BRAVO RENDA VAREJO FUNDO D) -2,65% (R$ 7,71)\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) -2,25% (R$ 31,35)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) -1,96% (R$ 9,52)\n• SMAL11 (ISHARES BM&amp;FBOVESPA SMALL CAP ) -1,80% (R$ 106,08)\n• LIFE11 (LIFE CAPITAL PARTNERS FUNDO DE) -1,78% (R$ 6,07)\n• SNME11 (SUNO MULTIESTRATÉGIA FUNDO DE ) -1,69% (R$ 8,74)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -1,61% (R$ 75,40)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,04%\n• Nasdaq (EUA): -0,45%\n• Dow Jones (EUA): +0,63%\n• Euro Stoxx 50 (Europa): -0,08%\n• Nikkei 225 (Japão): +1,61%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -9,95% (US$ 53,013)\n• Ethereum: -7,49% (US$ 1,522)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 03/11 · DY 12m ~10,2%"
 }
