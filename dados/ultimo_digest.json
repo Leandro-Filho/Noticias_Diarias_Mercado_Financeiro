@@ -1,213 +1,240 @@
 {
-  "gerado_em": "2026-12-04T11:19:42.849635+00:00",
+  "gerado_em": "2026-12-04T19:54:41.541478+00:00",
   "itens": [
     {
-      "title": "Payroll mexe com mercados em dia de novo pacote fiscal; Ibovespa em dólar cai nesta sexta-feira (4)",
+      "title": "Bolsas da Europa têm tom misto com alívio do petróleo e de olho em juros",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/payroll-mexe-com-mercados-em-dia-de-novo-pacote-fiscal-ibovespa-em-dolar-cai-nesta-sexta-feira-4-rens/",
+      "link": "https://www.moneytimes.com.br/europa-4-12-26-lils/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "Os mercados europeus fecharam sem direção clara, impulsionados pela queda no petróleo após sinais de desescalada no Oriente Médio, mas pressionados por temores sobre a sustentabilidade da receita de empresas de IA e comentários hawkish sobre juros.",
+      "mecanismo": "A redução do prêmio de risco geopolítico derrubou o petróleo, aliviando a pressão inflacionária externa, enquanto a notícia de estagnação de receita da OpenAI reavivou dúvidas sobre o ciclo de investimentos em tecnologia; simultaneamente, o presidente do Bundesbank sinalizou que o BCE pode elevar os juros novamente para combater a inflação de 3,7%, o que aumenta o custo de capital e pressiona múltiplos de ações sensíveis a taxas, especialmente no setor tech.",
+      "implicacao": "Com a perspectiva de juros mais altos por mais tempo na Europa, o setor de tecnologia tende a enfrentar pressão de valuation, já que o aumento no custo de desconto reduz o valor presente dos fluxos de caixa futuros de empresas de alto crescimento, enquanto setores defensivos ou sensíveis a commodities podem se beneficiar do alívio nos custos de energia.",
+      "risco": "A tese de alívio geopolítico pode ser invalidada se as negociações entre Irã e EUA falharem, provocando uma nova alta abrupta no petróleo que reaqueça a inflação e force o BCE a adotar uma postura ainda mais restritiva do que o esperado.",
+      "proximo_evento": "Reunião do Banco Central Europeu (BCE) em 17 de dezembro, onde o mercado espera um aumento de 25 pontos-base na taxa de juros.",
+      "key_numbers": [
+        "Inflação na Zona do Euro: 3,7%",
+        "Taxa de depósito do BCE: 2,5%",
+        "Stoxx 600: 656,60 pontos",
+        "Expectativa de corte/aumento BCE: 25 p.b."
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Nvidia (NVDA) afunda 10% em Wall Street após rumor sobre atraso de relatório trimestral",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/nvidia-nvda-afunda-10-em-wall-street-apos-rumor-sobre-atraso-de-relatorio-trimestral/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O mercado brasileiro opera sob pressão nesta sexta-feira, com o Ibovespa em queda e o dólar em alta, impulsionado pela cautela em relação a um novo pacote fiscal mais fraco e pela expectativa de dados de emprego nos EUA.",
-      "mecanismo": "A percepção de que o ajuste fiscal será menor, após o veto presidencial a cortes em saúde e educação, aumenta a incerteza sobre a trajetória da dívida pública, o que pressiona o câmbio para cima (dólar a R$ 5,68) e desestimula o apetite por risco na bolsa, enquanto o payroll americano de hoje pode reforçar a tese de juros altos por mais tempo nos EUA, drenando liquidez de mercados emergentes.",
-      "implicacao": "Com a sinalização de um pacote fiscal menos agressivo e a Selic projetada em 13,75% no Focus, ativos sensíveis a juros e risco soberano, como o setor bancário e empresas de infraestrutura, tendem a enfrentar pressão de valuation, já que a incerteza fiscal eleva o prêmio de risco exigido pelos investidores.",
-      "risco": "Um payroll americano muito fraco poderia enfraquecer a tese de juros altos no Fed, o que, combinado com uma surpresa positiva na balança comercial, poderia reverter a pressão vendedora e fortalecer o real e a bolsa.",
-      "proximo_evento": "Publicação do relatório de empregos (payroll) dos EUA às 10h30 e da balança comercial brasileira às 15h.",
+      "resumo": "As ações da Nvidia caíram cerca de 10% após rumores de que a empresa adiará a entrega de seu relatório trimestral à SEC, intensificando a crise de confiança gerada pelo escândalo envolvendo o CEO e uma suposta espiã chinesa.",
+      "mecanismo": "O atraso no 10-Q, contradizendo declarações recentes da diretora financeira, sugere problemas operacionais ou de compliance que, somados ao escândalo de segurança nacional, aumentam a percepção de risco regulatório e de governança corporativa, pressionando o valuation do papel e arrastando o setor de tecnologia (Nasdaq) para baixo.",
+      "implicacao": "Com a deterioração da confiança em grandes nomes de semicondutores e sinais de desaceleração na OpenAI, o setor de tecnologia de alta capitalização tende a sofrer desvalorização, já que a incerteza regulatória e a revisão de expectativas de receita reduzem a disposição dos investidores para pagar múltiplos elevados por crescimento.",
+      "risco": "A Nvidia pode confirmar que o relatório será entregue no prazo, invalidando o rumor e revertendo a queda, ou o mercado pode ignorar o escândalo se os resultados financeiros superarem as expectativas.",
+      "proximo_evento": "A divulgação oficial do relatório trimestral (10-Q) e a confirmação ou desmentido do adiamento pela Nvidia, além da decisão do Fed sobre juros no dia 9.",
       "key_numbers": [
-        "Ibovespa: 170.703,08 pontos",
-        "Dólar: R$ 5,6864",
-        "Selic (Focus): 13,75%",
-        "IPCA (Focus): 5,17%"
+        "Queda NVDA: 10%",
+        "Preço NVDA: US$ 137,02",
+        "Queda Nasdaq: 2,5%",
+        "Probabilidade alta Fed: 100%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Ibovespa fecha em queda de 1,11% pressionado por incertezas fiscais",
+      "title": "Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-111-pressionado-por-incertezas-fiscais-davs/",
+      "link": "https://www.moneytimes.com.br/wall-street-abertura-4-12-26-lils/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "O mercado norte-americano opera em tom misto nesta sexta-feira, pressionado por dados de emprego mais fracos que o esperado e preocupações específicas com o desempenho financeiro da OpenAI e a crise envolvendo a Nvidia.",
+      "mecanismo": "O payroll negativo (fechamento de 6 mil vagas) enfraquece o argumento para uma alta agressiva de 50 pontos-base pelo Fed, mantendo a probabilidade de um ajuste de 25 pontos-base em 92,6%, o que sugere um ciclo de aperto monetário mais gradual; simultaneamente, a queda de 20% na receita da OpenAI em relação às metas internas e o adiamento do balanço da Nvidia geram aversão ao risco no setor de tecnologia, pressionando o Nasdaq.",
+      "implicacao": "Com a perspectiva de um aperto monetário mais suave (alta de 25 bps em vez de 50 bps) e a desaceleração do crescimento de IA, o setor de tecnologia tende a enfrentar volatilidade e correções, enquanto ativos defensivos ou sensíveis a juros mais baixos no longo prazo podem ganhar tração se o Fed sinalizar pausa futura.",
+      "risco": "A tese de um Fed mais dovish pode ser invalidada se a inflação nos EUA permanecer elevada ou se os próximos dados de atividade econômica mostrarem resiliência, forçando o banco central a manter o tom hawkish e elevar os juros mais do que o precificado.",
+      "proximo_evento": "Reunião do Fomc (Comitê Federal do Mercado Aberto) do Fed, agendada para o dia 9 de dezembro, onde será definida a nova taxa de juros dos EUA.",
+      "key_numbers": [
+        "Payroll (novembro): -6 mil vagas",
+        "Probabilidade alta 25 bps Fed: 92,6%",
+        "Queda Nasdaq: -1,31%",
+        "Receita OpenAI vs meta: -20%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Ibovespa tenta engatar alta com fiscal em foco e à espera de payroll; 5 coisas para saber antes de investir hoje (4)",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-4-12-26-lils/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O Ibovespa recuou pela terceira sessão consecutiva, impulsionado por notícias de que o governo federal restringiu discussões sobre o teto de gastos em saúde e educação, o que aumentou a aversão ao risco fiscal no mercado.",
-      "mecanismo": "A percepção de que o ajuste fiscal estrutural (estimado em R$ 70-80 bilhões) pode ser comprometido eleva a incerteza sobre a trajetória da dívida pública, o que pressiona o câmbio para cima (dólar a R$ 5,68) e desestimula a alocação em ações de empresas sensíveis a juros e crédito, como o setor financeiro, enquanto a produção industrial em queda reforça o cenário de desaceleração econômica.",
-      "implicacao": "Com a incerteza fiscal elevando o prêmio de risco soberano e a Selic projetada em 13,75% no fim do ano, o setor financeiro tende a enfrentar pressão de valuation, já que o custo de capital elevado e a deterioração da qualidade de crédito dos devedores corporativos e públicos comprimem as margens e a rentabilidade esperada.",
-      "risco": "A tese de pressão sobre o setor financeiro pode ser invalidada se o governo apresentar rapidamente um plano de ajuste fiscal alternativo e credível que restabeleça a confiança, ou se o Fed sinalizar cortes de juros que atraiam fluxo externo para o Brasil.",
-      "proximo_evento": "Reunião do Federal Reserve (FOMC) na próxima semana e divulgação do relatório de emprego dos EUA (payroll), que podem influenciar o fluxo de capitais globais e o dólar.",
+      "resumo": "O Ibovespa busca reverter perdas recentes enquanto o mercado digere a rejeição do governo a mudanças em repasses sociais para ajuste fiscal e aguarda o payroll dos EUA. A tensão fiscal doméstica pressionou o dólar e os juros futuros na véspera, criando um ambiente de cautela para os ativos brasileiros.",
+      "mecanismo": "A recusa do governo em alterar regras de repasse para saúde e educação limita o espaço para um ajuste fiscal imediato, o que sustenta a percepção de risco soberano e pressiona a curva de juros futuros (que subiu ~30 bps na véspera). Esse cenário de incerteza fiscal, somado à expectativa de alta de juros pelo Fed (precificada em 100% para levar a Selic americana a 4,25%), tende a manter o dólar forte e o custo de capital elevado, inibindo a recuperação plena do Ibovespa, que opera em 170.903 pontos.",
+      "implicacao": "Com a Selic projetada em 13,75% e o risco fiscal elevado, o setor de crédito e empresas alavancadas tende a enfrentar pressão, já que o custo de captação permanece alto e a incerteza sobre a capacidade de pagamento do governo desestimula o apetite por risco em ações de crescimento.",
+      "risco": "A apresentação de uma PEC fiscal mais agressiva do que o esperado ou um payroll dos EUA significativamente abaixo do consenso (90 mil vagas) poderia inverter a tendência de alta do dólar e aliviar a pressão sobre os juros futuros, beneficiando o Ibovespa.",
+      "proximo_evento": "Divulgação do payroll dos EUA nesta manhã e a apresentação formal da segunda PEC de ajuste fiscal e projetos de lei pelo governo ao Congresso.",
       "key_numbers": [
-        "Ibovespa: 170.703,08 pontos",
-        "Dólar: R$ 5,6864",
-        "Selic (projeção Focus): 13,75%",
-        "IPCA (projeção Focus): 5,17%"
+        "Ibovespa: 170.903,38 pontos",
+        "Dólar à vista: R$ 5,7032",
+        "Selic (fim do ano): 13,75%",
+        "Payroll EUA (consenso): 90 mil vagas"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O Bitcoin manteve-se acima da barreira psicológica de US$ 50.000, apesar de uma queda de 3,2% na sessão, enquanto o mercado acionário americano sofreu com o atraso no relatório financeiro da Nvidia e a revisão para baixo das metas de receita da OpenAI.",
+      "mecanismo": "A fraqueza nos dados de emprego dos EUA (perda de 6.000 vagas) sugere um mercado de trabalho enfraquecido, o que historicamente pressiona o Federal Reserve a adotar uma postura menos restritiva; no entanto, o mercado está precificando ativamente um aumento de 25 pontos-base na taxa de juros para a reunião de dezembro, o que cria um ambiente de incerteza que mantém os ativos de risco, como criptomoedas, sob pressão de volatilidade e testes de suporte.",
+      "implicacao": "Com a possibilidade de o Fed manter ou aumentar juros em um cenário de dados de emprego fracos, a classe de ativos de risco, incluindo criptomoedas, tende a enfrentar resistência na recuperação, já que o custo de capital elevado e a incerteza regulatória (caso Nvidia) desestimulam a alocação em ativos de alta volatilidade.",
+      "risco": "O cenário de aperto monetário pode ser invalidado se o Fed interpretar a queda no emprego como um sinal de recessão iminente e optar por cortes de juros, o que poderia reverter a pressão vendedora e impulsionar uma alta acentuada no Bitcoin.",
+      "proximo_evento": "Reunião do FOMC (Federal Open Market Committee) agendada para 8 e 9 de dezembro, onde será decidido o próximo movimento da taxa de juros americana.",
+      "key_numbers": [
+        "Bitcoin: US$ 51.138",
+        "Nvidia: -8,7%",
+        "Emprego EUA: -6.000 vagas",
+        "Probabilidade de hike Fed: 25 bps"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "O Bitcoin caiu para US$ 50.000, menor nível desde agosto de 2024, impulsionado por perdas realizadas recorde na cadeia após alertas de agências dos EUA sobre vulnerabilidades quânticas.",
-      "mecanismo": "A urgência de agências de segurança americanas em migrar para criptografia pós-quântica gerou pânico no mercado, levando holders antigos a moverem moedas para endereços mais seguros e realizarem perdas, o que aumentou a oferta imediata e pressionou o preço para baixo, enquanto os desenvolvedores do Bitcoin Core prometem propostas técnicas apenas para janeiro de 2027, criando uma janela de incerteza prolongada.",
-      "implicacao": "Com a incerteza regulatória e técnica sobre a segurança da infraestrutura criptográfica, a classe de ativos digitais tende a sofrer com desalavancagem e fuga de capital para ativos refúgio tradicionais, já que a percepção de risco sistêmico na tecnologia base aumenta a aversão ao risco dos investidores institucionais.",
-      "risco": "O movimento de moedas antigas pode ser interpretado como apenas uma migração técnica de segurança (sweeping) sem venda real, o que poderia limitar a pressão vendedora e permitir uma recuperação rápida se o pânico inicial passar.",
-      "proximo_evento": "Publicação das propostas técnicas de resistência quântica pelos desenvolvedores do Bitcoin Core, prevista para o final de janeiro de 2027.",
+      "resumo": "A Starknet anunciou planos para lançar uma blockchain L1 resistente a ataques quânticos em 2027 e contratou Nikita Bier como conselheiro, o que impulsionou o token STRK em mais de 40%.",
+      "mecanismo": "A revelação de vulnerabilidades criptográficas por agências dos EUA e o apoio de grandes empresas de tecnologia à adoção de criptografia pós-quântica criaram uma narrativa de urgência migratória; a Starknet se posiciona como solução pronta para esse risco, atraindo capital especulativo para seu token nativo enquanto o mercado geral de criptoativos sofre pressão vendedora.",
+      "implicacao": "Com a crescente preocupação com segurança pós-quântica, a classe de ativos de blockchains com foco em resistência a ataques quânticos tende a se valorizar em relação ao mercado geral de cripto, já que investidores buscam proteção contra riscos de segurança sistêmica que ameaçam redes tradicionais.",
+      "risco": "O risco principal é que a narrativa seja puramente especulativa e não se materialize em adoção real, especialmente se as vulnerabilidades divulgadas não afetarem diretamente as assinaturas digitais atuais ou se a tecnologia da Starknet não for validada como superior às soluções concorrentes.",
+      "proximo_evento": "Lançamento da testnet pública da nova L1 da Starknet, previsto para ocorrer dentro de 45 dias a partir do anúncio.",
       "key_numbers": [
-        "Preço do Bitcoin: US$ 50.000",
-        "Perdas realizadas (média 7 dias): US$ 2,8 bilhões",
-        "Queda mensal (Dezembro): -15%",
-        "Moedas pré-2011 movidas: 2.300 BTC"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "O Bitcoin recuperou 8% após tocar mínimos de 28 meses em $50.713, impulsionado pela alívio na pressão vendedora e pela rejeição de riscos de segurança imediatos por analistas do setor.",
-      "mecanismo": "A queda inicial foi exacerbada por uma cascata de liquidações e temores generalizados sobre segurança criptográfica, mas a recuperação ocorreu porque líderes do mercado classificaram a ameaça como desproporcional, o que reduziu o pânico e permitiu que a demanda técnica absorvesse a oferta excessiva, estabilizando o preço acima da zona de suporte crítica.",
-      "implicacao": "Com a incerteza regulatória e de segurança em alta, a classe de ativos criptográficos tende a exibir maior volatilidade e correlação com ativos de risco tradicionais, já que o fluxo de capital institucional pode hesitar em entrar no mercado até que a narrativa de segurança seja esclarecida.",
-      "risco": "Uma surpresa negativa nos dados de emprego dos EUA pode reforçar a tese de aperto monetário pelo Fed, o que pressionaria ainda mais os ativos de risco e poderia levar o Bitcoin a testar novamente os suportes inferiores a $50.000.",
-      "proximo_evento": "Divulgação dos dados de emprego não agrícola dos EUA (Nonfarm Payrolls) de novembro na sexta-feira, que podem alterar as expectativas sobre a trajetória de juros do Federal Reserve.",
-      "key_numbers": [
-        "BTC mínimo: $50.713",
-        "BTC recuo: 8%",
-        "Suporte crítico: $49.500",
-        "Expectativa NFP: 90.000"
+        "Alta do STRK: 43.6%",
+        "Preço do STRK: $0.03",
+        "Alta do ALGO: 23.5%",
+        "Alta do QRL: 53.1%"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
+      "title": "3-Year note auction and consumer credit data due Monday",
       "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+      "link": "https://www.investing.com/news/stock-market-news/3year-note-auction-and-consumer-credit-data-due-monday-93CH-5067873",
       "categorias": [
-        "exterior"
+        "renda_fixa"
       ],
-      "resumo": "Os contratos futuros da Nasdaq registraram queda após a divulgação de um relatório da OpenAI que reacendeu dúvidas sobre a rentabilidade dos investimentos em inteligência artificial.",
-      "mecanismo": "A incerteza sobre o retorno sobre o capital investido (ROI) em IA leva os investidores a reavaliar as múltiplas de valuation das empresas de tecnologia, especialmente aquelas com forte exposição a custos de infraestrutura de IA, o que pressiona os preços das ações no curto prazo.",
-      "implicacao": "Com a dúvida sobre a sustentabilidade dos retornos em IA, o setor de tecnologia tende a sofrer pressão de vendas, enquanto setores defensivos ou não dependentes de capex em IA podem se beneficiar de uma rotação de capital em busca de segurança.",
-      "risco": "O mercado pode ignorar o relatório se as próximas divulgações de resultados mostrarem que a IA já está gerando receita recorde e justificando os investimentos, revertendo a tendência de queda.",
-      "proximo_evento": "Próximos relatórios trimestrais das grandes empresas de tecnologia (Big Tech) para verificar se os custos com IA estão sendo compensados por crescimento de receita ou se estão comprimindo as margens de lucro.",
+      "resumo": "O mercado aguarda a realização de um leilão de títulos do Tesouro dos EUA com vencimento em 3 anos e a divulgação de dados sobre crédito ao consumidor na segunda-feira.",
+      "mecanismo": "Esses eventos servem como termômetro para a demanda por dívida americana e a saúde do crédito doméstico; a liquidez e os spreads do leilão influenciam diretamente a curva de juros de curto prazo, enquanto os dados de crédito indicam a resiliência do consumo, fator que impacta a percepção de risco e a política monetária futura.",
+      "implicacao": "A classe de ativos de renda fixa de curto prazo e o setor de serviços financeiros tendem a reagir à liquidez do leilão e à qualidade do crédito, já que a demanda por títulos define o custo de captação e a saúde do sistema bancário.",
+      "risco": "A incerteza reside na possibilidade de uma demanda fraca no leilão ou de deterioração súbita na qualidade do crédito, o que poderia pressionar os preços dos títulos e aumentar a aversão ao risco global.",
+      "proximo_evento": "Resultado do leilão de T-Bills de 3 anos e divulgação dos dados de crédito ao consumidor dos EUA na segunda-feira.",
       "key_numbers": [
         "Selic (fim do ano): 13.75%",
         "IPCA (fim do ano): 5.1715%",
+        "PIB (crescimento no ano): 1.6952%",
+        "Câmbio R$/US$ (fim do ano): 5.6%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Carl Icahn’s firm hits record low after report bondholders hire advisers amid debt selloff",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-5067865",
+      "categorias": [
+        "debentures"
+      ],
+      "resumo": "A empresa de Carl Icahn atingiu um nível recorde de baixa após relatórios indicarem que credores contrataram consultores financeiros em meio a uma venda massiva de títulos da companhia.",
+      "mecanismo": "A contratação de consultores por bondholders sinaliza uma preparação ativa para renegociar a dívida ou buscar proteção legal, o que aumenta a percepção de risco de crédito e pressiona o preço dos ativos da empresa para baixo, refletindo a desconfiança do mercado sobre a capacidade de pagamento da companhia.",
+      "implicacao": "Em um cenário de estresse de crédito corporativo, a classe de ativos de dívida de alto rendimento (junk bonds) tende a sofrer com a aversão ao risco, enquanto o capital próprio da empresa pode ser diluído ou desvalorizado se a reestruturação não for bem-sucedida, impactando negativamente o setor de empresas alavancadas.",
+      "risco": "A tese de queda pode ser invalidada se a empresa conseguir refinanciar a dívida em condições favoráveis ou se houver um acordo rápido com os credores que evite a reestruturação forçada.",
+      "proximo_evento": "Próximos anúncios oficiais sobre a estrutura de capital, possíveis reuniões com credores ou divulgação de novos relatórios financeiros que detalhem a situação da dívida.",
+      "key_numbers": [
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.1715%",
+        "Câmbio R$/US$ (fim do ano): 5.6%",
         "PIB (crescimento no ano): 1.6952%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-slips-3-amid-renewed-ai-jitters-huang-testimony-fallout-5066837",
-      "categorias": [
-        "acoes",
-        "exterior"
-      ],
-      "resumo": "As ações da Nvidia recuaram 3% devido a novas preocupações sobre o setor de inteligência artificial e às repercussões do depoimento de seu CEO, Jensen Huang.",
-      "mecanismo": "A queda reflete uma correção de expectativas no mercado de tecnologia, onde a incerteza regulatória ou legal gerada pelo depoimento de Huang, somada a 'jitters' (nervosismo) sobre a sustentabilidade do ciclo de IA, leva os investidores a reduzirem a alocação em ativos de alta volatilidade e crescimento, pressionando o preço das ações.",
-      "implicacao": "Com a perda de confiança no líder do setor de IA, o setor de semicondutores e tecnologia tende a sofrer pressão vendedora, já que a Nvidia é o principal proxy para o crescimento da infraestrutura de IA e sua volatilidade impacta o sentimento geral do Nasdaq.",
-      "risco": "O raciocínio de queda pode ser invalidado se o depoimento de Huang for interpretado como uma vitória regulatória ou se a empresa anunciar novos contratos de grande escala que superem as preocupações jurídicas.",
-      "proximo_evento": "Novos desdobramentos do depoimento de Jensen Huang ou a divulgação dos próximos resultados trimestrais da empresa.",
-      "key_numbers": [
-        "Queda da Nvidia: 3%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Fixed Income Outlook: Q4 2026",
+      "title": "Gladstone Commercial: 13% Yield With A Quality Portfolio",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4974783-fixed-income-outlook-q4-2026?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O texto fornecido está vazio, impedindo a extração de fatos específicos sobre a perspectiva de renda fixa para o quarto trimestre de 2026.",
-      "mecanismo": "Sem conteúdo textual, não é possível estabelecer uma cadeia causal específica; no entanto, o cenário macroeconômico atual, com a Selic projetada em 13,75% e IPCA em 5,17%, sugere que a renda fixa segue atrativa em termos de retorno real, mas com prêmio de risco elevado devido à persistência inflacionária.",
-      "implicacao": "Na ausência de novas informações, a classe de ativos de renda fixa prefixada tende a ser sensível a qualquer sinal de mudança na trajetória de juros, enquanto a pós-fixada (IPCA+) mantém apelo como proteção contra a inflação projetada acima de 5%.",
-      "risco": "A falta de dados no texto impede a identificação de riscos específicos da tese, mas o principal risco geral é a surpresa inflacionária que poderia forçar o Copom a manter a Selic em patamares mais altos por mais tempo do que o mercado espera.",
-      "proximo_evento": "Próxima reunião do Copom para definição da taxa Selic e divulgação dos dados de inflação (IPCA) do mês de referência.",
-      "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.1715%",
-        "PIB (crescimento no ano): 1.6952%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "The Muni Brief: 3 Things Shaping The Municipal Bond Market Outlook",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4974771-muni-brief-3-things-shaping-municipal-bond-market-outlook?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O mercado de títulos municipais nos EUA está sendo moldado por três fatores principais que influenciam a perspectiva de investimento no setor, embora os detalhes específicos não estejam listados no texto fornecido.",
-      "mecanismo": "A ausência de dados específicos no texto impede a construção de uma cadeia causal precisa, mas historicamente, a dinâmica de títulos municipais é impulsionada pela relação entre os rendimentos nominais (influenciados pela política monetária do Fed) e a vantagem fiscal para investidores isentos de impostos. Com a Selic projetada em 13,75% no Brasil, o contexto local sugere um ambiente de juros elevados, o que pode afetar o apetite por risco global, incluindo o mercado municipal americano, se houver correlação de fluxo de capital internacional.",
-      "implicacao": "Sem informações claras sobre a direção dos juros americanos no texto, a implicação direta é limitada, mas em um cenário de juros altos sustentados, a classe de ativos de renda fixa municipal tende a ver sua demanda pressionada por investidores buscando rendimentos nominais mais altos em treasuries, a menos que a vantagem fiscal compense a diferença de yield.",
-      "risco": "O principal risco é a falta de dados concretos no texto fornecido, o que torna qualquer análise especulativa; além disso, mudanças inesperadas na política fiscal federal dos EUA podem alterar a demanda por esses títulos.",
-      "proximo_evento": "Próxima divulgação de dados de inflação (CPI/PCE) nos EUA ou reunião do FOMC, que definirão a trajetória dos juros americanos e, consequentemente, a atratividade relativa dos títulos municipais.",
-      "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.1715%",
-        "PIB (crescimento no ano): 1.6952%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Alexandria Real Estate: The Damage Has Reached Earnings",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4974756-alexandria-real-estate-the-damage-has-reached-earnings?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4974924-gladstone-commercial-13-percent-yield-with-quality-portfolio?source=feed_all_articles",
       "categorias": [
         "imobiliario"
       ],
-      "resumo": "A Alexandria Real Estate enfrentou um impacto direto em seus resultados financeiros, indicando que as pressões operacionais ou de mercado atingiram a lucratividade da empresa.",
-      "mecanismo": "A deterioração dos resultados sugere que os custos operacionais ou a queda na receita de aluguéis superaram as margens esperadas, o que, em um cenário de juros elevados (Selic projetada em 13,75% no Focus), aumenta o custo de capital e pressiona a avaliação de ativos imobiliários, reduzindo a atratividade para investidores de curto prazo.",
-      "implicacao": "Com a Selic mantida em patamar elevado (13,75%), o setor de imóveis comerciais tende a enfrentar pressão de valuation, já que o custo de financiamento mais caro reduz a capacidade de alavancagem e a demanda por novos contratos de locação.",
-      "risco": "O cenário pode ser invalidado se a empresa anunciar uma reestruturação de dívidas bem-sucedida ou se houver uma reversão abrupta na política monetária que reduza os juros antes do esperado.",
-      "proximo_evento": "Divulgação do próximo relatório trimestral da empresa ou atualização das projeções de consenso no mercado para o setor de REITs.",
+      "resumo": "A Gladstone Commercial (GOOD) opera com um yield de 13% e um portfólio predominantemente industrial, sendo negociada a um desconto significativo em relação ao seu valor patrimonial líquido (NAV) estimado.",
+      "mecanismo": "O mercado está precificando a ação como um ativo de alto risco devido à compressão de múltiplos e à queda no preço das ações, ignorando que o FFO (lucro operacional) permaneceu estável e que a transição do portfólio de escritórios para ativos industriais de alta qualidade gerou uma base de caixa robusta e repetível, o que sustenta o dividendo elevado e cria uma assimetria positiva entre o preço atual e o valor fundamental.",
+      "implicacao": "Com a Selic projetada em 13,75% no fim de 2026, o custo de capital elevado tende a pressionar múltiplos de REITs, mas ativos com yields reais acima da taxa de juros e portfólios industriais resilientes podem se beneficiar de uma rotação de capital em busca de renda fixa-alternativa, já que a estabilidade do fluxo de caixa mitiga o risco de inadimplência em um cenário de juros altos.",
+      "risco": "A tese depende da manutenção da ocupação e da saúde dos inquilinos industriais; uma recessão que impacte a demanda logística ou uma deterioração súbita na qualidade do portfólio poderia invalidar a premissa de que o NAV atual reflete o valor real dos ativos.",
+      "proximo_evento": "Próxima divulgação trimestral de resultados (FFO e métricas de saúde dos imóveis) e possíveis anúncios de transações de ativos ou ofertas de aquisição (takeout).",
       "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.1715%",
-        "PIB (crescimento no ano): 1.6952%"
+        "Yield: 13%",
+        "Preço da ação: $9.28",
+        "NAV estimado: $15.00",
+        "Selic (fim 2026): 13.75%"
       ],
-      "sentiment": "down"
+      "sentiment": "up"
+    },
+    {
+      "title": "The Job Market May Force The Fed To Pause",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4974919-the-job-market-may-force-the-fed-to-pause?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa"
+      ],
+      "resumo": "O mercado de trabalho dos EUA apresenta sinais de resiliência que podem impedir o Federal Reserve de realizar novos cortes de juros na próxima reunião.",
+      "mecanismo": "A manutenção de um mercado de trabalho forte sugere que a economia americana não está enfraquecendo o suficiente para justificar uma política monetária mais frouxa, o que leva o Fed a adotar uma postura de pausa (hold) para avaliar os dados, mantendo a Selic brasileira em 13,75% como referência de juros altos no Brasil, mas com o dólar pressionado pela expectativa de juros reais elevados nos EUA.",
+      "implicacao": "Com a perspectiva de juros altos por mais tempo nos EUA, o fluxo de capitais tende a permanecer nos mercados americanos, o que pode sustentar a valorização do dólar e pressionar ativos de risco emergentes, como o Ibovespa e o câmbio R$/US$ projetado em 5,60.",
+      "risco": "Uma surpresa negativa nos dados de emprego ou uma desaceleração brusca da inflação americana pode forçar o Fed a antecipar cortes, revertendo a pressão sobre o dólar e beneficiando ativos de risco.",
+      "proximo_evento": "Próxima reunião do FOMC (Federal Open Market Committee) e divulgação dos dados de emprego (payroll) dos EUA.",
+      "key_numbers": [
+        "Selic (fim do ano): 13,75%",
+        "Câmbio R$/US$ (fim do ano): 5,60",
+        "IPCA (fim do ano): 5,17%",
+        "PIB (crescimento no ano): 1,70%"
+      ],
+      "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
     "renda_fixa": [
-      "A notícia sobre a Zona do Euro indica que as surpresas econômicas na região têm se tornado menos intensas.",
-      "A notícia sobre o mercado de dividendos aborda a comparação entre rendimento e retorno total em um mercado de baixa."
+      "O relatório de empregos de novembro sugere que o mercado de trabalho não está tão fraco quanto os dados iniciais indicaram.",
+      "A economia dos EUA perdeu 6.000 empregos em novembro, antecedendo a decisão de taxas de juros do Fed."
     ],
     "acoes": [
-      "O Ibovespa fica à mercê de Wall Street e reage ao relatório oficial de empregos (payroll) dos Estados Unidos de novembro.",
-      "Gestores do Itaú Asset indicam quatro ações para investir na Bolsa em 2027, destacando que 2026 foi um ano volátil marcado por juros elevados, eleições, incertezas sobre IA e mudanças no fluxo de capital estrangeiro.",
-      "Bruno Serra, do Itaú Janeiro, afirma que a inteligência artificial vai aumentar a participação dos lucros no PIB e que é necessário estar posicionado em ações dos EUA, visto que a tecnologia altera a distribuição de renda global favorecendo o lucro das empresas."
+      "Brava Energia (BRAV3) recuava 6,11% para R$ 11,52 após divulgar retração na produção de novembro, enquanto o Bradesco BBI recomendava cautela.",
+      "A Ágora Investimentos recomendou a compra de Auren (AURE3) e a venda de Azzas 2154 (AZZA3) para day trade, com potencial de ganho de 1,46% e stop sugerido de R$ 12,24.",
+      "O resumo da notícia sobre a Nvidia não contém informações factuais além do título, que indica a queda das ações após um relatório da Semafor sobre o esperado atraso no envio do 10-Q.",
+      "O resumo da notícia sobre a Applied Materials não contém informações factuais além do título, que pergunta por que as ações da empresa estão em queda hoje."
     ],
     "cripto": [
-      "Cointelegraph reporta que a Coinbase declarou 'Code Red' devido aos medos quânticos que podem remodelar os investimentos em criptomoedas.",
-      "Cointelegraph informa que a Metaplanet abandonou a meta de 100 mil bitcoins e pode vender cerca de 15% de suas participações.",
-      "Cointelegraph destaca que o próximo teste pós-quântico do Ethereum coloca 65.536 validadores sob pressão de tempo.",
-      "Cointelegraph relata que equipes de criptomoedas estabeleceram prazos para defesas quânticas após um aviso da NSA."
+      "A CFTC estabeleceu um teste de interesse público para mercados de previsão.",
+      "A BlackRock afirmou que o compartilhamento de taxas em L2 pode melhorar a acumulação de valor do Ether.",
+      "A Trump Media revelou os termos de um empréstimo em Bitcoin enquanto a venda pressiona a colateral.",
+      "Um artigo do Seeking Alpha discute o medo da criptografia de IA e a falta de pressa para comprar Bitcoin."
     ],
     "debentures": [],
     "exterior": [
-      "Os preços do petróleo ampliam as perdas nesta sexta-feira (4) porque o aumento dos estoques de petróleo bruto e combustíveis nos Estados Unidos amenizou as preocupações com possíveis interrupções no abastecimento do Oriente Médio.",
-      "As perspectivas positivas sobre o aumento da oferta global se sobrepuseram às preocupações com os ataques no Oriente Médio, fazendo o petróleo fechar em queda de mais de 2%.",
-      "Os índices de ações da Índia encerraram o pregão em alta, com o Nifty 50 subindo 0,20%.",
-      "O crescimento global caiu para o menor nível em cinco meses em novembro."
+      "O ouro registrou uma leve alta impulsionada pela busca por ativos seguros e pelo alívio nos Treasuries, acumulando um ganho de 3% na semana.",
+      "Trump fará a cerimônia de início das obras da expansão da TSMC no Arizona, que está no centro do esforço dos EUA para a fabricação de chips.",
+      "Novas restrições americanas a chips provocaram uma fiscalização mais rigorosa dos bancos sobre o financiamento de data centers de IA na Ásia.",
+      "Trump assinou uma lei que obriga os data centers a arcarem com seus próprios custos de rede elétrica, abrangendo data centers de IA."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O cenário de renda fixa continua marcado pela atratividade de retornos reais com a Selic projetada em 13,75% e IPCA em 5,17%, exigindo atenção ao prêmio de risco elevado devido à persistência inflacionária. Enquanto isso, a dinâmica global de juros, influenciada pela política monetária do Fed e pela evolução dos títulos municipais, pode afetar o fluxo de capital internacional e o apetite por risco. O foco permanece na próxima reunião do Copom e na divulgação dos dados de inflação, que definirão a trajetória das taxas locais e a competitividade relativa dos ativos de renda fixa.",
-    "acoes": "O mercado brasileiro permanece sensível às decisões de política monetária nos EUA, com o payroll e a reunião do FOMC sendo catalisadores diretos para o fluxo de capitais e a cotação do dólar, que já pressiona o Ibovespa em dólar. Enquanto a incerteza fiscal doméstica e o ajuste orçamentário limitam o apetite por risco local, a narrativa global de inteligência artificial continua a direcionar a alocação de capital para ações de tecnologia nos Estados Unidos, conforme apontado por gestores de grandes casas de investimento.",
-    "cripto": "O mercado está em estado de alerta máximo, com a Coinbase declarando 'Code Red' e a Metaplanet sinalizando a venda de parte de suas reservas, enquanto o setor define prazos para defesas quânticas após o aviso da NSA. A atenção deve se concentrar na execução do teste pós-quântico do Ethereum, que impõe um prazo crítico para 65.536 validadores, e na publicação das propostas técnicas de resistência quântica pelos desenvolvedores do Bitcoin Core, prevista para o final de janeiro de 2027.",
-    "debentures": "",
-    "exterior": "O mercado global enfrenta uma dinâmica de divergência, onde a incerteza sobre o retorno sobre o capital investido em IA pressiona as múltiplas das grandes empresas de tecnologia, enquanto o setor de energia vê o petróleo em queda devido ao aumento da oferta dos EUA e expectativas de oferta global, o que ameniza temores geopolíticos. Nesse cenário, é fundamental monitorar os próximos relatórios trimestrais das Big Tech para verificar se os custos com IA estão sendo compensados por crescimento de receita ou se estão comprimindo as margens de lucro, além de observar novos desdobramentos do depoimento de Jensen Huang e a evolução do crescimento global, que atingiu um mínimo de cinco meses em novembro.",
-    "imobiliario": "A deterioração dos resultados da Alexandria Real Estate, com custos operacionais ou queda de aluguéis superando margens, pressiona a avaliação de ativos em um cenário de Selic projetada em 13,75%. O próximo ponto de atenção é a divulgação do relatório trimestral da empresa ou a atualização das projeções de consenso para o setor de REITs."
+    "renda_fixa": "A combinação de dados de crédito ao consumidor e a revisão da força do mercado de trabalho americano, que não está tão fraco quanto o relatório inicial de novembro sugeriu, reforça a expectativa de que o Fed mantenha uma postura de pausa. Essa dinâmica sustenta a pressão sobre o dólar e influencia a percepção de risco para a renda fixa brasileira, onde a Selic permanece elevada em 13,75%.",
+    "acoes": "O mercado brasileiro opera sob pressão fiscal e de juros, com o Ibovespa em 170.903 pontos à espera do payroll dos EUA e da apresentação da segunda PEC de ajuste fiscal, enquanto no exterior a Nvidia enfrenta queda de 10% devido a rumores de atraso no relatório trimestral e questões de governança. A atenção deve se manter na decisão do Fed sobre juros no dia 9 e na confirmação oficial do adiamento do 10-Q pela Nvidia, além do desempenho individual de papéis como Brava e Auren no curto prazo.",
+    "cripto": "O cenário de criptomoedas em dezembro de 2026 é marcado pela tensão entre a incerteza macroeconômica, com o mercado precificando um possível aumento de juros na reunião do FOMC de 8 e 9 de dezembro, e movimentos regulatórios e estruturais específicos, como o teste de interesse público da CFTC para mercados de previsão e as propostas da BlackRock para melhorar a acumulação de valor do Ether via L2. Enquanto o Bitcoin testa suportes em torno de $50K sob pressão de dados de emprego fracos e preocupações com Nvidia, a narrativa de segurança pós-quântica impulsiona tokens como o STRK, e a exposição de empresas como a Trump Media a empréstimos em Bitcoin adiciona uma camada de risco de colateral ao mercado.",
+    "debentures": "A contratação de consultores por bondholders indica uma preparação ativa para renegociar a dívida ou buscar proteção legal, o que aumenta a percepção de risco de crédito e pressiona os preços dos ativos para baixo. O foco deve permanecer nos próximos anúncios oficiais sobre a estrutura de capital, possíveis reuniões com credores e a divulgação de novos relatórios financeiros que detalhem a situação da dívida.",
+    "exterior": "O mercado observa a tensão entre a busca por segurança, evidenciada pela alta do ouro, e os riscos regulatórios e de custo no setor de tecnologia, com novas leis nos EUA impactando diretamente a infraestrutura de IA e a cadeia de suprimentos de chips. Enquanto isso, a atenção permanece voltada para a definição da política monetária, com a reunião do Fomc do Fed agendada para 9 de dezembro e a expectativa de aumento de juros pelo BCE em 17 de dezembro, eventos que podem redefinir o custo de capital para o setor tech.",
+    "imobiliario": "O mercado está precificando a Gladstone Commercial como um ativo de alto risco devido à compressão de múltiplos e à queda no preço das ações, ignorando que o FFO permaneceu estável e que a transição do portfólio de escritórios para ativos industriais de alta qualidade gerou uma base de caixa robusta e repetível. Essa dinâmica sustenta o dividendo elevado e cria uma assimetria positiva entre o preço atual e o valor fundamental. O próximo ponto de atenção será a divulgação trimestral de resultados, incluindo FFO e métricas de saúde dos imóveis, além de possíveis anúncios de transações de ativos ou ofertas de aquisição."
   },
-  "radar": "📊 Radar do Mercado · 04/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Process Industries (+1,97% na média) · que mais caiu: Technology Services (-3,97%)\n• Ações líquidas da B3: média de -1,83% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -1,41%\n\n📈 Maiores altas — ações (top 20):\n• VVEO3 (CM HOSPITALAR S.A.) +5,56% (R$ 0,57)\n• SLCE3 (SLC AGRICOLA S.A.) +4,78% (R$ 17,76)\n• BRKM5 (BRASKEM S.A.) +4,32% (R$ 1,93)\n• RAIZ55 (RAIZEN S.A.) +3,54% (R$ 0,18)\n• KEPL3 (KEPLER WEBER S.A.) +3,13% (R$ 7,57)\n• MLAS3 (GRUPO MULTI S.A.) +2,07% (R$ 2,46)\n• SUZB3 (SUZANO S.A.) +1,80% (R$ 52,07)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +1,32% (R$ 3,07)\n• EMBJ3 (EMBRAER S.A.) +1,07% (R$ 111,57)\n• VALE3 (VALE S.A.) +0,87% (R$ 57,75)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) +0,82% (R$ 3,67)\n• WEGE3 (WEG S.A.) +0,66% (R$ 48,95)\n• EGIE3 (ENGIE BRASIL ENERGIA S.A.) +0,62% (R$ 25,95)\n• SAUD3 (BRADSAUDE S.A.) +0,57% (R$ 15,86)\n• AURE3 (AUREN ENERGIA S.A.) +0,57% (R$ 12,30)\n• ABEV3 (AMBEV S.A.) +0,44% (R$ 15,97)\n• MYPK3 (IOCHPE MAXION S.A.) +0,38% (R$ 10,63)\n• GGBR4 (GERDAU S.A.) +0,36% (R$ 25,15)\n• CBAV3 (COMPANHIA BRASILEIRA DE ALUMÍN) +0,35% (R$ 11,38)\n• ISAE4 (ISA ENERGIA BRASIL S.A) +0,30% (R$ 26,69)\n📉 Maiores baixas — ações (top 20):\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -7,73% (R$ 5,01)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) -7,58% (R$ 1,22)\n• AZZA3 (AZZAS 2154 S.A.) -7,53% (R$ 13,87)\n• MGLU3 (MAGAZINE LUIZA S.A.) -7,29% (R$ 9,92)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) -7,14% (R$ 0,65)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) -7,03% (R$ 5,69)\n• LWSA3 (LWSA S.A.) -6,94% (R$ 3,22)\n• PINE4 (BCO PINE S.A.) -6,43% (R$ 10,92)\n• PMAM3 (PARANAPANEMA S.A.) -6,25% (R$ 0,15)\n• CASH3 (MÉLIUZ S.A.) -6,22% (R$ 3,47)\n• BRAV3 (BRAVA ENERGIA S.A.) -6,05% (R$ 12,27)\n• AMER3 (AMERICANAS S.A) -5,76% (R$ 4,09)\n• LIGT3 (LIGHT S.A.) -5,67% (R$ 2,33)\n• DIRR3 (DIRECIONAL ENGENHARIA S.A.) -5,62% (R$ 9,06)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -5,00% (R$ 0,57)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -4,84% (R$ 0,59)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) -4,69% (R$ 8,54)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -4,65% (R$ 12,31)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) -4,57% (R$ 15,44)\n• ALPA4 (ALPARGATAS S.A.) -4,55% (R$ 11,74)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNAM11 (FNAM11) +6,17% (R$ 0,86)\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) +3,96% (R$ 32,59)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) +3,24% (R$ 21,96)\n• UTEC11 (TREND ETF BLOOMBERG US 3000 TE) +2,95% (R$ 29,27)\n• GOLX11 (TREND ETF B3 OURO CLASSE DE ÍN) +2,82% (R$ 45,20)\n• JSCR11 (JS RECEBÍVEIS IMOBILIÁRIOS FUN) +2,76% (R$ 7,83)\n• QQQI11 (BUENA VISTA NASDAQ-100 NEOS HI) +2,04% (R$ 96,75)\n• NASD11 (TREND ETF NASDAQ 100 CLASSE DE) +2,01% (R$ 21,77)\n• IVVB11 (ISHARES S&amp;P 500 CLASSE DE ÍNDI) +1,53% (R$ 474,65)\n• ACWI11 (TREND ETF BLOOMBERG ALL COUNTR) +1,50% (R$ 18,27)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• XBCI11 (BUENA VISTA DEX VETTAFI NEOS B) -15,03% (R$ 50,98)\n• FNOR11 (FNOR11) -14,29% (R$ 0,60)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -11,89% (R$ 66,47)\n• BITI11 (IT NOW BLOOMBERG GALAXY BITCOI) -11,44% (R$ 26,40)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -11,03% (R$ 18,06)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) -10,62% (R$ 50,00)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -9,95% (R$ 30,60)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -9,16% (R$ 38,66)\n• XRPH11 (HASHDEX NASDAQ XRP FUNDO DE ÍN) -6,85% (R$ 7,62)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -5,76% (R$ 10,80)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,06%\n• Nasdaq (EUA): +0,34%\n• Dow Jones (EUA): -0,20%\n• Euro Stoxx 50 (Europa): -0,07%\n• Nikkei 225 (Japão): -2,70%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -3,30% (US$ 51,022)\n• Ethereum: -3,11% (US$ 1,561)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,2%"
+  "radar": "📊 Radar do Mercado · 04/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+2,29% na média) · que mais caiu: Health Services (-1,15%)\n• Ações líquidas da B3: média de -0,17% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,67%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,69% (R$ 11,20)\n• PMAM3 (PARANAPANEMA S.A.) +6,67% (R$ 0,16)\n• BRKM5 (BRASKEM S.A.) +5,70% (R$ 2,04)\n• CSAN3 (COSAN S.A.) +4,97% (R$ 3,80)\n• BMOB3 (BEMOBI MOBILE TECH S.A.) +4,88% (R$ 27,30)\n• LIGT3 (LIGHT S.A.) +4,72% (R$ 2,44)\n• AZZA3 (AZZAS 2154 S.A.) +4,69% (R$ 14,52)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +4,62% (R$ 7,48)\n• FESA4 (CIA FERRO LIGAS DA BAHIA - FER) +4,54% (R$ 4,84)\n• SYNE3 (SYN PROP E TECH S.A.) +3,38% (R$ 2,75)\n• SAUD3 (BRADSAUDE S.A.) +3,09% (R$ 16,35)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) +2,80% (R$ 16,86)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) +2,77% (R$ 5,57)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) +2,45% (R$ 3,76)\n• ANIM3 (ANIMA HOLDING S.A.) +2,36% (R$ 3,03)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +2,34% (R$ 8,74)\n• VBBR3 (VIBRA ENERGIA S.A.) +2,24% (R$ 31,91)\n• BEEF3 (MINERVA S.A.) +2,14% (R$ 3,82)\n• SMFT3 (SMARTFIT ESCOLA DE GINÁSTICA E) +2,11% (R$ 20,34)\n• SAPR4 (CIA SANEAMENTO DO PARANA - SAN) +1,93% (R$ 6,88)\n📉 Maiores baixas — ações (top 20):\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -7,82% (R$ 3,42)\n• POMO4 (MARCOPOLO S.A.) -6,45% (R$ 3,19)\n• POMO3 (MARCOPOLO S.A.) -5,94% (R$ 3,01)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) -5,37% (R$ 1,41)\n• GFSA3 (GAFISA S.A.) -4,76% (R$ 0,20)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -4,17% (R$ 1,84)\n• MLAS3 (GRUPO MULTI S.A.) -4,07% (R$ 2,36)\n• BRAV3 (BRAVA ENERGIA S.A.) -3,91% (R$ 11,79)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) -3,91% (R$ 7,13)\n• NATU3 (NATURA COSMETICOS S.A.) -3,83% (R$ 4,02)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -3,51% (R$ 0,55)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -3,39% (R$ 4,84)\n• PINE4 (BCO PINE S.A.) -2,93% (R$ 10,60)\n• ORVR3 (ORIZON VALORIZACAO DE RESIDUOS) -2,64% (R$ 18,81)\n• CMIN3 (CSN MINERAÇÃO S.A.) -2,61% (R$ 4,86)\n• ALPA4 (ALPARGATAS S.A.) -2,56% (R$ 11,44)\n• SBFG3 (GRUPO SBF SA) -2,55% (R$ 4,20)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -2,47% (R$ 0,79)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) -2,46% (R$ 1,19)\n• AURE3 (AUREN ENERGIA S.A.) -2,36% (R$ 12,01)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) +16,67% (R$ 0,70)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) +1,78% (R$ 22,35)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) +1,30% (R$ 8,56)\n• GOLX11 (TREND ETF B3 OURO CLASSE DE ÍN) +1,19% (R$ 45,74)\n• CCME11 (CANUMA CAPITAL MULTIESTRATÉGIA) +1,18% (R$ 8,54)\n• KNIP11 (KINEA ÍNDICES DE PREÇOS FUNDO  — papel (IPCA)) +1,05% (R$ 87,26)\n• NOVO11 (BUENA VISTA NASDAQ NOVO BRAZIL) +1,01% (R$ 49,97)\n• BODB11 (BOCAINA INFRA FI EM COTAS DE F) +0,85% (R$ 7,16)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) +0,81% (R$ 78,69)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +0,61% (R$ 89,60)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• XRPH11 (HASHDEX NASDAQ XRP FUNDO DE ÍN) -8,79% (R$ 6,95)\n• XBCI11 (BUENA VISTA DEX VETTAFI NEOS B) -8,79% (R$ 46,50)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -7,78% (R$ 9,96)\n• FNAM11 (FNAM11) -5,81% (R$ 0,81)\n• QSOL11 (QR CME CF SOLANA DOLLAR REFERE) -5,32% (R$ 4,45)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) -5,00% (R$ 47,50)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -4,90% (R$ 29,10)\n• DIGY11 (ORANJEBTC MARKETVECTOR BITCOIN) -4,56% (R$ 9,20)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -4,54% (R$ 17,24)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -4,44% (R$ 63,52)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -1,28%\n• Nasdaq (EUA): -2,11%\n• Dow Jones (EUA): -0,53%\n• Euro Stoxx 50 (Europa): -0,31%\n• Nikkei 225 (Japão): +1,61%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -6,77% (US$ 49,187)\n• Ethereum: -3,73% (US$ 1,551)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
 }
