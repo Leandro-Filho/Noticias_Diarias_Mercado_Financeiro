@@ -1,179 +1,178 @@
 {
-  "gerado_em": "2026-12-05T11:18:03.849682+00:00",
+  "gerado_em": "2026-12-06T11:18:11.050779+00:00",
   "itens": [
     {
-      "title": "Alupar (ALUP11) e Comerc, da Vibra (VBBR3), vão estocar vento: empresas vencem leilão bilionário de baterias",
+      "title": "Pequenas e potentes: 10 ações que podem saltar até 120% e estão na carteira de dezembro do BTG",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/alupar-alup11-e-comerc-vao-estocar-vento-empresas-vencem-leilao-bilionario-de-baterias-rnda/",
+      "link": "https://www.moneytimes.com.br/pequenas-e-potentes-10-acoes-que-podem-saltar-ate-103-que-estao-na-carteira-de-dezembro-segundo-o-btg-jcav/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "Alupar e Comerc Energia venceram o leilão de reserva de capacidade para armazenamento de energia por baterias da ANEEL, consolidando a entrada do Brasil em uma nova fase de integração de fontes renováveis voláteis à rede elétrica.",
-      "mecanismo": "A contratação de sistemas de armazenamento (BESS) permite capturar excedentes de geração eólica e solar para despacho em horários de pico, o que aumenta a confiabilidade do Sistema Interligado Nacional (SIN) e transforma a receita variável de renováveis em contratos de longo prazo mais previsíveis, reduzindo o risco de curtailment (desperdício de energia).",
-      "implicacao": "Com a validação regulatória e comercial do armazenamento de energia, o setor de infraestrutura elétrica e renováveis tende a ganhar tração, já que a tecnologia resolve a principal barreira à expansão de fontes intermitentes, criando uma nova classe de ativos com receita contratual de longo prazo.",
-      "risco": "O risco principal reside na execução técnica e nos custos de capital (CAPEX) das baterias, que podem pressionar a rentabilidade se os preços dos componentes subirem ou se houver atrasos na integração com a rede, além da incerteza sobre a velocidade de adoção em larga escala pelo mercado.",
-      "proximo_evento": "Publicação do fato relevante detalhado pela Comerc Energia com valores e prazos da contratação, e início das obras de implantação do projeto da Alupar em Aracati (CE).",
+      "resumo": "O BTG Pactual atualizou sua carteira de small caps para dezembro, trocando Bemobi e OceanPact por IRB e Sanepar, mantendo posições em empresas como 3tentos e Cosan que possuem potenciais de valorização superiores a 100%.",
+      "mecanismo": "A tese de alta para a IRB baseia-se na Lei 15.525/2026, que reduz drasticamente a carga tributária sobre lucros nos próximos cinco anos, projetando um salto de 65% no lucro caixa para 2027; simultaneamente, a Sanepar é vista como subavaliada (5x lucro projetado) sob a expectativa de que mudanças na gestão estadual em 2027 possam reverter a ineficiência operacional ou levar à privatização, enquanto a Cosan e a 3tentos dependem da monetização de ativos e ganhos de participação de mercado, respectivamente, para justificar seus descontos atuais.",
+      "implicacao": "Com a Selic projetada em 13,75% no fim de 2026, o setor de small caps com forte geração de caixa e benefícios fiscais tende a se destacar, pois a alta taxa de juros favorece ativos defensivos e de baixo custo de capital, enquanto a possibilidade de privatização em estatais de saneamento pode reprecificar o setor inteiro ao remover o desconto de risco político.",
+      "risco": "A materialização das teses depende de eventos políticos e operacionais específicos, como a efetiva aprovação das mudanças na Sanepar e a execução da venda de ativos pela Cosan, o que pode não ocorrer no horizonte de curto prazo, invalidando os potenciais de alta projetados.",
+      "proximo_evento": "A divulgação dos resultados trimestrais das empresas da carteira e, especificamente para a Sanepar, as decisões do novo governador do Paraná sobre a estrutura de gestão ou privatização em 2027.",
       "key_numbers": [
-        "Preço contratado Alupar: R$ 845,7 mil/MW/ano",
-        "Capacidade Eólica Alupar: 98,7 MW",
-        "Capacidade Solar Alupar: 61,7 MWp",
-        "Fator de Localização: 0,9"
+        "Selic (fim de 2026): 13.75%",
+        "Potencial de alta 3tentos: 121%",
+        "Potencial de alta Cosan: 103%",
+        "Crescimento lucro caixa IRB 2027: 65%"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Bolsas de NY funcionarão 23 horas por dia a partir de domingo",
+      "title": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-de-ny-funcionarao-23-horas-por-dia-a-partir-de-domingo-pads/",
+      "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
       "categorias": [
-        "exterior"
+        "acoes"
       ],
-      "resumo": "As principais bolsas de Nova York, incluindo Nasdaq e NYSE, iniciarão uma sessão de negociação noturna a partir de 6 de dezembro, estendendo o pregão para 23 horas diárias.",
-      "mecanismo": "A formalização da sessão 'overnight' consolida a liquidez que já existia em sistemas alternativos, reduzindo a assimetria de informação entre mercados asiáticos, europeus e americanos e permitindo que o preço dos ativos reflita notícias globais em tempo real, o que tende a aumentar a eficiência de mercado e a volatilidade intradiária.",
-      "implicacao": "Para investidores de curto prazo, a classe de ativos de ações globais tende a ganhar em eficiência de execução, pois a janela de negociação contínua reduz o risco de gap de abertura e permite ajustes de posição mais ágeis em resposta a eventos macroeconômicos internacionais.",
-      "risco": "A liquidez na sessão noturna pode ser significativamente menor que no pregão regular, o que pode resultar em spreads mais largos e maior volatilidade de preço, invalidando a tese de eficiência se a participação institucional for baixa.",
-      "proximo_evento": "O primeiro pregão completo sob o novo regime de 23 horas, previsto para domingo, 6 de dezembro de 2026, e os primeiros relatórios de volume e liquidez pós-implementação.",
+      "resumo": "O Ibovespa recuou 3,56% na primeira semana de dezembro, pressionado pela decepção com o PIB do 3T26 e pela incerteza sobre o detalhamento do pacote fiscal, enquanto o dólar subiu 3,5%.",
+      "mecanismo": "A combinação de um PIB que caiu 0,4% no trimestre (pior que o esperado) e o adiamento da segunda etapa do ajuste fiscal para a próxima semana gerou aversão a risco, fazendo o capital fugir para o dólar (que subiu 3,5%) e pressionando as ações locais, apesar da expectativa de manutenção da Selic em 13,75%.",
+      "implicacao": "Com a deterioração do cenário fiscal e a desaceleração econômica, ativos de risco domésticos tendem a sofrer pressão de venda, enquanto o dólar se fortalece como refúgio, impactando negativamente setores sensíveis a juros e crescimento, como varejo e construção civil.",
+      "risco": "O mercado pode reagir positivamente se o pacote fiscal enviado na segunda-feira for considerado suficientemente robusto para restaurar a confiança, revertendo a tendência de alta do dólar e a queda das ações.",
+      "proximo_evento": "Envio da segunda etapa do pacote de ajuste fiscal ao Congresso (previsto para segunda-feira, 7) e a 'Super Quarta' com decisões de juros do Copom e do Fed (9 de dezembro).",
       "key_numbers": [
-        "Horário de operação: 23 horas/dia",
-        "Crescimento da negociação noturna: 359%",
-        "Média diária de ações negociadas à noite: 144,6 milhões",
-        "Início da nova sessão: 6 de dezembro de 2026"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/wall-street-4-12-26-lils/",
-      "categorias": [
-        "acoes",
-        "exterior"
-      ],
-      "resumo": "O setor de tecnologia sofreu forte correção em Wall Street, liderada pela queda da Nvidia, impulsionada por rumores de atraso no relatório trimestral e sinais de desaceleração na receita da OpenAI.",
-      "mecanismo": "A percepção de que o crescimento das empresas de IA está desacelerando e os problemas regulatórios/compliance da Nvidia geram aversão a risco, o que provoca a saída de capital do setor de tecnologia e pressiona os índices de maior peso em tech, como o Nasdaq, para baixo.",
-      "implicacao": "Com a aversão a risco e a possível alta de juros pelo Fed, o setor de tecnologia tende a continuar sob pressão, enquanto classes de ativos defensivos ou sensíveis a juros podem se beneficiar da rotação de portfólio, já que o custo de capital aumenta e a demanda por crescimento acelerado perde tração.",
-      "risco": "O payroll fraco pode enfraquecer a tese de uma alta agressiva de juros, o que, se confirmado, poderia reverter a aversão a risco e provocar um rebote técnico no setor de tecnologia.",
-      "proximo_evento": "Reunião do Fomc (Fed) na próxima quarta-feira (9), onde o mercado espera uma alta de 25 pontos-base nos juros.",
-      "key_numbers": [
-        "Nasdaq: -2,37%",
-        "Nvidia: -7,81%",
-        "Probabilidade de alta de 25 bps: 96,9%",
-        "Payroll: -6 mil vagas"
+        "Ibovespa: -3,56%",
+        "Dólar: R$ 5,7084",
+        "PIB 3T26: -0,4%",
+        "Selic: 13,75%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-4-12-26-lils/",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O dólar fechou em alta de 0,39% a R$ 5,7084, acumulando ganho semanal de 3,5%, impulsionado pela incerteza sobre o pacote fiscal brasileiro e por dados de emprego fracos nos EUA.",
-      "mecanismo": "A valorização cambial local, que diverge da queda do DXY global, reflete o prêmio de risco fiscal exigido pelo mercado devido ao adiamento da segunda etapa do ajuste fiscal pelo governo; simultaneamente, o payroll americano abaixo do esperado (6 mil vagas fechadas) reduziu a probabilidade de um aumento agressivo de juros pelo Fed, o que limita o suporte externo para a moeda americana, mas não compensa a pressão interna brasileira.",
-      "implicacao": "Com a Selic projetada em 13,75% e o câmbio pressionado para cima, ativos atrelados ao dólar e ao IPCA tendem a se valorizar como proteção contra a desvalorização cambial e a inflação esperada de 5,17%, enquanto setores sensíveis ao custo de crédito e à confiança fiscal podem enfrentar pressão de venda.",
-      "risco": "A aprovação rápida e bem recebida do pacote fiscal no Congresso poderia reduzir o prêmio de risco, revertendo a tendência de alta do dólar e enfraquecendo a tese de proteção cambial.",
-      "proximo_evento": "Envio da segunda etapa do pacote de ajuste fiscal ao Congresso, previsto para segunda-feira (7), e a decisão de juros do Federal Reserve na próxima quarta-feira (9).",
-      "key_numbers": [
-        "Dólar (fechamento): R$ 5,7084",
-        "Variação semanal do dólar: 3,5%",
-        "Selic (projeção Focus): 13,75%",
-        "IPCA (projeção Focus): 5,17%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "title": "Here’s what happened in crypto today",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "A Trump Media precisou injetar US$ 25 milhões em caixa para cobrir uma chamada de margem em um empréstimo lastreado em Bitcoin, após a queda recente do criptoativo ameaçar o colateral da dívida.",
-      "mecanismo": "A queda de mais de 20% no Bitcoin no mês reduziu o valor do colateral abaixo do limite de segurança exigido pelos credores (Coinbase e Blockchain.com), forçando a empresa a transferir liquidez imediata para evitar a liquidação forçada dos ativos e manter a estrutura de dívida de US$ 450 milhões intacta.",
-      "implicacao": "O episódio reforça a percepção de risco em estruturas de dívida lastreadas em criptoativos, o que tende a aumentar a aversão ao risco em tokens de empresas de mídia com alta exposição a cripto e pode pressionar a liquidez de ativos correlacionados ao setor de DeFi e empréstimos on-chain.",
-      "risco": "Uma reversão rápida e forte no preço do Bitcoin poderia eliminar a necessidade de novas injeções de capital, invalidando a tese de estresse contínuo de liquidez para a empresa.",
-      "proximo_evento": "Novas chamadas de margem caso o Bitcoin continue em tendência de baixa, ou a divulgação dos próximos relatórios financeiros da empresa mostrando o impacto no caixa e na alavancagem.",
+      "resumo": "A Trump Media precisou transferir US$ 25 milhões para cobrir uma chamada de margem em empréstimos lastreados em Bitcoin, enquanto a CFTC aprovou regras para mercados de previsão e especialistas alertam para implantes maliciosos em carteiras de hardware.",
+      "mecanismo": "A queda recente no preço do Bitcoin reduziu o valor da colateralização dos empréstimos da Trump Media, forçando a injeção de capital para evitar a liquidação forçada; paralelamente, a regulamentação da CFTC cria um ambiente de maior clareza jurídica para contratos de previsão, o que pode reduzir a aversão a risco institucional em ativos digitais, enquanto a descoberta de implantes em hardware wallets aumenta a percepção de risco operacional para a custódia de ativos.",
+      "implicacao": "A volatilidade do Bitcoin e os riscos de segurança em hardware wallets tendem a pressionar a classe de ativos cripto no curto prazo, pois a incerteza sobre a solidez das estruturas de financiamento corporativo e a integridade da custódia desestimulam a entrada de capital institucional conservador.",
+      "risco": "A tese de pressão sobre criptoativos pode ser invalidada se a regulamentação da CFTC for interpretada pelo mercado como um sinal de legitimidade e segurança jurídica, atraindo fluxo institucional que supere os temores de segurança operacional.",
+      "proximo_evento": "Novas divulgações da SEC sobre a saúde financeira da Trump Media e possíveis novas chamadas de margem, além de atualizações da CFTC sobre a implementação prática do framework de revisão de mercados de previsão.",
       "key_numbers": [
-        "Empréstimo total: US$ 450 milhões",
         "Transferência para margem: US$ 25 milhões",
-        "Queda do Bitcoin no mês: -20%",
-        "Taxa de juros (Blockchain.com): 8,15%"
+        "Empréstimo total: US$ 450 milhões",
+        "Notas recompradas: US$ 883,5 milhões"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "O Bitcoin rompeu a barreira dos US$ 50.000 após registrar o maior fluxo de entradas em exchanges desde a falência da FTX, coincidindo com perdas realizadas recorde de US$ 4 bilhões e saídas massivas de ETFs nos EUA.",
-      "mecanismo": "O aumento de 133.000 BTC enviados para exchanges indica que investidores estão movendo ativos para vender, pressionando o preço para baixo; essa liquidação forçada é agravada pelo pânico em torno de riscos de segurança quântica e pela retirada de US$ 715,6 milhões dos ETFs spot, criando um ciclo de venda que afeta especialmente os compradores recentes.",
-      "implicacao": "Com a queda acentuada do Bitcoin e o aumento da volatilidade, a classe de ativos criptoativos tende a sofrer desalavancagem e correção, já que a saída de capital institucional dos ETFs e as liquidações em plataformas de empréstimo reduzem a liquidez e a confiança no mercado.",
-      "risco": "A narrativa de segurança quântica pode ser mitigada por atualizações técnicas rápidas na rede Bitcoin, o que poderia reverter o sentimento de pânico e atrair novos compradores em preços descontados, invalidando a tese de queda contínua.",
-      "proximo_evento": "Acompanhar os próximos relatórios semanais de fluxos de ETFs e dados de on-chain para verificar se o pico de inflows em exchanges se converteu em vendas efetivas ou se há estabilização do preço abaixo de US$ 50.000.",
+      "resumo": "A Binance anunciou a migração de seus cofres frios para endereços blockchain com segurança pós-quântica, visando mitigar riscos futuros de quebra de assinaturas digitais por computadores quânticos. A iniciativa inclui um fundo de US$ 10 milhões para pesquisa criptográfica e a atualização posterior do proof of reserves.",
+      "mecanismo": "A migração para endereços sem histórico público de chaves públicas visa neutralizar o risco teórico de que algoritmos quânticos futuros quebrem as assinaturas ECDSA atuais, o que, se ocorresse, comprometeria a integridade das transações e a confiança institucional na custódia centralizada. Ao antecipar essa defesa, a exchange busca preservar a solidez de sua infraestrutura de segurança, um fator crítico para a retenção de ativos em um cenário onde a NSA já alertou para a urgência de adoção de tecnologias resistentes a quânticos.",
+      "implicacao": "Com a redução do risco sistêmico de quebra de segurança nas exchanges líderes, a classe de ativos digitais tende a ganhar tração institucional, já que a confiança na custódia é pré-requisito para a entrada de grandes players que exigem padrões de segurança robustos e auditáveis.",
+      "risco": "A queda recente do Bitcoin para US$ 42.144, impulsionada pelo alerta da NSA, sugere que o mercado pode interpretar a urgência da ameaça quântica como um risco imediato de desvalorização, invalidando a tese de que a preparação técnica da Binance será vista apenas como um fator positivo de segurança.",
+      "proximo_evento": "Publicação do novo proof of reserves pela Binance após a conclusão da migração dos ativos para os endereços pós-quânticos.",
       "key_numbers": [
-        "Preço do Bitcoin: US$ 49.906",
-        "Fluxo para exchanges: 133.000 BTC",
-        "Perdas realizadas: US$ 4 bilhões",
-        "Saída líquida de ETFs: US$ 715,6 milhões"
+        "BTC: US$ 42.144",
+        "Fundo de segurança: US$ 10 milhões",
+        "BTC pré-alerta: US$ 59.000"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "O Banco do Japão comunicou formalmente ao governo suas intenções de elevar a taxa de juros de referência para 1,5%, sinalizando uma continuidade no ciclo de normalização monetária.",
+      "mecanismo": "A elevação da taxa de juros no Japão aumenta o custo do capital e a atratividade do iene em relação a outras moedas, o que tende a pressionar o câmbio global e pode forçar um realinhamento das posições de carry trade, impactando diretamente a liquidez e a volatilidade nos mercados emergentes, incluindo o Brasil, onde a mediana do Focus para o câmbio em 2026 está em 5,6%.",
+      "implicacao": "Com a normalização dos juros no Japão, a classe de ativos de moedas de mercados emergentes tende a enfrentar pressão de desvalorização, já que o fluxo de capital pode migrar para ativos japoneses mais seguros e com retorno real positivo, afetando negativamente o setor de exportadores brasileiros que dependem de um câmbio mais elevado.",
+      "risco": "O risco principal é que a economia japonesa entre em recessão devido ao aperto monetário, o que poderia inverter o fluxo de capitais e fortalecer o real, invalidando a tese de pressão cambial.",
+      "proximo_evento": "A próxima reunião do Comitê de Política Monetária do Banco do Japão (BOJ) para a implementação efetiva do novo patamar de juros e a divulgação do relatório de inflação japonês.",
+      "key_numbers": [
+        "Juros BOJ alvo: 1.5%",
+        "Câmbio R$/US$ (Focus): 5.6%",
+        "Selic (Focus): 13.75%",
+        "IPCA (Focus): 5.1715%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Agree Realty: Patience Is A Virtue",
+      "title": "Week Ahead: Fed To Hike After Economy Loses Jobs And Before Soft November Headline CPI",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4975081-agree-realty-patience-is-a-virtue?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4975177-week-ahead-fed-to-hike-after-economy-loses-jobs-and-before-soft-november-headline-cpi?source=feed_all_articles",
       "categorias": [
-        "imobiliario"
+        "renda_fixa",
+        "exterior"
       ],
-      "resumo": "A Agree Realty mantém recomendação de compra apesar do recuo recente, sustentada por caixa suficiente para aquisições nos próximos seis meses e uma base de inquilinos diversificada e de alta qualidade de crédito.",
-      "mecanismo": "A empresa possui liquidez (equity e notas) que cobre o pipeline de aquisições sem necessidade de emissão de dívida adicional em curto prazo, enquanto a diversificação em inquilinos investment-grade reduz o risco de inadimplência; contudo, o ambiente de juros elevados no Brasil (Selic projetada em 13,75% no Focus) e globalmente aumenta o custo de refinanciamento e pode comprimir múltiplos de valuation para ativos imobiliários, exigindo paciência do investidor até que o ciclo de juros favoreça a reprecificação.",
-      "implicacao": "Com a Selic em patamar elevado (13,75% no Focus) e inflação ainda acima da meta (IPCA projetado em 5,17%), o setor de REITs e imóveis tende a enfrentar pressão de valuation e custos de capital mais altos, já que o custo de oportunidade do dinheiro e o risco de refinanciamento limitam a expansão dos múltiplos, beneficiando apenas ativos com fluxo de caixa robusto e proteção contra inadimplência.",
-      "risco": "A persistência de taxas de juros altas por mais tempo do que o esperado ou uma deterioração no consumo dos inquilinos pode pressionar os preços de mercado e aumentar os custos de refinanciamento, invalidando a tese de recuperação de valor no curto prazo.",
-      "proximo_evento": "Próxima divulgação de resultados trimestrais da Agree Realty e anúncios de novas aquisições ou joint ventures para reciclagem de capital.",
+      "resumo": "O Federal Reserve deve elevar os juros em 0,25 ponto percentual para a faixa de 4,00%-4,25% em 9 de dezembro, mesmo após a divulgação de um relatório de emprego fraco nos EUA.",
+      "mecanismo": "A decisão de alta ocorre apesar do enfraquecimento do mercado de trabalho porque o mercado precifica essa ação como quase certa (com a projeção mediana para 2027 subindo 25-50 bps), o que sugere que o Fed prioriza o controle da inflação ou a manutenção da credibilidade da política monetária sobre a resposta imediata ao dado de emprego, mantendo o dólar estável e elevando o custo de capital global.",
+      "implicacao": "Com a expectativa de juros mais altos nos EUA e no Canadá, ativos de risco sensíveis a taxas de desconto, como ações de tecnologia e criptomoedas, tendem a enfrentar pressão de venda, enquanto o dólar e o dólar canadense podem se fortalecer frente a moedas de mercados emergentes, impactando negativamente o fluxo de capitais para ativos locais.",
+      "risco": "A tese de alta de juros pode ser invalidada se o próximo dado de inflação (CPI de novembro) vier significativamente abaixo do esperado, forçando o Fed a adotar uma postura mais dovish do que o mercado atualmente precifica.",
+      "proximo_evento": "Reunião do Federal Reserve e do Banco do Canadá em 9 de dezembro, seguida pela divulgação do IPCA de novembro dos EUA.",
       "key_numbers": [
         "Selic (fim do ano): 13.75%",
         "IPCA (fim do ano): 5.1715%",
-        "Câmbio R$/US$ (fim do ano): 5.6%",
-        "PIB (crescimento no ano): 1.6952%"
+        "PIB (crescimento no ano): 1.6952%",
+        "Juros Fed (alvo pós-alta): 4.00%-4.25%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Is The U.S. Yield Curve About To Invert?",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4975170-is-us-yield-curve-about-to-invert?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa",
+        "exterior"
+      ],
+      "resumo": "Analistas do Speculative Investor avaliam que a inversão da curva de juros dos EUA não é o cenário base para os próximos meses, prevendo que o Fed abandonará o viés de aperto monetário no início de 2027.",
+      "mecanismo": "A tese sugere que a desaceleração do crescimento econômico e a queda da inflação levarão o Fed a iniciar o ciclo de afrouxamento monetário no segundo trimestre de 2027, o que deve evitar que os juros de curto prazo subam o suficiente para inverter a curva, mantendo-a em tendência de aplainamento ou normalização gradual.",
+      "implicacao": "Com a expectativa de que o Fed não precisará elevar drasticamente os juros de curto prazo para combater a inflação, ativos sensíveis a taxas de juros nos EUA, como títulos de longo prazo e setores cíclicos, tendem a evitar o choque negativo associado a uma inversão abrupta da curva, favorecendo uma transição mais suave para o ciclo de cortes.",
+      "risco": "O cenário se invalida se a inflação nos EUA permanecer persistentemente alta, forçando o Fed a manter ou intensificar o aperto monetário, o que elevaria os juros de curto prazo e poderia provocar a inversão da curva como sinal de recessão iminente.",
+      "proximo_evento": "Reuniões do FOMC no primeiro trimestre de 2027 para confirmar a mudança do viés de aperto para afrouxamento monetário.",
+      "key_numbers": [
+        "Selic (fim de 2026): 13.75%",
+        "IPCA (fim de 2026): 5.1715%",
+        "PIB (crescimento 2026): 1.6952%",
+        "Câmbio R$/US$ (fim de 2026): 5.6%"
       ],
       "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [],
+    "renda_fixa": [
+      "A notícia sobre o DUHP destaca a resiliência das taxas de juros sem sacrificar a exposição à inteligência artificial."
+    ],
     "acoes": [
-      "O BTG Pactual atualizou sua carteira de dividendos para dezembro, retirando Allos, Caixa Seguridade e Vale, reduzindo a participação de Itaú e Petrobras, e incluindo Cyrela e Porto Seguro.",
-      "O Ibovespa registrou seu quarto dia consecutivo de perdas pressionado por Wall Street e pela aversão a risco devido às incertezas fiscais do governo Lula 4, enquanto o dólar subiu para R$ 5,70.",
-      "Um artigo do Seeking Alpha apresenta a PagSeguro como uma aposta em fintech brasileira focada em turnaround.",
-      "Um artigo do Seeking Alpha lista oito ações do S&P 500 classificadas como 'Dogs of the December' para compra imediata."
+      "O artigo discute a configuração para um 'Santa Rally' em 2026, afirmando que as condições estão presentes, mas que o timing ainda não chegou.",
+      "Os bancos dos EUA acompanharam a queda do mercado mais amplo em novembro.",
+      "O texto analisa a anatomia de um pânico de mercado envolvendo Nvidia e OpenAI.",
+      "Indicadores baseados no mercado sugerem vender volatilidade até o fim do ano, segundo a análise sobre o VIXY."
     ],
     "cripto": [
-      "FinCEN adiou em 30 dias a proibição de transferências da MEXC enquanto a exchange busca uma resolução.",
-      "Metaplanet pode vender Bitcoin para recomprar suas próprias ações.",
-      "Os acordos de Bitcoin da era Satoshi atingiram 2,9 mil BTC no meio do 'modo de guerra criptográfica'.",
-      "O Espresso registrou uma média de 17 segundos em um teste de Bitcoin resistente a quânticos."
+      "Um homem do Bronx foi acusado de roubo de 6 milhões de dólares em criptomoedas através de uma fraude de impersonação da Coinbase.",
+      "OpenAI e Anthropic afirmam que a criptografia possui fraquezas, mas que não há ameaça imediata.",
+      "OpenAI e Anthropic estão acelerando os esforços para prevenir ataques à criptografia.",
+      "Anthropic e OpenAI afirmam que modelos de IA encontraram falhas na criptografia."
     ],
     "debentures": [],
     "exterior": [
-      "O PMI dos EUA sinaliza crescimento mais fraco, com apenas o setor de tecnologia resistindo à desaceleração da demanda.",
-      "A inflação está se tornando menos dependente de energia, o que deve preocupar os mercados.",
-      "A Nvidia adiou o envio do relatório 10-Q e admitiu falhas de gestão enquanto o escrutínio sobre Huang aumenta.",
-      "A aposta da Oracle na OpenAI está se tornando mais difícil de defender.",
-      "A formalização da sessão 'overnight' consolida a liquidez que já existia em sistemas alternativos, reduzindo a assimetria de informação entre mercados asiáticos, europeus e americanos e permitindo que o preço dos ativos reflita notícias globais em tempo real, o que tende a aumentar a eficiência de mercado e a volatilidade intradiária."
+      "UBS destaca riscos-chave ao analisar se a venda de ações de tecnologia está criando oportunidades de compra.",
+      "Gestores de fundos líderes na China estão diversificando seus portfólios para além da inteligência artificial após a forte queda das ações de tecnologia.",
+      "O HSBC identifica quatro fatores que devem apoiar as ações europeias em 2027."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O mercado de renda fixa segue pressionado pelo prêmio de risco fiscal exigido devido ao adiamento da segunda etapa do ajuste fiscal, o que contribuiu para a valorização do dólar a R$ 5,70. A atenção deve se concentrar no envio dessa segunda etapa do pacote ao Congresso, previsto para segunda-feira (7), e na decisão de juros do Federal Reserve na próxima quarta-feira (9).",
-    "acoes": "O mercado brasileiro enfrenta pressão vinda de Wall Street, onde a queda da Nvidia e a expectativa de alta de juros pelo Fed na próxima quarta-feira (9) reforçam a aversão a risco global. No Brasil, essa cautela se soma às incertezas fiscais locais, impactando o Ibovespa e o dólar, enquanto o setor de energia busca mitigar riscos de curtailment com novos leilões de baterias e investidores ajustam carteiras de dividendos para dezembro.",
-    "cripto": "O cenário de pressão vendedora, evidenciado pelos altos inflows em exchanges e chamadas de margem, coincide com a aceleração de eventos ligados à segurança quântica, como o aumento de acordos de Bitcoin da era Satoshi e testes de resistência a quânticos. A interação entre a liquidação forçada de ativos e a incerteza regulatória, exemplificada pelo adiamento da ação contra a MEXC, sugere que o mercado está em um ponto de inflexão onde riscos de segurança e liquidez se sobrepõem.",
+    "renda_fixa": "O cenário de renda fixa global permanece focado na decisão do Fed de elevar os juros em 9 de dezembro, mesmo com o enfraquecimento do mercado de trabalho, o que sustenta o custo de capital e a estabilidade do dólar. Essa postura, que prioriza o controle da inflação, contrasta com a tese de que a curva de juros dos EUA pode evitar a inversão devido a uma possível mudança para o afrouxamento monetário no segundo trimestre de 2027, evento a ser confirmado nas reuniões do FOMC do primeiro trimestre de 2027.",
+    "acoes": "Com o Ibovespa pressionado pela aversão a risco após o PIB abaixo do esperado e a fuga de capital para o dólar, o foco permanece no envio da segunda etapa do ajuste fiscal e na 'Super Quarta' com decisões do Copom e do Fed. Enquanto isso, a atenção se divide entre as oportunidades de alta em ações específicas, como IRB e Sanepar, impulsionadas por mudanças tributárias e potenciais privatizações, e os sinais globais de que indicadores de volatilidade podem indicar uma janela para operações de fim de ano.",
+    "cripto": "A convergência entre a migração da Binance para endereços pós-quânticos e as declarações de OpenAI e Anthropic sobre falhas de criptografia encontradas por IA sugere uma aceleração na necessidade de reforçar a segurança cibernética dos ativos digitais. Enquanto isso, a fraude de impersonação da Coinbase e os riscos operacionais de custódia, como implantes em hardware wallets, destacam a vulnerabilidade persistente contra ataques humanos e físicos, mesmo com avanços tecnológicos. O foco deve permanecer na implementação prática de defesas contra ameaças quânticas e na mitigação de riscos de engenharia social.",
     "debentures": "",
-    "exterior": "O mercado enfrenta uma combinação de sinais de desaceleração econômica nos EUA, com o PMI indicando crescimento mais fraco e a inflação perdendo a dependência de energia, o que pode gerar preocupação. Enquanto isso, a Nvidia, que já puxava quedas nas bolsas, agora enfrenta novos desafios com o adiamento do relatório 10-Q e falhas de gestão admitidas, aumentando a aversão a risco no setor de tecnologia. Além disso, a implementação do pregão de 23 horas a partir de domingo, 6 de dezembro de 2026, e a reunião do Fomc na próxima quarta-feira (9), onde se espera uma alta de 25 pontos-base nos juros, são eventos-chave para monitorar a volatilidade e a direção dos índices.",
-    "imobiliario": "O foco permanece na capacidade da Agree Realty de executar seu pipeline de aquisições sem emissão de dívida adicional, aproveitando a liquidez disponível e a diversificação em inquilinos investment-grade. O principal ponto de atenção é o impacto dos juros elevados, com a Selic projetada em 13,75%, que aumenta o custo de refinanciamento e pode comprimir múltiplos de valuation, exigindo paciência do investidor até a reprecificação dos ativos. O próximo evento a ser monitorado é a divulgação dos resultados trimestrais da empresa e possíveis anúncios de novas aquisições ou joint ventures."
+    "exterior": "O cenário global é marcado pela tensão entre a política monetária restritiva do Fed, que mantém o dólar estável e eleva o custo de capital, e a reprecificação de riscos no setor de tecnologia, que leva gestores chineses a diversificarem seus ativos. Enquanto o mercado observa a possibilidade de afrouxamento monetário apenas no segundo trimestre de 2027, a atenção se volta para a resiliência das ações europeias, que contam com quatro drivers de suporte identificados pelo HSBC, e para a gestão de riscos em meio à volatilidade das vendas de tecnologia.",
+    "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 05/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+2,21% na média) · que mais caiu: Health Services (-2,08%)\n• Ações líquidas da B3: média de -0,73% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,80%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,98% (R$ 11,23)\n• SYNE3 (SYN PROP E TECH S.A.) +4,89% (R$ 2,79)\n• BRKM5 (BRASKEM S.A.) +4,66% (R$ 2,02)\n• LIGT3 (LIGHT S.A.) +4,29% (R$ 2,43)\n• BMOB3 (BEMOBI MOBILE TECH S.A.) +4,19% (R$ 27,12)\n• AZZA3 (AZZAS 2154 S.A.) +4,18% (R$ 14,45)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) +3,66% (R$ 17,00)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +2,94% (R$ 7,36)\n• FESA4 (CIA FERRO LIGAS DA BAHIA - FER) +2,81% (R$ 4,76)\n• SAUD3 (BRADSAUDE S.A.) +2,77% (R$ 16,30)\n• CSAN3 (COSAN S.A.) +2,76% (R$ 3,72)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) +2,45% (R$ 3,76)\n• SEER3 (SER EDUCACIONAL S.A.) +2,45% (R$ 12,52)\n• KEPL3 (KEPLER WEBER S.A.) +2,38% (R$ 7,75)\n• GGBR4 (GERDAU S.A.) +2,11% (R$ 25,68)\n• SLCE3 (SLC AGRICOLA S.A.) +1,97% (R$ 18,11)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +1,84% (R$ 4,43)\n• ABEV3 (AMBEV S.A.) +1,69% (R$ 16,24)\n• TUPY3 (TUPY S.A.) +1,69% (R$ 21,66)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +1,52% (R$ 30,69)\n📉 Maiores baixas — ações (top 20):\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -9,16% (R$ 3,37)\n• POMO4 (MARCOPOLO S.A.) -7,33% (R$ 3,16)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,39% (R$ 4,69)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -6,25% (R$ 1,80)\n• POMO3 (MARCOPOLO S.A.) -5,94% (R$ 3,01)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) -5,74% (R$ 1,15)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -5,43% (R$ 6,10)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) -4,58% (R$ 7,08)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) -4,23% (R$ 2,94)\n• BRAV3 (BRAVA ENERGIA S.A.) -4,16% (R$ 11,76)\n• NATU3 (NATURA COSMETICOS S.A.) -4,07% (R$ 4,01)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -3,77% (R$ 3,06)\n• SBFG3 (GRUPO SBF SA) -3,71% (R$ 4,15)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -3,70% (R$ 0,78)\n• PINE4 (BCO PINE S.A.) -3,57% (R$ 10,53)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -3,51% (R$ 0,55)\n• AURE3 (AUREN ENERGIA S.A.) -3,41% (R$ 11,88)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) -3,36% (R$ 1,44)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) -3,33% (R$ 9,88)\n• CASH3 (MÉLIUZ S.A.) -3,17% (R$ 3,36)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) +16,67% (R$ 0,70)\n• CCME11 (CANUMA CAPITAL MULTIESTRATÉGIA) +3,79% (R$ 8,76)\n• 5PRE11 (IT NOW TEVA ITBR PRÉ 5 ANOS FU) +2,13% (R$ 54,18)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) +1,73% (R$ 22,34)\n• SNME11 (SUNO MULTIESTRATÉGIA FUNDO DE ) +1,62% (R$ 8,77)\n• KNIP11 (KINEA ÍNDICES DE PREÇOS FUNDO  — papel (IPCA)) +1,37% (R$ 87,53)\n• HFOF11 (HEDGE TOP FOFII 3 FUNDO DE INV — FOF) +1,25% (R$ 5,68)\n• GOLX11 (TREND ETF B3 OURO CLASSE DE ÍN) +1,17% (R$ 45,73)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) +1,07% (R$ 8,54)\n• NOVO11 (BUENA VISTA NASDAQ NOVO BRAZIL) +1,01% (R$ 49,97)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• XBCI11 (BUENA VISTA DEX VETTAFI NEOS B) -11,73% (R$ 45,00)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -7,87% (R$ 9,95)\n• XRPH11 (HASHDEX NASDAQ XRP FUNDO DE ÍN) -6,96% (R$ 7,09)\n• BITI11 (IT NOW BLOOMBERG GALAXY BITCOI) -6,93% (R$ 24,57)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -6,75% (R$ 36,05)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -6,63% (R$ 28,57)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) -6,44% (R$ 46,78)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -6,42% (R$ 16,90)\n• DIGY11 (ORANJEBTC MARKETVECTOR BITCOIN) -6,22% (R$ 9,04)\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) -5,34% (R$ 30,85)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -1,47%\n• Nasdaq (EUA): -2,37%\n• Dow Jones (EUA): -0,77%\n• Euro Stoxx 50 (Europa): -0,31%\n• Nikkei 225 (Japão): -2,70%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -3,56% (US$ 43,743)\n• Ethereum: -1,28% (US$ 1,394)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
+  "radar": "📊 Radar do Mercado · 06/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+2,21% na média) · que mais caiu: Health Services (-2,08%)\n• Ações líquidas da B3: média de -0,73% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,80%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,98% (R$ 11,23)\n• SYNE3 (SYN PROP E TECH S.A.) +4,89% (R$ 2,79)\n• BRKM5 (BRASKEM S.A.) +4,66% (R$ 2,02)\n• LIGT3 (LIGHT S.A.) +4,29% (R$ 2,43)\n• BMOB3 (BEMOBI MOBILE TECH S.A.) +4,19% (R$ 27,12)\n• AZZA3 (AZZAS 2154 S.A.) +4,18% (R$ 14,45)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) +3,66% (R$ 17,00)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +2,94% (R$ 7,36)\n• FESA4 (CIA FERRO LIGAS DA BAHIA - FER) +2,81% (R$ 4,76)\n• SAUD3 (BRADSAUDE S.A.) +2,77% (R$ 16,30)\n• CSAN3 (COSAN S.A.) +2,76% (R$ 3,72)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) +2,45% (R$ 3,76)\n• SEER3 (SER EDUCACIONAL S.A.) +2,45% (R$ 12,52)\n• KEPL3 (KEPLER WEBER S.A.) +2,38% (R$ 7,75)\n• GGBR4 (GERDAU S.A.) +2,11% (R$ 25,68)\n• SLCE3 (SLC AGRICOLA S.A.) +1,97% (R$ 18,11)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +1,84% (R$ 4,43)\n• ABEV3 (AMBEV S.A.) +1,69% (R$ 16,24)\n• TUPY3 (TUPY S.A.) +1,69% (R$ 21,66)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +1,52% (R$ 30,69)\n📉 Maiores baixas — ações (top 20):\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -9,16% (R$ 3,37)\n• POMO4 (MARCOPOLO S.A.) -7,33% (R$ 3,16)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,39% (R$ 4,69)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -6,25% (R$ 1,80)\n• POMO3 (MARCOPOLO S.A.) -5,94% (R$ 3,01)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) -5,74% (R$ 1,15)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -5,43% (R$ 6,10)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) -4,58% (R$ 7,08)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) -4,23% (R$ 2,94)\n• BRAV3 (BRAVA ENERGIA S.A.) -4,16% (R$ 11,76)\n• NATU3 (NATURA COSMETICOS S.A.) -4,07% (R$ 4,01)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -3,77% (R$ 3,06)\n• SBFG3 (GRUPO SBF SA) -3,71% (R$ 4,15)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -3,70% (R$ 0,78)\n• PINE4 (BCO PINE S.A.) -3,57% (R$ 10,53)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -3,51% (R$ 0,55)\n• AURE3 (AUREN ENERGIA S.A.) -3,41% (R$ 11,88)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) -3,36% (R$ 1,44)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) -3,33% (R$ 9,88)\n• CASH3 (MÉLIUZ S.A.) -3,17% (R$ 3,36)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) +16,67% (R$ 0,70)\n• CCME11 (CANUMA CAPITAL MULTIESTRATÉGIA) +3,79% (R$ 8,76)\n• 5PRE11 (IT NOW TEVA ITBR PRÉ 5 ANOS FU) +2,13% (R$ 54,18)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) +1,73% (R$ 22,34)\n• SNME11 (SUNO MULTIESTRATÉGIA FUNDO DE ) +1,62% (R$ 8,77)\n• KNIP11 (KINEA ÍNDICES DE PREÇOS FUNDO  — papel (IPCA)) +1,37% (R$ 87,53)\n• HFOF11 (HEDGE TOP FOFII 3 FUNDO DE INV — FOF) +1,25% (R$ 5,68)\n• GOLX11 (TREND ETF B3 OURO CLASSE DE ÍN) +1,17% (R$ 45,73)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) +1,07% (R$ 8,54)\n• NOVO11 (BUENA VISTA NASDAQ NOVO BRAZIL) +1,01% (R$ 49,97)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• XBCI11 (BUENA VISTA DEX VETTAFI NEOS B) -11,73% (R$ 45,00)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -7,87% (R$ 9,95)\n• XRPH11 (HASHDEX NASDAQ XRP FUNDO DE ÍN) -6,96% (R$ 7,09)\n• BITI11 (IT NOW BLOOMBERG GALAXY BITCOI) -6,93% (R$ 24,57)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -6,75% (R$ 36,05)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -6,63% (R$ 28,57)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) -6,44% (R$ 46,78)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -6,42% (R$ 16,90)\n• DIGY11 (ORANJEBTC MARKETVECTOR BITCOIN) -6,22% (R$ 9,04)\n• CHIP11 (INVESTO ETF US LISTED  SEMICON) -5,34% (R$ 30,85)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -1,47%\n• Nasdaq (EUA): -2,37%\n• Dow Jones (EUA): -0,77%\n• Euro Stoxx 50 (Europa): -0,31%\n• Nikkei 225 (Japão): -2,70%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +5,17% (US$ 45,241)\n• Ethereum: +6,78% (US$ 1,418)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
 }
