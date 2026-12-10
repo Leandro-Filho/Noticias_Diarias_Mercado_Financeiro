@@ -1,217 +1,160 @@
 {
-  "gerado_em": "2026-12-10T01:37:29.277738+00:00",
+  "gerado_em": "2026-12-10T11:17:03.680788+00:00",
   "itens": [
     {
-      "title": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
+      "title": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/selic-a-1375-como-o-ibovespa-os-juros-futuros-e-o-dolar-devem-reagir-ao-copom-lils-2/",
+      "link": "https://www.moneytimes.com.br/apos-super-quarta-inflacao-americana-e-pacote-fiscal-dominam-as-atencoes-ibovespa-em-dolar-cai-nesta-quinta-feira-10/",
       "categorias": [
-        "renda_fixa"
+        "renda_fixa",
+        "acoes"
       ],
-      "resumo": "O Copom manteve a taxa Selic em 13,75% ao ano, decisão já amplamente precificada pelo mercado, o que deve resultar em uma reação morna do Ibovespa e da curva de juros nesta quinta-feira.",
-      "mecanismo": "Como a manutenção da Selic estava totalmente embutida nas expectativas (alinhada à mediana do Focus de 13,75%), a ausência de surpresa elimina o gatilho para movimentos bruscos; a atenção se desloca para o debate fiscal e para a postura do Fed, que elevou juros para 4%-4,25% e sinaliza mais altas, sustentando a força do dólar globalmente e limitando a queda da curva de juros brasileira no longo prazo.",
-      "implicacao": "Com a Selic estável e o foco no risco fiscal, ativos de renda fixa atrelados à inflação (IPCA+) de longo prazo podem perder atratividade se a incerteza fiscal pressionar a curva, enquanto o setor de exportação tende a se beneficiar do dólar em patamares elevados (próximo à projeção de R$ 5,60 do Focus), melhorando a margem de empresas com receita em dólar.",
-      "risco": "Uma deterioração abrupta do cenário fiscal ou um comunicado do Copom mais hawkista do que o esperado poderia reverter a estabilidade, provocando alta nos juros futuros e pressão adicional sobre o câmbio.",
-      "proximo_evento": "Próxima divulgação do IPCA e a próxima reunião do Copom, onde o mercado buscará sinais sobre a trajetória futura da taxa básica de juros em meio ao debate fiscal.",
+      "resumo": "O mercado brasileiro opera sob a pressão da manutenção da Selic em 13,75% pelo Copom e da expectativa de inflação persistente nos EUA, enquanto o pacote fiscal avança no Senado.",
+      "mecanismo": "A manutenção da Selic em 13,75% sem sinalização clara de cortes, combinada com a projeção de IPCA de 5,18% para o fim de 2026, indica que o custo de capital permanecerá elevado, o que tende a pressionar a valuation de ações de crescimento e limitar a expansão do crédito, enquanto a aprovação do pacote fiscal no Senado busca reduzir a incerteza sobre a trajetória da dívida pública.",
+      "implicacao": "Com a Selic mantida em patamar restritivo e a inflação projetada acima da meta, o setor de bancos tende a se beneficiar pela manutenção da margem de juros, enquanto setores sensíveis a juros, como varejo e construção civil, enfrentam pressão por crédito mais caro e consumo contido.",
+      "risco": "Uma surpresa inflacionária alta nos EUA ou um impasse na aprovação do pacote fiscal no Senado pode reavivar a aversão ao risco, pressionando o câmbio e os juros futuros além das projeções atuais.",
+      "proximo_evento": "Divulgação do CPI de novembro dos EUA às 10h30 e a votação do pacote fiscal no Senado Federal.",
       "key_numbers": [
         "Selic: 13,75%",
+        "IPCA (projeção Focus): 5,18%",
         "Ibovespa: 168.112,33 pontos",
-        "Dólar à vista: R$ 5,6867",
-        "DI Jan/2036: 14,325%"
+        "Dólar: R$ 5,6867"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Ibovespa ganha fôlego com Petrobras (PETR4) e fecha em alta; dólar cai à espera de Copom",
+      "title": "Tempo real: Ibovespa reage à decisão do Copom e à aprovação do pacote fiscal",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-9-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-interrompe-sequencia-de-quedas-e-fecha-no-azul-a-espera-de-copom-lils-davs/",
       "categorias": [
+        "renda_fixa",
         "acoes"
       ],
-      "resumo": "O Ibovespa encerrou o pregão em alta, impulsionado pelo desempenho das ações da Petrobras, enquanto o dólar recuou em meio à expectativa de manutenção dos juros pelo Banco Central.",
-      "mecanismo": "A manutenção da Selic em 13,75% ao ano, alinhada à mediana do Boletim Focus, reflete a cautela do BC diante da inflação projetada em 5,18% e das incertezas fiscais; essa estabilidade de juros, somada ao avanço das negociações do pacote fiscal com o futuro ministro da Fazenda, reduz a aversão a risco e sustenta a valorização das ações de commodities e o recuo do dólar.",
-      "implicacao": "Com a Selic mantida em patamar elevado e a inflação acima da meta, o setor de energia tende a se beneficiar, já que a Petrobras, com forte peso no índice, oferece proteção cambial e dividendos atrativos em um cenário de juros altos, enquanto a melhora no cenário fiscal apoia a recuperação do setor bancário.",
-      "risco": "A deterioração das expectativas inflacionárias ou o impasse nas negociações do pacote fiscal no Congresso pode levar o BC a adotar um tom mais hawkish ou prolongar o ciclo de juros altos, pressionando novamente os ativos de risco.",
-      "proximo_evento": "Decisão do Comitê de Política Monetária (Copom) sobre a taxa Selic.",
+      "resumo": "O mercado brasileiro reage à manutenção da Selic em 13,75% pelo Copom e à aprovação na Câmara de um pacote fiscal que inclui a tributação de big techs e o aumento da contribuição sobre lucros bancários.",
+      "mecanismo": "A manutenção da taxa básica de juros em 13,75%, alinhada à mediana do Focus para o fim de 2026, indica que o ciclo de cortes está pausado, o que sustenta o custo de crédito elevado; simultaneamente, a aprovação do pacote fiscal melhora a percepção de sustentabilidade da dívida pública, mas a tributação específica sobre bancos e plataformas digitais cria uma pressão direta sobre a rentabilidade dessas instituições, gerando uma dinâmica mista onde a segurança fiscal apoia o mercado, mas a carga tributária setorial pesa sobre os lucros.",
+      "implicacao": "Com a aprovação de medidas que aumentam a contribuição sobre lucros bancários e a tributação de grandes plataformas, o setor financeiro e de tecnologia tende a enfrentar pressão sobre suas margens de lucro, enquanto a melhora na percepção fiscal pode beneficiar títulos públicos de longo prazo, já que a redução do prêmio de risco soberano atrai capital para a renda fixa.",
+      "risco": "O risco principal é que a implementação do pacote fiscal enfrente resistências no Senado ou que a tributação das big techs e bancos gere uma reação negativa mais forte do que o alívio fiscal, levando a uma reprecificação negativa dos ativos sensíveis a juros e lucros corporativos.",
+      "proximo_evento": "A segunda votação do projeto de lei do pacote fiscal na Câmara dos Deputados e a divulgação dos dados de inflação (IPCA) de dezembro, que podem influenciar a sinalização do Copom para 2027.",
       "key_numbers": [
-        "Ibovespa: 168.112,33 pontos",
-        "Dólar: R$ 5,6867",
         "Selic: 13,75%",
-        "IPCA: 5,18%"
+        "IPCA (fim de 2026): 5.1822%",
+        "PIB (crescimento em 2026): 1.7%",
+        "Câmbio R$/US$ (fim de 2026): 5.6%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Bolsas da Ásia fecham majoritariamente em alta, impulsionadas por ações de IA",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-impulsionadas-por-acoes-de-ia-fets/",
+      "categorias": [
+        "acoes",
+        "exterior"
+      ],
+      "resumo": "Os mercados asiáticos encerraram o pregão em alta, liderados por papéis do setor de tecnologia e inteligência artificial, enquanto o mercado digeria a elevação de juros pelo Federal Reserve.",
+      "mecanismo": "A alta de 25 pontos-base dos juros nos EUA foi absorvida sem pressão negativa sobre as ações porque o movimento já estava precificado e o presidente do Fed, Kevin Warsh, adotou um tom menos hawkish ao afirmar que a inflação não está piorando; isso, somado ao bom desempenho recente da Nvidia, reforçou a tese de crescimento no setor de IA, puxando os índices regionais para cima apesar do ambiente de juros mais altos.",
+      "implicacao": "Com a manutenção do otimismo sobre a inflação e a força do setor de IA, ativos de tecnologia e semicondutores tendem a manter a valorização, já que a narrativa de crescimento estrutural supera temporariamente o impacto negativo de juros mais elevados nos custos de capital.",
+      "risco": "Um CPI americano acima do esperado poderia invalidar a leitura de que a inflação está sob controle, forçando o Fed a adotar um tom mais duro e pressionando os múltiplos das ações de tecnologia.",
+      "proximo_evento": "Divulgação dos dados do índice de preços ao consumidor (CPI) dos Estados Unidos, prevista para esta quinta-feira.",
+      "key_numbers": [
+        "Nikkei 225: 59.814,04",
+        "Kospi: 5.351,09",
+        "Alta do Fed: 25 bps",
+        "Selic (Focus): 13.75%"
       ],
       "sentiment": "up"
     },
     {
-      "title": "JBS (JBSS32) e controlada da MBRF (MBRF3) entram na mira do USDA em investigação antitruste",
+      "title": "Petróleo tem pouca variação com crescimento da oferta exercendo pressão de baixa",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/jbs-jbss32-e-controlada-da-mbrf-mbrf3-entram-na-mira-do-usda-em-investigacao-antitruste/",
-      "categorias": [
-        "acoes"
-      ],
-      "resumo": "O USDA iniciou uma investigação antitruste contra a JBS e a National Beef (controlada pela MBRF) para verificar o cumprimento da Packers and Stockyards Act, sob a pressão política do governo Trump contra a concentração do setor de carnes nos EUA.",
-      "mecanismo": "A investigação avalia se as empresas violaram regras de concorrência que protegem pecuaristas, e uma eventual condenação ou sanção poderia limitar a capacidade de precificação ou impor multas significativas, impactando diretamente a margem de lucro das operações norte-americanas, que são um pilar estratégico para o resultado consolidado dessas companhias.",
-      "implicacao": "Com a incerteza regulatória aumentando nos EUA, o setor de proteínas tende a enfrentar pressão de múltiplo, já que o risco de sanções antitruste e a possível restrição de práticas comerciais elevam o prêmio de risco exigido pelos investidores para ativos do segmento.",
-      "risco": "A investigação pode se limitar a uma revisão de conformidade sem resultar em multas ou mudanças operacionais, caso as empresas demonstrem que suas práticas estão em total aderência à legislação de 1921.",
-      "proximo_evento": "Coletiva de imprensa da secretária de Agricultura dos EUA, Brooke Rollins, e do procurador-geral Todd Blanche, prevista para ocorrer nesta quarta-feira (9) para detalhar o escopo da apuração.",
-      "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.1822%",
-        "PIB (crescimento no ano): 1.7%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Fed endurece discurso, prevê mais altas nos juros e bolsas de Nova York fecham sem direção única",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/wall-street-9-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/petroleo-tem-pouca-variacao-com-crescimento-da-oferta-exercendo-pressao-de-baixa-fets/",
       "categorias": [
         "exterior"
       ],
-      "resumo": "O Federal Reserve elevou os juros em 25 pontos-base e sinalizou um ciclo de aperto mais prolongado, com projeção de duas novas altas em 2027, o que aumentou a aversão ao risco nos mercados globais.",
-      "mecanismo": "A manutenção de uma postura hawkish pelo Fed, com a previsão de taxas mais altas por mais tempo, tende a sustentar o dólar forte e pressionar os fluxos de capital para fora de mercados emergentes, impactando negativamente o câmbio e o custo de financiamento no Brasil, onde a Selic já se encontra em patamar elevado de 13,75% segundo o Focus.",
-      "implicacao": "Com a perspectiva de juros reais negativos ou margens comprimidas nos EUA e pressão cambial no Brasil, ativos de renda fixa atrelados ao IPCA de curto prazo tendem a ser preferidos em relação a papéis longos, enquanto setores exportadores podem se beneficiar da desvalorização do real frente ao dólar.",
-      "risco": "A tese de aperto prolongado pode ser invalidada se a economia norte-americana apresentar sinais claros de desaceleração ou desemprego elevado antes do previsto, forçando o Fed a antecipar cortes de juros.",
-      "proximo_evento": "Reunião do Fomc em janeiro de 2027, onde o mercado já precifica a primeira das duas altas projetadas para o próximo ano.",
+      "resumo": "Os preços do petróleo Brent e WTI operam estáveis nesta quinta-feira, pressionados pelo excesso de oferta global e pelo fortalecimento do dólar, apesar das tensões geopolíticas no Oriente Médio.",
+      "mecanismo": "O mercado está precificando um cenário de oferta excedente para 2027, impulsionado por estoques elevados nos EUA e produção de petróleos leves, o que, somado ao dólar forte (que encarece a commodity para não-dólares), limita a valorização dos preços mesmo com riscos geopolíticos presentes.",
+      "implicacao": "Com a perspectiva de preços do petróleo em faixa limitada ou baixa, o setor de energia (especialmente refino e distribuição) tende a enfrentar margens comprimidas, enquanto setores importadores de insumos energéticos podem se beneficiar da redução de custos operacionais.",
+      "risco": "Uma escalada súbita do conflito no Oriente Médio que atinja diretamente a infraestrutura de produção ou transporte de petróleo poderia inverter a tendência de queda e provocar um salto abrupto nos preços.",
+      "proximo_evento": "Próxima divulgação de dados de estoques de petróleo da EIA (Estados Unidos) e possíveis anúncios de cortes de produção pela Opep+.",
       "key_numbers": [
-        "Juros Fed: 4,25%",
-        "Selic (Focus): 13,75%",
-        "IPCA (Focus): 5,18%",
-        "Câmbio (Focus): 5,60 BRL/USD"
+        "Brent: US$ 89,88",
+        "WTI: US$ 82,02",
+        "Estoques EUA (variação): +2,4 milhões de barris",
+        "Perda mensal acumulada: >5%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto",
-        "exterior"
-      ],
-      "resumo": "O Federal Reserve elevou os juros em 25 pontos-base para conter a inflação persistente e projetou novas altas para 2027, o que pressionou o preço do Bitcoin para baixo de US$ 50.000.",
-      "mecanismo": "A manutenção de juros elevados nos EUA (4,00%-4,25%) aumenta o custo de oportunidade do capital, tornando títulos do Tesouro e renda fixa mais atrativos do que ativos de risco como criptomoedas, o que reduz a demanda por BTC e pressiona seu preço, especialmente em um cenário onde a inflação americana segue acima da meta de 2%.",
-      "implicacao": "Com o custo do dinheiro subindo nos EUA, a classe de ativos cripto tende a sofrer pressão de saída de capital institucional, já que investidores migram para rendimentos nominais seguros acima de 4%, reduzindo a liquidez e a apetite por risco no setor digital.",
-      "risco": "O cenário de 'stagflação' (inflação alta com perda de empregos) pode forçar o Fed a pausar ou reverter as altas antes do previsto, o que invalidaria a tese de aperto monetário prolongado e poderia gerar um rally de recuperação nas criptomoedas.",
-      "proximo_evento": "Próxima reunião do FOMC e divulgação dos dados de inflação (CPI/PCE) e mercado de trabalho dos EUA, que determinarão se a trajetória de alta de juros para 2027 será mantida ou acelerada.",
-      "key_numbers": [
-        "Juros Fed (faixa): 4,00% - 4,25%",
-        "Projeção Fed 2027: 4,6%",
-        "Bitcoin (preço): US$ 49.840",
-        "Inflação EUA (out): 3,8% a.a."
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "O Bitcoin recuperou a marca de US$ 50.000 nesta quarta-feira, subindo cerca de 7,6% após tocar um fundo de fim de semana, enquanto o mercado aguarda a decisão de juros do Federal Reserve.",
-      "mecanismo": "A alta do ativo ocorre em meio à expectativa de um aumento de 25 pontos-base na taxa de juros dos EUA para 4-4,25%, o que historicamente tende a pressionar ativos de risco; no entanto, a recuperação sugere que os compradores estão focados em recuperar a linha de preço realizado (US$ 51.570) e explorar liquidez vendedora, ignorando temporariamente o tom hawkish esperado do Fed.",
-      "implicacao": "Com a expectativa de juros mais altos nos EUA, a classe de ativos de criptomoedas tende a enfrentar pressão de volatilidade e possível desvalorização no médio prazo, já que o aumento do custo de capital global reduz a apetite por ativos de risco e fortalece o dólar, impactando negativamente a demanda por Bitcoin.",
-      "risco": "O raciocínio de pressão sobre o Bitcoin pode ser invalidado se o Fed adotar um tom surpreendentemente dovish na coletiva de imprensa, ignorando os dados fracos de emprego recentes, o que poderia desencadear um fluxo adicional de capital para ativos de risco.",
-      "proximo_evento": "A declaração do comunicado do FOMC e a coletiva de imprensa do presidente do Fed, Kevin Warsh, agendadas para esta quarta-feira.",
+      "resumo": "O Legislativo de Hong Kong aprovou uma lei que estende isenções fiscais para lucros de investimentos em criptoativos por fundos e family offices, com efeito retroativo a abril de 2025.",
+      "mecanismo": "A redução da carga tributária sobre ganhos de capital em ativos digitais torna a jurisdição mais competitiva para alocadores de capital global, incentivando a migração de estruturas de fundos e family offices para Hong Kong, o que deve aumentar o fluxo de capital institucional para o mercado de criptoativos local e regional.",
+      "implicacao": "Com a atração de capital institucional e a formalização do mercado, a classe de ativos criptoativos tende a ganhar liquidez e legitimidade regulatória, beneficiando plataformas de custódia e infraestrutura de tokenização, já que a segurança jurídica e a eficiência fiscal reduzem o custo de entrada para grandes investidores.",
+      "risco": "A eficácia da medida pode ser limitada se a instabilidade regulatória global ou a falta de adoção massiva por parte dos grandes gestores de riqueza não compensarem a vantagem fiscal, mantendo o capital em outras jurisdições estabelecidas.",
+      "proximo_evento": "A implementação prática do novo regime de licenciamento para corretores, consultores e custodiantes de criptoativos, cujo projeto de lei foi publicado em novembro, e a divulgação dos primeiros dados sobre o crescimento do setor de family offices em 2026.",
       "key_numbers": [
-        "Bitcoin: US$ 50.898",
-        "Alta diária: 7,6%",
-        "Juros Fed (alvo): 4-4,25%",
-        "Preço realizado BTC: US$ 51.570"
+        "Family offices em HK: 3.384",
+        "Crescimento em 2 anos: 25%",
+        "Data retroativa: 01/04/2025"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Industrial Logistics: A Clear Differentiator Among Warehouse REITs, Despite Leverage Risk",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4976532-industrial-logistics-properties-trust-stock-clear-differentiator-among-warehouse-reits?source=feed_all_articles",
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "imobiliario"
+        "cripto"
       ],
-      "resumo": "Um analista destaca a Industrial Logistics (ILPT) como uma opção diferenciadora no setor de REITs de armazéns, apontando sua posição competitiva apesar do risco associado ao alto endividamento.",
-      "mecanismo": "A tese de investimento baseia-se na capacidade da empresa de se diferenciar dos concorrentes no segmento logístico, o que tende a sustentar a demanda por seus ativos e a geração de caixa, mitigando parcialmente a pressão sobre os custos de capital derivada do alavancagem elevada, especialmente num cenário onde a Selic projetada para 13,75% mantém o custo de dívida elevado.",
-      "implicacao": "Porque a logística industrial é vista como um nicho com barreiras de entrada e demanda resiliente, o segmento de REITs especializados tende a atrair capital em busca de diferenciação, já que a qualidade do portfólio pode compensar a sensibilidade a juros em relação a ativos imobiliários mais genéricos.",
-      "risco": "O raciocínio pode ser invalidado se o custo da dívida aumentar além do esperado ou se houver uma desaceleração brusca na atividade logística, comprometendo a capacidade da empresa de honrar seus compromissos financeiros.",
-      "proximo_evento": "Divulgação dos próximos relatórios trimestrais da ILPT para avaliação da evolução do endividamento e da ocupação dos armazéns.",
+      "resumo": "A senadora Cynthia Lummis defendeu que a SEC e a CFTC utilizem as diretrizes do projeto de lei CLARITY, que não avançou no Senado, como base para regulamentar a classificação e a divulgação de ativos digitais nos EUA.",
+      "mecanismo": "Com a estagnação legislativa do CLARITY Act, a expectativa é que os reguladores federais preencham as lacunas de mercado estrutural por meio de regras administrativas, como as recentes propostas da SEC para custódia de ativos tokenizados e as orientações da CFTC sobre recursos financeiros, o que reduz a incerteza regulatória e cria um ambiente mais previsível para a entrada de capital institucional no setor cripto.",
+      "implicacao": "A clareza regulatória incremental tende a beneficiar a classe de ativos digitais e o setor de infraestrutura cripto, pois a definição de papéis entre SEC e CFTC e a permissão para uso em planos de aposentadoria (401k) ampliam a base de investidores e a liquidez do mercado.",
+      "risco": "A mudança de liderança no Congresso para os Democratas em janeiro pode travar novas iniciativas pró-cripto e intensificar a regulação ou a fiscalização sobre os negócios do presidente, revertendo o otimismo regulatório.",
+      "proximo_evento": "Assunção do controle do Congresso pelos Democratas em janeiro de 2026, que pode alterar as prioridades legislativas e aumentar a fiscalização sobre os interesses cripto do presidente Trump.",
       "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.1822%",
-        "PIB (crescimento no ano): 1.7%"
+        "Votos no Senado (CLARITY Act): 49-50",
+        "Alterações incorporadas ao projeto: 120+",
+        "Senadores consultados (Focus): 142"
       ],
       "sentiment": "up"
-    },
-    {
-      "title": "Notícias sobre investimentos e o mercado financeiro",
-      "source": "Bora Investir",
-      "link": "https://borainvestir.b3.com.br/noticias/",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O Copom manteve a taxa Selic em 13,75% ao ano na última reunião de 2026, adotando um tom de cautela sem sinalizar cortes imediatos, enquanto o mercado reage à aprovação de um pacote fiscal que limita a expansão dos gastos públicos.",
-      "mecanismo": "A manutenção da Selic em 13,75% reflete a necessidade de ancorar as expectativas de inflação, que o Focus projeta em 5,18% para o fim do ano, acima do teto da meta; simultaneamente, a aprovação do pacote fiscal (limitando gastos a 1,8% acima da inflação) busca reduzir o prêmio de risco soberano, o que pode permitir que o ciclo de cortes comece mais cedo do que o esperado, beneficiando ativos sensíveis a juros.",
-      "implicacao": "Com a Selic elevada e a perspectiva de cortes apenas após a consolidação fiscal, títulos públicos indexados à inflação (NTN-Bs) com prazos mais longos tendem a se valorizar, pois capturam o prêmio de risco atual e se beneficiam da queda futura dos juros reais, enquanto o setor bancário mantém margens elevadas no curto prazo.",
-      "risco": "O risco principal é a rejeição ou enfraquecimento do pacote fiscal pelo Congresso, o que poderia elevar o prêmio de risco, pressionar o câmbio (atualmente em R$ 5,68) e forçar o Copom a manter a Selic em níveis altos por mais tempo, estagnando a valorização de ativos de risco.",
-      "proximo_evento": "Acompanhar a divulgação dos dados de inflação (IPCA) de dezembro e as próximas reuniões do Copom em 2027 para verificar se o tom do comunicado evolui para a sinalização de cortes.",
-      "key_numbers": [
-        "Selic: 13,75%",
-        "IPCA (Focus): 5,18%",
-        "Câmbio: R$ 5,68",
-        "Limite de gastos: 1,8% acima da inflação"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Notícias de Agências Bancárias de Fundos Imobiliários",
-      "source": "Clube FII News",
-      "link": "https://www.clubefiinews.com.br/agencias-bancarias",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "O texto apresentado é apenas um aviso legal padrão do Clube FII News, informando que o conteúdo é informativo e não constitui recomendação de investimento.",
-      "mecanismo": "Não há mecanismo causal de mercado descrito, pois o texto não contém notícias, dados econômicos ou eventos corporativos, limitando-se a uma cláusula de isenção de responsabilidade.",
-      "implicacao": "Como não há informação fundamental ou técnica, não há implicação direta para setores ou classes de ativos, servindo apenas como contexto de compliance para as próximas publicações.",
-      "risco": "O risco principal é a confusão do investidor ao interpretar a ausência de dados como neutralidade de mercado, quando na verdade trata-se apenas de um aviso legal sem conteúdo analítico.",
-      "proximo_evento": "Não há próximo evento específico derivado deste texto; o investidor deve aguardar a publicação de notícias concretas sobre agências bancárias de FIIs.",
-      "key_numbers": [],
-      "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
     "renda_fixa": [
-      "O dólar caiu 0,66% nesta quarta-feira (9), encerrando o dia cotado a R$ 5,6867, com o recuo limitado pelo desempenho do mercado.",
-      "Artigo do Seeking Alpha discute a decisão do FOMC de dezembro, indicando mais um aumento de juros com perspectiva de aperto adicional.",
-      "Artigo do Seeking Alpha analisa a possibilidade de o Fed, mesmo com postura dovish, realizar dois aumentos de juros.",
-      "Estudo da EQI Research aponta que a inflação brasileira pode superar 6% em 2027 caso o dólar volte ao patamar de R$ 6.",
-      "O Senado travou o projeto de segregação patrimonial de criptomoedas após um parlamentar citar o Banco Master e o Banco Central."
+      "O artigo discute como a política do Fed sob Warsh, que eleva juros durante um boom de produtividade, tributa o crescimento da oferta que poderia controlar a inflação.",
+      "O texto argumenta que, enquanto o mercado foca no Bitcoin, a atenção deve estar voltada para as ações do Fed."
     ],
     "acoes": [
-      "A XP alterou a recomendação de duas elétricas e removeu quatro utilities da sua lista de favoritas, refletindo um cenário em que o setor elétrico brasileiro retorna ao ponto de partida após reviravoltas políticas e econômicas.",
-      "O ETF iShares MSCI Brazil (EWZ) opera com leve queda de 0,06%, a US$ 31,16, demonstrando uma reação tímida à manutenção da taxa Selic.",
-      "A Câmara dos Representantes dos EUA aprovou um projeto de lei que proíbe funcionários do governo de comprar ações.",
-      "Os futuros das ações dos EUA subiram após a Nvidia apresentar um relatório 10-Q atrasado e o Federal Reserve elevar as taxas de juros."
+      "Citi elevou o preço-alvo das ações da Airbus devido à queda do euro e às perspectivas de produção.",
+      "A Birkenstock prevê uma desaceleração acentuada do crescimento devido ao enfraquecimento da demanda nos EUA, o que provocou uma queda nas ações.",
+      "As ações da Birkenstock estão em colapso hoje."
     ],
     "cripto": [
-      "O preço realizado do Bitcoin caiu por um mês antes de um crash para US$ 40,8 mil.",
-      "A comunidade Bitcoin debate se conseguirá concordar com um upgrade para PQAI a tempo.",
-      "A Ethereum Foundation e a Bitmine apoiam um grupo de política de descentralização enquanto reguladores debatem DeFi.",
-      "Lagarde descreve o euro digital como 'muito melhor' que as stablecoins enquanto as negociações da UE avançam."
+      "O projeto de lei de defesa do Senado impõe novas restrições a mercados de previsão e ao dólar digital.",
+      "As taxas semanais da Hyperliquid atingiram um recorde de 39 milhões de dólares enquanto o preço do HYPE cai.",
+      "A Cboe contratou a Ondo para explorar a criação de um local de negociação nos EUA para ações tokenizadas.",
+      "Pesquisadores do Google afirmam que o cenário de ataque quântico ao Bitcoin requer o uso de até 37 máquinas."
     ],
     "debentures": [],
     "exterior": [
-      "As bolsas europeias fecharam em alta nesta quarta-feira (9), recuperando parte das perdas da véspera, com os investidores à espera da última decisão de política monetária dos Estados Unidos do ano e sinalizações sobre a trajetória dos juros norte-americanos em 2027.",
-      "A perspectiva de recomposição dos estoques globais limitou o avanço de preços do petróleo, que caiu de olho na oferta no Oriente Médio e nos estoques nos EUA.",
-      "Os futuros das ações dos EUA subiram após a Nvidia apresentar seu 10-Q atrasado e o Fed elevar os juros.",
-      "O dólar caiu a R$ 5,6867, com queda de 0,66%, na quarta-feira (9), dia marcado por decisões de política monetária no Brasil e nos Estados Unidos, embora o recuo tenha sido limitado pelo desempenho do mercado."
+      "O presidente do Fed, Kevin Warsh, mantém uma postura hawkish, embora as perspectivas de inflação mostrem sinais de alívio.",
+      "Os preços dos chips da Nvidia dispararam no mercado negro da China em meio às restrições de exportação dos EUA.",
+      "As ações da Índia fecharam em queda, com o índice Nifty 50 recuando 0,92%.",
+      "O artigo discute a perspectiva para ações de mercados emergentes, questionando se os lucros liderarão o movimento antes dos preços."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "Com a Selic mantida em 13,75% e o Fed sinalizando mais altas de juros, a atenção se volta para o impacto do câmbio sobre a inflação, especialmente o risco de o dólar atingir R$ 6 e elevar o IPCA acima de 6% em 2027. O mercado também monitora a evolução do debate fiscal e as próximas divulgações de inflação para avaliar se o ciclo de cortes de juros pode começar mais cedo do que o esperado.",
-    "acoes": "O mercado brasileiro segue sensível à decisão do Copom e às incertezas fiscais, enquanto a investigação antitruste do USDA sobre JBS e MBRF adiciona risco regulatório ao setor de proteínas. No exterior, a aprovação de restrições à compra de ações por funcionários do governo nos EUA e a elevação de juros pelo Fed criam um ambiente macroeconômico mais restritivo que pode influenciar o fluxo de capitais para o Ibovespa.",
-    "cripto": "O mercado de criptomoedas enfrenta pressão de alta dos juros dos EUA, que aumenta o custo de oportunidade do capital e reduz a demanda por ativos de risco como o Bitcoin, cujo preço realizado já registrou queda significativa antes de um crash para US$ 40,8 mil. Enquanto a política monetária hawkish domina o cenário macro, o setor lida com desafios técnicos e regulatórios internos, incluindo a disputa sobre o upgrade PQAI do Bitcoin e a defesa da descentralização da Ethereum Foundation contra debates regulatórios sobre DeFi e a promoção do euro digital pela Lagarde.",
+    "renda_fixa": "Com a Selic mantida em 13,75% e o ciclo de cortes pausado, o foco permanece na aprovação do pacote fiscal e na divulgação do IPCA de dezembro, que podem influenciar a sinalização do Copom para 2027. Paralelamente, a dinâmica externa é marcada pela atenção ao Fed e à relação entre produtividade e inflação nos EUA, fatores que impactam o custo de capital global e a valuation de ativos.",
+    "acoes": "O mercado brasileiro segue pressionado pela manutenção da Selic em 13,75% e pela incerteza sobre a trajetória da dívida pública, apesar da aprovação do pacote fiscal no Senado. Enquanto a atenção local se volta para a votação na Câmara e os dados de inflação, o cenário global é marcado por movimentos setoriais específicos, como a valorização de empresas de IA na Ásia e a queda de papéis de consumo discrecional como a Birkenstock.",
+    "cripto": "A categoria apresenta uma dinâmica de tensão entre a expansão institucional e a regulação restritiva, evidenciada pela parceria da Cboe com a Ondo para ações tokenizadas e pelo recorde de taxas da Hyperliquid, contrastando com as novas limitações impostas pelo Senado a mercados de previsão e ao dólar digital. Enquanto a infraestrutura de custódia e negociação avança, o ambiente legislativo nos EUA permanece volátil, com a estagnação do CLARITY Act e a mudança de controle no Congresso em janeiro de 2026 podendo alterar as prioridades regulatórias e a fiscalização sobre os interesses cripto do presidente Trump.",
     "debentures": "",
-    "exterior": "O mercado global segue atento às sinalizações do Fed sobre a trajetória de juros para 2027, que impactam diretamente o fluxo de capitais e o câmbio no Brasil, onde a moeda americana recuou para R$ 5,68. Enquanto isso, a dinâmica de oferta e estoques no Oriente Médio e nos EUA continua pressionando os preços do petróleo, adicionando variáveis de custo à inflação global.",
-    "imobiliario": "O cenário atual destaca a tensão entre a diferenciação logística e o risco de alavancagem, com a Selic projetada em 13,75% mantendo o custo de dívida elevado. A atenção deve se concentrar na divulgação dos próximos relatórios trimestrais da ILPT para avaliar a evolução do endividamento e da ocupação dos armazéns, enquanto aguarda-se a publicação de notícias concretas sobre agências bancárias de FIIs para identificar novos mecanismos de mercado."
+    "exterior": "O mercado está monitorando a tensão entre a postura hawkish de Kevin Warsh e os sinais de alívio na inflação, com a divulgação do CPI dos EUA nesta quinta-feira sendo o próximo catalisador crucial para definir a trajetória dos juros. Paralelamente, a dinâmica de oferta excedente de petróleo e o impacto das restrições de exportação de chips da Nvidia no mercado negro chinês continuam a moldar as expectativas para commodities e o setor de tecnologia, enquanto o desempenho dos mercados emergentes aguarda a confirmação de que os lucros corporativos sustentem a valorização das ações.",
+    "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 10/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+10,77% na média) · que mais caiu: Non-Energy Minerals (-1,71%)\n• Ações líquidas da B3: média de +0,21% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,73%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +30,02% (R$ 11,91)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +7,25% (R$ 1,48)\n• CASH3 (MÉLIUZ S.A.) +6,78% (R$ 3,78)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +6,67% (R$ 0,64)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) +6,38% (R$ 5,00)\n• VBBR3 (VIBRA ENERGIA S.A.) +6,19% (R$ 33,63)\n• MELK3 (MELNICK DESENVOLVIMENTO IMOBIL) +6,05% (R$ 2,28)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) +4,71% (R$ 5,34)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +4,64% (R$ 18,25)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) +3,83% (R$ 3,52)\n• CYRE3 (CYRELA BRAZIL REALTY S.A.EMPRE) +3,52% (R$ 20,00)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +3,22% (R$ 31,77)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) +2,74% (R$ 0,75)\n• BPAC11 (BCO BTG PACTUAL S.A.) +2,63% (R$ 55,78)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) +2,56% (R$ 6,80)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +2,21% (R$ 4,62)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +2,13% (R$ 0,48)\n• EMBJ3 (EMBRAER S.A.) +2,03% (R$ 114,40)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +2,00% (R$ 10,20)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) +1,91% (R$ 61,50)\n📉 Maiores baixas — ações (top 20):\n• PMAM3 (PARANAPANEMA S.A.) -6,67% (R$ 0,14)\n• CSAN3 (COSAN S.A.) -6,03% (R$ 3,43)\n• LIGT3 (LIGHT S.A.) -5,10% (R$ 2,42)\n• POMO4 (MARCOPOLO S.A.) -4,98% (R$ 3,05)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) -4,76% (R$ 0,60)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -4,24% (R$ 3,16)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -3,27% (R$ 22,47)\n• KLBN11 (KLABIN S.A.) -3,12% (R$ 14,88)\n• GMAT3 (GRUPO MATEUS S.A.) -3,07% (R$ 4,10)\n• CAML3 (CAMIL ALIMENTOS S.A.) -2,80% (R$ 5,21)\n• SUZB3 (SUZANO S.A.) -2,66% (R$ 50,57)\n• POMO3 (MARCOPOLO S.A.) -2,65% (R$ 2,94)\n• KLBN4 (KLABIN S.A.) -2,61% (R$ 2,98)\n• SLCE3 (SLC AGRICOLA S.A.) -2,58% (R$ 16,99)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) -2,56% (R$ 4,19)\n• NATU3 (NATURA COSMETICOS S.A.) -2,52% (R$ 4,25)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -2,47% (R$ 3,95)\n• MYPK3 (IOCHPE MAXION S.A.) -2,35% (R$ 9,99)\n• AZZA3 (AZZAS 2154 S.A.) -2,18% (R$ 14,38)\n• DXCO3 (DEXCO S.A.) -2,07% (R$ 4,73)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) +57,45% (R$ 0,74)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) +5,57% (R$ 17,44)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) +5,24% (R$ 64,45)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) +5,16% (R$ 47,89)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) +5,08% (R$ 10,14)\n• QETH11 (QR CME CF ETHER REFERENCE RATE) +4,42% (R$ 6,14)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) +4,37% (R$ 29,38)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) +4,36% (R$ 24,88)\n• HGBL11 (HEDGE BRASIL LOGÍSTICO INDUSTR) +4,09% (R$ 8,90)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) +4,03% (R$ 36,88)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) -3,00% (R$ 59,83)\n• RBVA11 (RIO BRAVO RENDA VAREJO FUNDO D) -2,52% (R$ 7,34)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) -2,46% (R$ 6,34)\n• FNAM11 (FNAM11) -2,44% (R$ 0,80)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) -2,21% (R$ 3,98)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) -2,00% (R$ 87,56)\n• RBRX11 (PATRIA PLUS MULTIESTRATÉGIA RE) -1,71% (R$ 6,34)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) -1,61% (R$ 9,19)\n• JURO11 (SPARTA INFRA FI EM COTAS DE FU — FI-Infra) -1,49% (R$ 89,50)\n• HGBS11 (HEDGE BRASIL SHOPPING FUNDO DE — tijolo: shoppings) -1,48% (R$ 17,34)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,01%\n• Nasdaq (EUA): +0,16%\n• Dow Jones (EUA): -0,01%\n• Euro Stoxx 50 (Europa): -0,23%\n• Nikkei 225 (Japão): -0,25%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +5,15% (US$ 49,735)\n• Ethereum: +4,61% (US$ 1,495)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
+  "radar": "📊 Radar do Mercado · 10/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+10,77% na média) · que mais caiu: Non-Energy Minerals (-1,71%)\n• Ações líquidas da B3: média de +0,21% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,73%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +30,02% (R$ 11,91)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +7,25% (R$ 1,48)\n• CASH3 (MÉLIUZ S.A.) +6,78% (R$ 3,78)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +6,67% (R$ 0,64)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) +6,38% (R$ 5,00)\n• VBBR3 (VIBRA ENERGIA S.A.) +6,19% (R$ 33,63)\n• MELK3 (MELNICK DESENVOLVIMENTO IMOBIL) +6,05% (R$ 2,28)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) +4,71% (R$ 5,34)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +4,64% (R$ 18,25)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) +3,83% (R$ 3,52)\n• CYRE3 (CYRELA BRAZIL REALTY S.A.EMPRE) +3,52% (R$ 20,00)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +3,22% (R$ 31,77)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) +2,74% (R$ 0,75)\n• BPAC11 (BCO BTG PACTUAL S.A.) +2,63% (R$ 55,78)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) +2,56% (R$ 6,80)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +2,21% (R$ 4,62)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +2,13% (R$ 0,48)\n• EMBJ3 (EMBRAER S.A.) +2,03% (R$ 114,40)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +2,00% (R$ 10,20)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) +1,91% (R$ 61,50)\n📉 Maiores baixas — ações (top 20):\n• PMAM3 (PARANAPANEMA S.A.) -6,67% (R$ 0,14)\n• CSAN3 (COSAN S.A.) -6,03% (R$ 3,43)\n• LIGT3 (LIGHT S.A.) -5,10% (R$ 2,42)\n• POMO4 (MARCOPOLO S.A.) -4,98% (R$ 3,05)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) -4,76% (R$ 0,60)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -4,24% (R$ 3,16)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -3,27% (R$ 22,47)\n• KLBN11 (KLABIN S.A.) -3,12% (R$ 14,88)\n• GMAT3 (GRUPO MATEUS S.A.) -3,07% (R$ 4,10)\n• CAML3 (CAMIL ALIMENTOS S.A.) -2,80% (R$ 5,21)\n• SUZB3 (SUZANO S.A.) -2,66% (R$ 50,57)\n• POMO3 (MARCOPOLO S.A.) -2,65% (R$ 2,94)\n• KLBN4 (KLABIN S.A.) -2,61% (R$ 2,98)\n• SLCE3 (SLC AGRICOLA S.A.) -2,58% (R$ 16,99)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) -2,56% (R$ 4,19)\n• NATU3 (NATURA COSMETICOS S.A.) -2,52% (R$ 4,25)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -2,47% (R$ 3,95)\n• MYPK3 (IOCHPE MAXION S.A.) -2,35% (R$ 9,99)\n• AZZA3 (AZZAS 2154 S.A.) -2,18% (R$ 14,38)\n• DXCO3 (DEXCO S.A.) -2,07% (R$ 4,73)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) +57,45% (R$ 0,74)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) +5,57% (R$ 17,44)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) +5,24% (R$ 64,45)\n• HODL11 (INVESTO ETF MARKETVECTOR BITCO) +5,16% (R$ 47,89)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) +5,08% (R$ 10,14)\n• QETH11 (QR CME CF ETHER REFERENCE RATE) +4,42% (R$ 6,14)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) +4,37% (R$ 29,38)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) +4,36% (R$ 24,88)\n• HGBL11 (HEDGE BRASIL LOGÍSTICO INDUSTR) +4,09% (R$ 8,90)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) +4,03% (R$ 36,88)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) -3,00% (R$ 59,83)\n• RBVA11 (RIO BRAVO RENDA VAREJO FUNDO D) -2,52% (R$ 7,34)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) -2,46% (R$ 6,34)\n• FNAM11 (FNAM11) -2,44% (R$ 0,80)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) -2,21% (R$ 3,98)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) -2,00% (R$ 87,56)\n• RBRX11 (PATRIA PLUS MULTIESTRATÉGIA RE) -1,71% (R$ 6,34)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) -1,61% (R$ 9,19)\n• JURO11 (SPARTA INFRA FI EM COTAS DE FU — FI-Infra) -1,49% (R$ 89,50)\n• HGBS11 (HEDGE BRASIL SHOPPING FUNDO DE — tijolo: shoppings) -1,48% (R$ 17,34)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,01%\n• Nasdaq (EUA): +0,16%\n• Dow Jones (EUA): -0,01%\n• Euro Stoxx 50 (Europa): -0,62%\n• Nikkei 225 (Japão): +0,77%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -5,05% (US$ 47,875)\n• Ethereum: -2,89% (US$ 1,466)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
 }
