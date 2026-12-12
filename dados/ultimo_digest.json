@@ -1,197 +1,113 @@
 {
-  "gerado_em": "2026-12-12T04:17:46.907339+00:00",
+  "gerado_em": "2026-12-12T11:15:42.443841+00:00",
   "itens": [
     {
-      "title": "Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "exterior"
+        "cripto"
       ],
-      "resumo": "A troca de comando em Israel, com a vitória de Gadi Eisenkot sobre Netanyahu, impulsionou a queda dos preços do petróleo e a alta de ações de tecnologia e aéreas em Nova York, enquanto o Dow Jones recuou.",
-      "mecanismo": "A expectativa de um cessar-fogo em Gaza sob a nova liderança israelense reduziu o prêmio de risco geopolítico no petróleo, o que alivia as pressões inflacionárias globais e beneficia setores sensíveis a insumos energéticos, como o transporte aéreo, enquanto o capital migra para tecnologia em busca de recuperação após a queda semanal.",
-      "implicacao": "Com a queda do petróleo e a melhora no sentimento de risco, o setor de transportes aéreos tende a se beneficiar pela redução do custo de combustível, enquanto o setor de tecnologia pode continuar a recuperar patamares, já que a descompressão inflacionária global tende a manter o ambiente de juros menos restritivo por mais tempo.",
-      "risco": "A tese se invalida se a transição política em Israel gerar instabilidade interna ou se o cessar-fogo não for concretizado, o que poderia reverter a queda do petróleo e reacender a pressão inflacionária, forçando um retorno do apetite por segurança em ativos defensivos.",
-      "proximo_evento": "Acompanhar as primeiras ações concretas do governo de Eisenkot para formalizar o cessar-fogo em Gaza e a divulgação dos próximos dados de inflação nos EUA (CPI/PCE) para validar o alívio inflacionário.",
+      "resumo": "Anthony Scaramucci projeta que o Bitcoin pode cair para a faixa de US$ 30.000 devido a uma crise de confiança, enquanto desenvolvedores buscam consenso para um upgrade pós-quântico e pós-IA.",
+      "mecanismo": "A combinação de um hack de US$ 6 bilhões na Binance, crimes associados e o medo de que a computação quântica quebre a criptografia do Bitcoin está provocando uma venda capitulatória que derrubou o preço pela metade desde o pico de outubro de 2025; em resposta, a comunidade técnica está acelerando um soft fork para reforçar a segurança, mas a falta de consenso imediato mantém a pressão vendedora sobre o ativo.",
+      "implicacao": "Com a incerteza regulatória e técnica elevada, a classe de ativos criptográficos tende a sofrer com a fuga de capitais para ativos de menor risco, já que a percepção de vulnerabilidade estrutural na infraestrutura do Bitcoin afasta investidores institucionais e de curto prazo.",
+      "risco": "O consenso rápido entre os desenvolvedores e o suporte de grandes players como BlackRock e Coinbase podem validar o upgrade antes do pânico se aprofundar, revertendo a tendência de queda e invalidando a projeção de queda para US$ 30.000.",
+      "proximo_evento": "O prazo de janeiro para a apresentação do plano formal do upgrade pós-quântico e a possível ativação do soft fork até junho.",
       "key_numbers": [
-        "Dow Jones: -0,31%",
-        "Nasdaq: +1,09%",
-        "Chevron: -5,5%",
-        "United Airlines: +10,8%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Ibovespa cai 0,24% com aprovação do pacote fiscal na Câmara e queda da Petrobras; perda é maior na semana",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-cai-x-com-aprovacao-do-pacote-fiscal-na-camara-e-queda-da-petrobras-davs/",
-      "categorias": [
-        "acoes"
-      ],
-      "resumo": "O Ibovespa encerrou a semana em queda de 3% após a aprovação do pacote fiscal na Câmara, que incluiu aumento de impostos para bancos e fundos, enquanto a Petrobras puxou o índice para baixo devido à forte retração dos preços do petróleo.",
-      "mecanismo": "A aprovação do pacote fiscal aumentou a carga tributária sobre o setor bancário (CSLL de 20% para 25%) e fundos, o que tende a comprimir margens e reduzir a atratividade de dividendos, enquanto a queda de 6% no Brent pressiona diretamente as receitas das petrolíferas, que representam cerca de 13,5% do índice, amplificando o impacto negativo no Ibovespa.",
-      "implicacao": "Com o aumento da alíquota da CSLL e a imposição de imposto sobre fundos, o setor financeiro e os FIIs tendem a enfrentar pressão sobre seus fluxos de caixa e avaliações, já que a redução da rentabilidade líquida diminui o apelo para investidores focados em dividendos e renda fixa estruturada.",
-      "risco": "O risco principal é que a diluição do texto aprovado na Câmara, mantendo pontos desidratados pelo Senado, possa ser revertida ou ampliada em novas votações, alterando o impacto fiscal real sobre os setores atingidos.",
-      "proximo_evento": "Acompanhar a tramitação do projeto de lei na próxima etapa legislativa e a divulgação dos dados de inflação de dezembro, que podem reforçar a necessidade de manutenção da Selic em 13,75%.",
-      "key_numbers": [
-        "Ibovespa semanal: -3,00%",
-        "Brent: US$ 84,77",
-        "IPCA 12m: 4,82%",
-        "Selic Focus: 13,75%"
+        "Bitcoin (pico out/2025): US$ 126.000",
+        "Bitcoin (projeção mínima): US$ 30.000",
+        "Hack Binance: US$ 6 bilhões"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/",
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "renda_fixa"
+        "cripto",
+        "exterior"
       ],
-      "resumo": "O dólar caiu 0,54% nesta sexta-feira, fechando a R$ 5,7506, impulsionado por uma redução global das tensões geopolíticas no Oriente Médio e pela queda nos preços do petróleo, apesar de o real ter subido 0,66% no acumulado da semana.",
-      "mecanismo": "A troca de comando em Israel e a perspectiva de distensão com o Irã, somadas à queda de mais de 5% no petróleo após relatório da AIE, reduziram o prêmio de risco global e a pressão inflacionária externa, o que favoreceu o fluxo de capitais para o Brasil e a desvalorização do dólar frente ao real, mesmo com o IPCA de novembro acelerando para 0,36%.",
-      "implicacao": "Com a melhora no cenário fiscal e a redução do risco geopolítico, a classe de ativos de renda variável brasileira tende a se beneficiar, já que a desvalorização do dólar e a estabilidade cambial reduzem a aversão ao risco e atraem capital estrangeiro para o mercado local.",
-      "risco": "O risco principal é a reabertura de tensões no Oriente Médio ou a rejeição do pacote fiscal no Senado, o que poderia reverter o fluxo de capitais e pressionar o dólar para cima, invalidando a tese de alívio cambial.",
-      "proximo_evento": "Aprovado o pacote fiscal pela Câmara, o próximo gatilho é a votação e eventual aprovação do texto pelo Senado, além da divulgação dos dados de inflação de dezembro e das decisões de juros do Fed e do Copom.",
+      "resumo": "O Banco Central Europeu avalia uma arquitetura de 'criptoagilidade' para o euro digital, permitindo a troca frequente de algoritmos criptográficos para enfrentar ameaças cibernéticas e avanços em IA. Paralelamente, o Conselho da UE e o Parlamento Europeu chegaram a um acordo provisório sobre o marco legal da moeda.",
+      "mecanismo": "A evolução rápida da IA e a ameaça de computadores quânticos tornam a quebra de criptografia um risco recorrente, o que força o BCE a projetar um sistema com capacidade de atualização contínua dos mecanismos de proteção. Isso aumenta a segurança estrutural do CBDC, reduzindo o risco sistêmico de falhas de segurança que poderiam minar a confiança no sistema de pagamentos europeu.",
+      "implicacao": "Com a consolidação do marco legal e a garantia de segurança técnica, o setor de infraestrutura de pagamentos e fintechs europeias tende a se beneficiar, já que a adoção de um CBDC robusto exige integração tecnológica e pode reduzir custos de processamento de transações no longo prazo.",
+      "risco": "A resistência de bancos comerciais e instituições financeiras tradicionais à interoperabilidade ou a possíveis atrasos na implementação técnica podem limitar a adoção inicial e o impacto positivo no setor.",
+      "proximo_evento": "Início do piloto de 12 meses do euro digital, previsto para o segundo semestre de 2027, envolvendo funcionários do BCE, comerciantes selecionados e provedores de serviços de pagamento.",
       "key_numbers": [
-        "Dólar (fechamento): R$ 5,7506",
-        "IPCA (novembro): 0,36%",
-        "Variação semanal do Dólar: 0,66%",
-        "Queda do petróleo: >5%"
+        "Prazo para aceitação por empresas: 18 meses",
+        "Duração do piloto: 12 meses",
+        "Início do piloto: 2H 2027"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Bolsas da Europa caem com perspectiva de juros mais altos",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/europa-11-12-26-lils/",
+      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
       "categorias": [
+        "acoes",
         "exterior"
       ],
-      "resumo": "Os principais índices europeus registraram quedas nesta sexta-feira, pressionados pela expectativa de novos aumentos de juros pelo BCE e BoE e por incertezas no setor de tecnologia.",
-      "mecanismo": "O mercado precifica a probabilidade de um terceiro aperto monetário no ano, com alta de 25 pontos-base na taxa de depósito do BCE (atualmente em 2,5%), o que eleva o custo de capital e penaliza ativos sensíveis a juros, enquanto a volatilidade no setor de IA e a baixa liquidez de fim de ano amplificam as perdas em setores cíclicos e de energia.",
-      "implicacao": "Com a perspectiva de juros mais altos na Europa, o setor bancário tende a enfrentar pressão de valuation devido ao aumento do custo de funding e à redução do apetite por risco, enquanto setores de energia podem sofrer com a aversão a risco e a liquidez reduzida, apesar de potenciais benefícios futuros com margens maiores.",
-      "risco": "A tese de aperto monetário contínuo pode ser invalidada se os dados de inflação europeia mostrarem desaceleração mais rápida que o esperado, levando os bancos centrais a adotarem um tom mais dovish do que o projetado pelo Deutsche Bank.",
-      "proximo_evento": "Reuniões do Banco Central Europeu (BCE) e do Banco da Inglaterra (BoE) na próxima semana, com foco na decisão de 17 de dezembro.",
+      "resumo": "A Anthropic será incluída no índice Nasdaq 100, substituindo a CoreWeave, em decorrência da reorganização anual dos componentes do índice.",
+      "mecanismo": "A troca de componentes no Nasdaq 100 força fundos passivos e ETFs que replicam o índice a venderem as ações da CoreWeave e comprarem as da Anthropic para manter a alocação correta, gerando fluxos de capital direcionados que impactam a liquidez e o preço dos papéis envolvidos independentemente do fundamental imediato.",
+      "implicacao": "Para o setor de tecnologia e infraestrutura de IA, a entrada de uma empresa de software/LLM (Anthropic) e a saída de uma de nuvem/infraestrutura (CoreWeave) no índice de referência sinalizam uma rotação de capital dentro do próprio setor, beneficiando papéis de software de alta capitalização e potencialmente pressionando papéis de infraestrutura que perdem o suporte de compra passiva.",
+      "risco": "O impacto de curto prazo pode ser atenuado se o mercado já tiver precificado a troca antecipadamente ou se houver volatilidade sistêmica no Nasdaq que ofusque os fluxos específicos do rebalanceamento.",
+      "proximo_evento": "Data exata da efetivação da troca no índice (geralmente ocorre em um dia específico de dezembro ou início de janeiro, conforme calendário da Nasdaq) e a divulgação dos próximos relatórios trimestrais das empresas.",
       "key_numbers": [
-        "Stoxx 600: -0,64%",
-        "Taxa de depósito BCE: 2,5%",
-        "Alta esperada BCE: 25 p.b.",
-        "DAX: -1,13%"
+        "Nasdaq 100: 100 componentes",
+        "Data da pesquisa Focus: 2026-12-04"
       ],
-      "sentiment": "down"
+      "sentiment": "neutral"
     },
     {
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
       "categorias": [
-        "cripto"
+        "acoes",
+        "exterior"
       ],
-      "resumo": "O Bitcoin testou a resistência de US$ 45.000 após uma queda inicial, recuperando parte das perdas em linha com a alta do Nasdaq e a queda dos preços do petróleo.",
-      "mecanismo": "A recuperação do Nasdaq e a queda do petróleo para US$ 75,68, impulsionada por sinais de desescalada no conflito EUA-Irã, reduziram a aversão ao risco global, o que favoreceu ativos de risco como o Bitcoin; contudo, a probabilidade de alta de juros pelo Fed em janeiro subiu para 73,5%, o que mantém a pressão sobre ativos sensíveis a taxas de juros, mesmo com a melhora no sentimento de curto prazo.",
-      "implicacao": "Com a redução da aversão ao risco e a recuperação dos índices de tecnologia, a classe de ativos criptográficos tende a ganhar tração, desde que a demanda no mercado spot sustente a recuperação acima de US$ 50.000, evitando que a alta seja apenas um movimento técnico de curto prazo.",
-      "risco": "A manutenção da política monetária restritiva pelo Fed, com alta de juros em janeiro, pode reverter a recuperação dos ativos de risco e pressionar o Bitcoin de volta para a região de US$ 41.000.",
-      "proximo_evento": "Expiração das opções mensais de Bitcoin em dezembro e a reunião do Federal Reserve em janeiro, onde a decisão sobre a taxa de juros será anunciada.",
+      "resumo": "A Anthropic será incluída no índice Nasdaq 100 em 21 de dezembro, juntando-se às principais empresas de tecnologia do mercado americano.",
+      "mecanismo": "A inclusão de uma empresa de IA de alto crescimento em um dos índices mais líquidos e seguidos do mundo tende a atrair fluxos passivos de fundos indexados e aumentar a visibilidade do setor, reforçando a narrativa de que a inteligência artificial continua sendo o motor principal da valorização das big techs, independentemente das condições de juros atuais.",
+      "implicacao": "Com a consolidação de players de IA em índices de referência, o setor de tecnologia e infraestrutura de computação tende a manter atratividade para capital de risco e investidores institucionais, já que a liquidez e a exposição passiva ampliam a base de compradores para ativos ligados a essa tecnologia.",
+      "risco": "A tese pode ser invalidada se a empresa não entregar crescimento de receita consistente ou se houver uma correção ampla no setor de tecnologia devido a mudanças regulatórias ou desaceleração da demanda corporativa por IA.",
+      "proximo_evento": "A efetivação da entrada da empresa no índice em 21 de dezembro de 2026 e os ajustes de carteira dos fundos que replicam o Nasdaq 100.",
       "key_numbers": [
-        "Bitcoin: US$ 45.620",
-        "Petróleo WTI: US$ 75,68",
-        "Probabilidade Fed (Jan): 73,5%",
-        "Nasdaq: +1%"
+        "Data de inclusão: 21/12/2026",
+        "Índice de referência: Nasdaq 100"
       ],
       "sentiment": "up"
-    },
-    {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "O Goldman Sachs retirou o pedido de registro de um ETF de renda em Bitcoin, poucos dias após concluir a aquisição da NEOS Investments, que já oferece produtos similares com desempenho recente negativo.",
-      "mecanismo": "A aquisição da NEOS e da Innovator Capital Management forneceu ao Goldman uma linha existente de ETFs de criptoativos com estratégias de renda via opções, tornando o lançamento de um novo produto próprio redundante; simultaneamente, a queda de 39% no preço do Bitcoin reduziu drasticamente os pagamentos mensais e o patrimônio líquido desses fundos, sugerindo que a demanda por essa estrutura específica está enfraquecida no atual ciclo de mercado.",
-      "implicacao": "Com a saída de um grande player do segmento de ETFs de renda em Bitcoin, a classe de ativos de criptoativos estruturados tende a enfrentar maior pressão de saída de capital e redução de liquidez, já que a estratégia de venda de calls (que limita ganhos em alta) perde atratividade quando a volatilidade e o preço do ativo-base caem, forçando investidores a buscar alternativas mais diretas ou conservadoras.",
-      "risco": "O raciocínio pode ser invalidado se o Bitcoin sofrer uma reversão de tendência forte e rápida, o que aumentaria a demanda por estratégias de renda que capturam volatilidade, tornando os produtos restantes da NEOS e da Innovator novamente atrativos e estabilizando o fluxo de caixa.",
-      "proximo_evento": "A liquidação do ETF Uncapped Bitcoin 20 Floor (QBF), da Innovator, prevista para 8 de janeiro de 2027, e possíveis novos anúncios de reestruturação de portfólio pelo Goldman Sachs.",
-      "key_numbers": [
-        "Queda do Bitcoin: 39%",
-        "Preço do Bitcoin: $46.900",
-        "Queda de ativos (NEOS): 40%",
-        "Valor da aquisição NEOS: $2,25 bilhões"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Inside The Consumer Price Index: November 2026",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4977274-inside-consumer-price-index-november-2026?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "A inflação nos EUA manteve-se acima da meta em novembro de 2026, com o índice geral em 3,7% e o núcleo em 2,9%, impulsionada principalmente por custos de moradia e cuidados médicos.",
-      "mecanismo": "A persistência da inflação americana em níveis elevados (3,7% vs meta de 2%) sugere que o Federal Reserve pode manter a política monetária restritiva por mais tempo, o que tende a sustentar o dólar forte e pressiona o câmbio no Brasil, desafiando a mediana do Focus de R$ 5,60 para o fim do ano.",
-      "implicacao": "Com a inflação americana resistente, o fluxo de capitais tende a permanecer nos EUA, o que pressiona o real e beneficia ativos dolarizados ou exportadores brasileiros, enquanto penaliza setores sensíveis a importações e dívida em moeda estrangeira.",
-      "risco": "Uma desaceleração abrupta da inflação americana ou uma mudança de tom do Fed para cortes de juros poderia inverter a pressão sobre o câmbio, fortalecendo o real e alterando a dinâmica de fluxo de capitais.",
-      "proximo_evento": "Divulgação dos dados de inflação (CPI) dos EUA referente a dezembro de 2026, prevista para janeiro de 2027.",
-      "key_numbers": [
-        "CPI Geral EUA (Nov/26): 3,7%",
-        "CPI Núcleo EUA (Nov/26): 2,9%",
-        "Câmbio R$/US$ (Focus Fim/26): 5,60",
-        "IPCA (Focus Fim/26): 5,18%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Nu Holdings Ltd. (NU) Analyst/Investor Day - Slideshow",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4977263-nu-holdings-ltd-nu-analyst-investor-day-slideshow?source=feed_all_articles",
-      "categorias": [
-        "acoes"
-      ],
-      "resumo": "A Nu Holdings publicou o material de apresentação do seu evento anual para analistas e investidores, detalhando a estratégia corporativa e as métricas de desempenho da empresa.",
-      "mecanismo": "A divulgação do Investor Day serve para alinhar as expectativas do mercado com a visão de longo prazo da companhia, fornecendo dados fundamentais que podem reprecificar o ativo conforme os investidores ajustam suas projeções de crescimento e rentabilidade.",
-      "implicacao": "Para o setor de fintechs e tecnologia, a clareza estratégica apresentada tende a reduzir a incerteza sobre a sustentabilidade do crescimento, o que pode atrair capital para empresas do segmento que demonstram tração e eficiência operacional.",
-      "risco": "O risco principal é que as metas ou projeções apresentadas no evento sejam consideradas conservadoras ou insuficientes pelo mercado, gerando uma reação negativa imediata na cotação.",
-      "proximo_evento": "Divulgação dos resultados trimestrais (earnings) da Nu Holdings, que é o próximo marco fundamental para validar as metas apresentadas no evento.",
-      "key_numbers": [
-        "Data do evento: 2026",
-        "Fonte: Seeking Alpha"
-      ],
-      "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [
-      "O ouro fechou em leve queda de 0,06% nesta sexta-feira (11), recuando desde o início da sessão devido à expectativa de novas altas dos juros nos EUA e à perspectiva de uma política monetária mais restritiva."
-    ],
+    "renda_fixa": [],
     "acoes": [
-      "Prio S.A. (PTRRY) realizou um evento de Analista/Investor Day, conforme indicado no título do slideshow.",
-      "Rumo S.A. (RUMOF) e Cosan S.A. realizaram uma chamada de M&A, conforme indicado no título do slideshow.",
-      "A ação da Hoyne Bancorp subiu após a aprovação de um recompra de ações no valor de US$ 15 milhões.",
-      "A Investing.com publicou uma lista de ações para observar na semana de 14 a 18 de dezembro de 2026."
+      "O Bridgewater China enfrenta dificuldades, conforme demonstrado por cartas a investidores, enquanto sua estratégia 'all-weather' é testada.",
+      "Analisa-se se as ações da Zona do Euro podem recuperar sua vantagem em relação aos mercados do Reino Unido e da Suíça.",
+      "A Microsoft está sob ataque da Alphabet e da Anthropic, o que resultou em um rebaixamento de avaliação.",
+      "A Palantir acabou de cruzar um momento histórico."
     ],
     "cripto": [
-      "Um legislador dos EUA moveu-se para bloquear o framework de mercados de previsão da CFTC.",
-      "A Mesh expandiu-se para o Brasil por meio da aquisição da Aurex, aproveitando a rede de pagamentos Pix.",
-      "Os contratos de eventos da Robinhood aumentaram 117% enquanto o volume de negociação de criptomoedas quase caiu pela metade.",
-      "A Ledger identificou mais sete aplicativos afetados por uma vulnerabilidade de chave privada."
+      "Ledger afirma que uma falha no Bitcoin Taproot foi corrigida em novembro, respondendo a questionamentos sobre o incidente.",
+      "Blockchain.com está entre as primeiras exchanges de criptomoedas registradas pela SEC da Nigéria.",
+      "A testnet do Zcash adicionou endereços pós-quânticos e congelou depósitos Sapling.",
+      "O co-fundador do Tezos propõe chaves de resgate de emergência no upgrade pós-quântico."
     ],
     "debentures": [],
     "exterior": [
-      "Os preços do petróleo WTI fecharam em forte queda nesta sexta-feira (11) após desdobramentos políticos nos Estados Unidos e a chegada de um novo primeiro-ministro em Israel elevarem as expectativas pelo fim do conflito com o Irã.",
-      "O USDA confirmou a venda privada de 351.000 toneladas métricas de sorgo norte-americano para a China, a maior venda para o maior importador mundial desse cereal em pelo menos 11 meses.",
-      "O regulador de Wall Street implementou mudanças nas regras de divulgação de vendas a descoberto pós-GameStop.",
-      "O resumo semanal de IPOs nos EUA indicou que não houve precificações, com grandes emissores aguardando para lançar suas ofertas."
+      "A estratégia 'all-weather' da Bridgewater China está sendo testada, conforme mostram cartas a investidores que indicam tropeços recentes.",
+      "Há uma discussão sobre se as ações da Zona do Euro conseguem recuperar sua vantagem em relação aos mercados do Reino Unido e da Suíça.",
+      "A OpenAI lançou o GPT-6.3 Astra em busca de manter o ritmo com a Anthropic."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "A persistência da inflação americana em níveis elevados e a expectativa de novas altas de juros nos EUA sustentam o dólar forte e pressionam o câmbio no Brasil, desafiando a mediana do Focus de R$ 5,60 para o fim do ano. Nesse cenário, o próximo gatilho relevante é a votação e eventual aprovação do pacote fiscal pelo Senado, além da divulgação dos dados de inflação de dezembro e das decisões de juros do Fed e do Copom.",
-    "acoes": "O mercado deve monitorar a tramitação do pacote fiscal aprovado na Câmara e a divulgação dos dados de inflação de dezembro, que podem impactar a manutenção da Selic em 13,75%. Além disso, é fundamental acompanhar os próximos resultados trimestrais da Nu Holdings para validar as metas apresentadas no Investor Day, bem como as ações destacadas pela Investing.com para a semana de 14 a 18 de dezembro de 2026.",
-    "cripto": "O cenário regulatório nos EUA mostra tensões crescentes, com legisladores buscando bloquear o framework de mercados de previsão da CFTC, o que pode impactar a estrutura de produtos derivativos e contratos de eventos, como os que a Robinhood tem visto crescer 117% mesmo com a queda no volume de negociação de cripto. Enquanto isso, a expansão da infraestrutura de pagamentos cripto no Brasil via aquisição da Mesh e a descoberta de vulnerabilidades de segurança na Ledger destacam a necessidade de atenção tanto à adoção regional quanto à integridade das chaves privadas, em um contexto onde a pressão sobre o Bitcoin por fatores macroeconômicos, como a probabilidade de alta de juros pelo Fed, permanece relevante.",
+    "renda_fixa": "",
+    "acoes": "O cenário global de renda variável é marcado pela reestruturação de grandes índices, como a entrada da Anthropic no Nasdaq 100 em 21 de dezembro de 2026, que força ajustes de carteira em fundos passivos e impacta a liquidez de papéis como os da CoreWeave. Paralelamente, a dinâmica competitiva no setor de tecnologia intensifica-se com a pressão sobre a Microsoft por parte da Alphabet e da Anthropic, enquanto a Palantir atinge um marco histórico. No âmbito macroeconômico, a atenção se volta para o desempenho relativo das ações da Zona do Euro frente ao Reino Unido e à Suíça, além dos desafios enfrentados pela estratégia 'all-weather' do Bridgewater China.",
+    "cripto": "A categoria está dominada pela urgência da transição para a segurança pós-quântica, evidenciada pelas ações do Zcash e Tezos e pelo contexto do soft fork do Bitcoin, enquanto a regulação avança com o registro de exchanges na Nigéria e o desenvolvimento do euro digital no BCE. O foco permanece na mitigação de riscos de quebra de criptografia e na conformidade regulatória em mercados emergentes e desenvolvidos.",
     "debentures": "",
-    "exterior": "O mercado deve monitorar a validação do alívio inflacionário global, impulsionado pela queda de 6% no petróleo devido às expectativas de cessar-fogo em Gaza, em conjunto com a decisão de juros do BCE prevista para 17 de dezembro. Paralelamente, é crucial observar o impacto da maior compra de sorgo dos EUA pela China e as novas regras de divulgação de vendas a descoberto na liquidez e na dinâmica de ofertas públicas iniciais, que atualmente estão em pausa.",
+    "exterior": "O foco permanece na reconfiguração dos índices de tecnologia, com a efetivação da entrada da Anthropic no Nasdaq 100 em 21 de dezembro de 2026 e a saída da CoreWeave, movimentos que forçam ajustes de carteira em fundos passivos. Paralelamente, a corrida por IA continua intensa com o lançamento do GPT-6.3 Astra pela OpenAI, enquanto a Bridgewater enfrenta desafios em sua estratégia na China e o BCE avança no projeto de um euro digital com proteção contra riscos quânticos.",
     "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 12/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+3,88% na média) · que mais caiu: Energy Minerals (-3,59%)\n• Ações líquidas da B3: média de +0,16% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,36%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ55 (RAIZEN S.A.) +16,67% (R$ 0,17)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +8,06% (R$ 0,67)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,02% (R$ 10,97)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +5,56% (R$ 10,45)\n• ANIM3 (ANIMA HOLDING S.A.) +4,46% (R$ 2,81)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +4,40% (R$ 4,27)\n• RCSL4 (RECRUSUL S.A.) +4,35% (R$ 0,48)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +4,14% (R$ 17,85)\n• PINE4 (BCO PINE S.A.) +3,68% (R$ 10,43)\n• CURY3 (CURY CONSTRUTORA E INCORPORADO) +3,62% (R$ 25,16)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +3,09% (R$ 15,35)\n• RAPT4 (RANDONCORP S.A.) +2,96% (R$ 3,83)\n• MLAS3 (GRUPO MULTI S.A.) +2,91% (R$ 2,12)\n• SLCE3 (SLC AGRICOLA S.A.) +2,75% (R$ 17,58)\n• AXIA3 (AXIA ENERGIA S.A.) +2,54% (R$ 47,65)\n• SBFG3 (GRUPO SBF SA) +2,49% (R$ 3,71)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) +2,33% (R$ 6,58)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) +2,18% (R$ 5,15)\n• CYRE4 (CYRELA BRAZIL REALTY S.A.EMPRE) +2,16% (R$ 19,39)\n• AZZA3 (AZZAS 2154 S.A.) +2,13% (R$ 13,92)\n📉 Maiores baixas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -13,64% (R$ 0,38)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -10,39% (R$ 5,95)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -8,22% (R$ 0,67)\n• PRIO3 (PRIO S.A.) -6,50% (R$ 55,07)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,48% (R$ 4,33)\n• BRKM5 (BRASKEM S.A.) -5,00% (R$ 1,71)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) -4,09% (R$ 45,00)\n• PETR4 (PETROLEO BRASILEIRO S.A. PETRO) -3,94% (R$ 39,79)\n• RECV3 (PETRORECÔNCAVO S.A.) -3,89% (R$ 9,15)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -3,63% (R$ 16,19)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) -3,19% (R$ 3,34)\n• BRAV3 (BRAVA ENERGIA S.A.) -3,13% (R$ 10,83)\n• ARML3 (ARMAC LOCAÇÃO. LOGÍSTICA E SER) -2,68% (R$ 4,35)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -2,53% (R$ 3,85)\n• GOAU4 (METALURGICA GERDAU S.A.) -2,51% (R$ 10,89)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -2,38% (R$ 1,64)\n• NATU3 (NATURA COSMETICOS S.A.) -2,34% (R$ 4,17)\n• LIGT3 (LIGHT S.A.) -2,11% (R$ 2,32)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -2,08% (R$ 2,83)\n• BBAS3 (BCO BRASIL S.A.) -2,05% (R$ 15,30)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FGAA11 (FG AGRO FI NAS CADEIAS PROD AG) +2,34% (R$ 7,88)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) +2,00% (R$ 9,18)\n• MCRE11 (MAUÁ CAPITAL REAL ESTATE FUNDO) +1,97% (R$ 6,73)\n• SPXS11 (SPX REAL ESTATE MULTIESTRATÉGI) +1,78% (R$ 6,86)\n• BTHF11 (BTG PACTUAL REAL ESTATE HEDGE ) +1,42% (R$ 7,88)\n• KCRE11 (KINEA CREDITAS FUNDO DE INVEST) +1,42% (R$ 7,83)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +1,40% (R$ 88,99)\n• FNAM11 (FNAM11) +1,25% (R$ 0,81)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) +0,92% (R$ 6,58)\n• UTLL11 (INVESTO B3 UTILIDADE PÚBLICA F) +0,78% (R$ 119,14)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -8,44% (R$ 8,90)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) -5,86% (R$ 7,71)\n• FNOR11 (FNOR11) -5,33% (R$ 0,71)\n• VGIA11 (VALORA CRA FUNDO DE I. NAS C.  — Fiagro (CRA)) -3,27% (R$ 7,99)\n• QDFI11 (QR BLOOMBERG DEFI FUNDO DE ÍND) -3,18% (R$ 1,52)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -3,04% (R$ 23,62)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -2,69% (R$ 16,30)\n• IRIM11 (IRIDIUM FUNDO DE INVESTIMENTO ) -2,41% (R$ 54,68)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -2,27% (R$ 27,61)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) -2,26% (R$ 9,50)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,28%\n• Nasdaq (EUA): +1,09%\n• Dow Jones (EUA): -0,31%\n• Euro Stoxx 50 (Europa): -0,74%\n• Nikkei 225 (Japão): -3,76%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,21% (US$ 47,444)\n• Ethereum: +0,65% (US$ 1,457)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,4%"
+  "radar": "📊 Radar do Mercado · 12/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+3,88% na média) · que mais caiu: Energy Minerals (-3,59%)\n• Ações líquidas da B3: média de +0,16% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,36%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ55 (RAIZEN S.A.) +16,67% (R$ 0,17)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +8,06% (R$ 0,67)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,02% (R$ 10,97)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +5,56% (R$ 10,45)\n• ANIM3 (ANIMA HOLDING S.A.) +4,46% (R$ 2,81)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +4,40% (R$ 4,27)\n• RCSL4 (RECRUSUL S.A.) +4,35% (R$ 0,48)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +4,14% (R$ 17,85)\n• PINE4 (BCO PINE S.A.) +3,68% (R$ 10,43)\n• CURY3 (CURY CONSTRUTORA E INCORPORADO) +3,62% (R$ 25,16)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +3,09% (R$ 15,35)\n• RAPT4 (RANDONCORP S.A.) +2,96% (R$ 3,83)\n• MLAS3 (GRUPO MULTI S.A.) +2,91% (R$ 2,12)\n• SLCE3 (SLC AGRICOLA S.A.) +2,75% (R$ 17,58)\n• AXIA3 (AXIA ENERGIA S.A.) +2,54% (R$ 47,65)\n• SBFG3 (GRUPO SBF SA) +2,49% (R$ 3,71)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) +2,33% (R$ 6,58)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) +2,18% (R$ 5,15)\n• CYRE4 (CYRELA BRAZIL REALTY S.A.EMPRE) +2,16% (R$ 19,39)\n• AZZA3 (AZZAS 2154 S.A.) +2,13% (R$ 13,92)\n📉 Maiores baixas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -13,64% (R$ 0,38)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -10,39% (R$ 5,95)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -8,22% (R$ 0,67)\n• PRIO3 (PRIO S.A.) -6,50% (R$ 55,07)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,48% (R$ 4,33)\n• BRKM5 (BRASKEM S.A.) -5,00% (R$ 1,71)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) -4,09% (R$ 45,00)\n• PETR4 (PETROLEO BRASILEIRO S.A. PETRO) -3,94% (R$ 39,79)\n• RECV3 (PETRORECÔNCAVO S.A.) -3,89% (R$ 9,15)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -3,63% (R$ 16,19)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) -3,19% (R$ 3,34)\n• BRAV3 (BRAVA ENERGIA S.A.) -3,13% (R$ 10,83)\n• ARML3 (ARMAC LOCAÇÃO. LOGÍSTICA E SER) -2,68% (R$ 4,35)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -2,53% (R$ 3,85)\n• GOAU4 (METALURGICA GERDAU S.A.) -2,51% (R$ 10,89)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -2,38% (R$ 1,64)\n• NATU3 (NATURA COSMETICOS S.A.) -2,34% (R$ 4,17)\n• LIGT3 (LIGHT S.A.) -2,11% (R$ 2,32)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -2,08% (R$ 2,83)\n• BBAS3 (BCO BRASIL S.A.) -2,05% (R$ 15,30)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FGAA11 (FG AGRO FI NAS CADEIAS PROD AG) +2,34% (R$ 7,88)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) +2,00% (R$ 9,18)\n• MCRE11 (MAUÁ CAPITAL REAL ESTATE FUNDO) +1,97% (R$ 6,73)\n• SPXS11 (SPX REAL ESTATE MULTIESTRATÉGI) +1,78% (R$ 6,86)\n• BTHF11 (BTG PACTUAL REAL ESTATE HEDGE ) +1,42% (R$ 7,88)\n• KCRE11 (KINEA CREDITAS FUNDO DE INVEST) +1,42% (R$ 7,83)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +1,40% (R$ 88,99)\n• FNAM11 (FNAM11) +1,25% (R$ 0,81)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) +0,92% (R$ 6,58)\n• UTLL11 (INVESTO B3 UTILIDADE PÚBLICA F) +0,78% (R$ 119,14)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -8,44% (R$ 8,90)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) -5,86% (R$ 7,71)\n• FNOR11 (FNOR11) -5,33% (R$ 0,71)\n• VGIA11 (VALORA CRA FUNDO DE I. NAS C.  — Fiagro (CRA)) -3,27% (R$ 7,99)\n• QDFI11 (QR BLOOMBERG DEFI FUNDO DE ÍND) -3,18% (R$ 1,52)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -3,04% (R$ 23,62)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -2,69% (R$ 16,30)\n• IRIM11 (IRIDIUM FUNDO DE INVESTIMENTO ) -2,41% (R$ 54,68)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -2,27% (R$ 27,61)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) -2,26% (R$ 9,50)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,28%\n• Nasdaq (EUA): +1,09%\n• Dow Jones (EUA): -0,31%\n• Euro Stoxx 50 (Europa): -0,74%\n• Nikkei 225 (Japão): -3,76%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,50% (US$ 47,633)\n• Ethereum: +0,85% (US$ 1,461)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,5%"
 }
