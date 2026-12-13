@@ -1,113 +1,196 @@
 {
-  "gerado_em": "2026-12-12T11:15:42.443841+00:00",
+  "gerado_em": "2026-12-13T11:18:13.048241+00:00",
   "itens": [
     {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Dividendos ‘turbinados’? A partir de segunda-feira (14), saiba como buscar uma renda extra até 4x maior com as ações que você já tem",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/dividendos-turbinados-a-partir-de-segunda-feira-14-saiba-como-buscar-uma-renda-extra-ate-4x-maior-com-as-acoes-que-voce-ja-tem-lbrdaz292/",
       "categorias": [
-        "cripto"
+        "acoes"
       ],
-      "resumo": "Anthony Scaramucci projeta que o Bitcoin pode cair para a faixa de US$ 30.000 devido a uma crise de confiança, enquanto desenvolvedores buscam consenso para um upgrade pós-quântico e pós-IA.",
-      "mecanismo": "A combinação de um hack de US$ 6 bilhões na Binance, crimes associados e o medo de que a computação quântica quebre a criptografia do Bitcoin está provocando uma venda capitulatória que derrubou o preço pela metade desde o pico de outubro de 2025; em resposta, a comunidade técnica está acelerando um soft fork para reforçar a segurança, mas a falta de consenso imediato mantém a pressão vendedora sobre o ativo.",
-      "implicacao": "Com a incerteza regulatória e técnica elevada, a classe de ativos criptográficos tende a sofrer com a fuga de capitais para ativos de menor risco, já que a percepção de vulnerabilidade estrutural na infraestrutura do Bitcoin afasta investidores institucionais e de curto prazo.",
-      "risco": "O consenso rápido entre os desenvolvedores e o suporte de grandes players como BlackRock e Coinbase podem validar o upgrade antes do pânico se aprofundar, revertendo a tendência de queda e invalidando a projeção de queda para US$ 30.000.",
-      "proximo_evento": "O prazo de janeiro para a apresentação do plano formal do upgrade pós-quântico e a possível ativação do soft fork até junho.",
+      "resumo": "A Jumba lança a 'Fábrica de Dividendos', uma plataforma que utiliza a venda coberta de opções sobre ações já existentes na carteira para gerar renda mensal adicional, prometendo retornos superiores aos dividendos tradicionais.",
+      "mecanismo": "A estratégia monetiza a volatilidade das ações através da venda de opções cobertas, onde o investidor recebe um prêmio imediato por conceder o direito de compra a terceiros; isso transforma a exposição passiva ao ativo em uma fonte de caixa recorrente, potencializando o retorno total sem a necessidade de realizar a venda definitiva do papel, desde que o preço de exercício seja gerenciado adequadamente.",
+      "implicacao": "Com a Selic projetada em 13,75% no fim de 2026, o custo de oportunidade do capital é elevado, o que tende a beneficiar estratégias de renda variável que gerem caixa imediato e reduzam a dependência de valorização de capital, atraindo investidores de curto prazo que buscam liquidez e proteção contra a estagnação dos preços das ações.",
+      "risco": "A principal ameaça é a perda do upside da ação caso o preço suba acima do preço de exercício da opção vendida, limitando os ganhos do investidor em momentos de forte alta do mercado, além do risco de liquidez e complexidade operacional para iniciantes.",
+      "proximo_evento": "Evento online de lançamento da Fábrica de Dividendos, agendado para segunda-feira, 14 de dezembro de 2026.",
       "key_numbers": [
-        "Bitcoin (pico out/2025): US$ 126.000",
-        "Bitcoin (projeção mínima): US$ 30.000",
-        "Hack Binance: US$ 6 bilhões"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto",
-        "exterior"
-      ],
-      "resumo": "O Banco Central Europeu avalia uma arquitetura de 'criptoagilidade' para o euro digital, permitindo a troca frequente de algoritmos criptográficos para enfrentar ameaças cibernéticas e avanços em IA. Paralelamente, o Conselho da UE e o Parlamento Europeu chegaram a um acordo provisório sobre o marco legal da moeda.",
-      "mecanismo": "A evolução rápida da IA e a ameaça de computadores quânticos tornam a quebra de criptografia um risco recorrente, o que força o BCE a projetar um sistema com capacidade de atualização contínua dos mecanismos de proteção. Isso aumenta a segurança estrutural do CBDC, reduzindo o risco sistêmico de falhas de segurança que poderiam minar a confiança no sistema de pagamentos europeu.",
-      "implicacao": "Com a consolidação do marco legal e a garantia de segurança técnica, o setor de infraestrutura de pagamentos e fintechs europeias tende a se beneficiar, já que a adoção de um CBDC robusto exige integração tecnológica e pode reduzir custos de processamento de transações no longo prazo.",
-      "risco": "A resistência de bancos comerciais e instituições financeiras tradicionais à interoperabilidade ou a possíveis atrasos na implementação técnica podem limitar a adoção inicial e o impacto positivo no setor.",
-      "proximo_evento": "Início do piloto de 12 meses do euro digital, previsto para o segundo semestre de 2027, envolvendo funcionários do BCE, comerciantes selecionados e provedores de serviços de pagamento.",
-      "key_numbers": [
-        "Prazo para aceitação por empresas: 18 meses",
-        "Duração do piloto: 12 meses",
-        "Início do piloto: 2H 2027"
+        "Selic (fim de 2026): 13.75%",
+        "Retorno máximo testado (VALE3): 20.20%",
+        "Dividend yield médio citado: 0.7% a 1% ao mês",
+        "Data de lançamento: 14/12/2026"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
+      "title": "Ibovespa tem nova derrocada na semana e só sete ações ficam no azul; confira o que movimentou os mercados",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/",
       "categorias": [
-        "acoes",
+        "acoes"
+      ],
+      "resumo": "O Ibovespa recuou 3% na semana, pressionado pela diluição do pacote fiscal aprovado pelo Congresso e pela manutenção da Selic em 13,75%, enquanto o Fed elevou juros nos EUA e sinalizou mais altas para 2027.",
+      "mecanismo": "A redução do impacto fiscal do pacote (de R$ 78,4 bi para cerca de R$ 59 bi) enfraquece a confiança na estabilização estrutural da dívida, elevando o prêmio de risco soberano; simultaneamente, a manutenção da Selic em 13,75% (alinhada à mediana do Focus de 13,75%) e a postura mais hawkish do Fed (juros em 4-4,25% com projeção de novas altas) mantêm o custo de capital elevado, desestimulando o fluxo de capital para ativos de risco brasileiros e pressionando o câmbio para R$ 5,75.",
+      "implicacao": "Com o prêmio de risco elevado e juros reais altos, o setor de crédito e empresas alavancadas tende a sofrer com o encarecimento do capital, enquanto ativos de proteção cambial e títulos prefixados de curto prazo podem se beneficiar da manutenção da Selic em patamares elevados, já que a incerteza fiscal desestimula a rotação para renda variável de longo prazo.",
+      "risco": "A aprovação de medidas fiscais adicionais mais rígidas ou uma reversão abrupta na política monetária do Fed poderia reduzir o prêmio de risco e inverter a pressão negativa sobre o Ibovespa e o câmbio.",
+      "proximo_evento": "Promulgação do texto final do pacote fiscal pela Presidência da República e a próxima reunião do Copom, onde a trajetória da Selic será reavaliada em um cenário de inflação (IPCA em 4,82%) acima do teto da meta.",
+      "key_numbers": [
+        "Ibovespa: 165.174,38 pontos",
+        "Selic: 13,75%",
+        "Dólar: R$ 5,7506",
+        "IPCA (12m): 4,82%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O protocolo Hylo, na Solana, sofreu um ataque que drenou cerca de US$ 9,86 milhões de sua pool de ganhos, explorando uma divergência de 13% entre as taxas de câmbio ao vivo e armazenadas do token hyloSOL. Em resposta, a equipe ofereceu uma recompensa de 10% para que o atacante devolva 90% dos fundos em até 48 horas.",
+      "mecanismo": "O exploit ocorreu porque o atacante utilizou empréstimos flash para manipular o preço do hyloSOL, aproveitando-se da defasagem entre a taxa de mercado e a taxa interna do protocolo para queimar hyUSD da pool. A oferta de bounty é uma estratégia de mitigação de danos para recuperar a liquidez e evitar a perda total do capital dos usuários, o que poderia levar a uma corrida de saques (bank run) no protocolo.",
+      "implicacao": "Incidentes de segurança recorrentes em protocolos DeFi de alto volume tendem a aumentar a aversão ao risco em ativos digitais de menor capitalização, pois a incerteza sobre a solidez técnica dos smart contracts pode levar investidores institucionais a realocarem capital para protocolos mais estabelecidos ou para stablecoins, pressionando a liquidez de projetos emergentes na Solana.",
+      "risco": "O risco principal é que o atacante ignore a oferta e mantenha os fundos, o que resultaria em uma perda permanente de capital para os stakers e poderia desencadear uma desconfiança generalizada no ecossistema Hylo, levando a uma queda acentuada no preço do token e na liquidez da pool.",
+      "proximo_evento": "O prazo de 48 horas para o atacante devolver 90% dos fundos roubados, expirando na segunda-feira (15/12), e a subsequente auditoria de segurança do protocolo para identificar e corrigir a vulnerabilidade na lógica de precificação.",
+      "key_numbers": [
+        "Prejuízo total: US$ 9,86 milhões",
+        "Recompensa oferecida: 10%",
+        "Divergência de preço: 13%",
+        "Líquido do atacante: US$ 5,19 milhões"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O CEO da Coinbase argumenta que a criptografia se tornará a moeda preferencial para a inteligência artificial devido às suas garantias matemáticas, enquanto a empresa acelera upgrades de segurança pós-quânticos para proteger seus ativos.",
+      "mecanismo": "A ameaça de que avanços em IA e computação quântica possam comprometer a criptografia atual está forçando uma migração acelerada para algoritmos mais robustos; essa transição, liderada por empresas de tecnologia ágeis como a Coinbase, tende a consolidar a infraestrutura cripto como a base de confiança necessária para transações autônomas de IA, diferentemente do sistema financeiro tradicional que opera com latência maior em atualizações de software.",
+      "implicacao": "Com a infraestrutura cripto sendo posicionada como a camada de segurança e transação nativa para agentes de IA, o setor de infraestrutura blockchain e protocolos de segurança pós-quântica tende a ganhar relevância, já que a demanda por validação matemática confiável em ambientes de IA supera a capacidade de adaptação do sistema financeiro tradicional.",
+      "risco": "A tese pode ser invalidada se os upgrades de criptografia pós-quântica enfrentarem falhas técnicas ou se a adoção por parte dos desenvolvedores de IA preferir soluções centralizadas ou outras tecnologias de consenso que não dependam de blockchains.",
+      "proximo_evento": "19 de janeiro de 2027, data limite para a conclusão do upgrade de segurança em todo o Bitcoin armazenado em cold storage pela Coinbase.",
+      "key_numbers": [
+        "BTC (pico out/2025): ~$126.000",
+        "BTC (queda atual): >50% desde o pico",
+        "BTC em custódia Coinbase: ~3 milhões",
+        "Prazo upgrade segurança: 19/01/2027"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
+      "categorias": [
         "exterior"
       ],
-      "resumo": "A Anthropic será incluída no índice Nasdaq 100, substituindo a CoreWeave, em decorrência da reorganização anual dos componentes do índice.",
-      "mecanismo": "A troca de componentes no Nasdaq 100 força fundos passivos e ETFs que replicam o índice a venderem as ações da CoreWeave e comprarem as da Anthropic para manter a alocação correta, gerando fluxos de capital direcionados que impactam a liquidez e o preço dos papéis envolvidos independentemente do fundamental imediato.",
-      "implicacao": "Para o setor de tecnologia e infraestrutura de IA, a entrada de uma empresa de software/LLM (Anthropic) e a saída de uma de nuvem/infraestrutura (CoreWeave) no índice de referência sinalizam uma rotação de capital dentro do próprio setor, beneficiando papéis de software de alta capitalização e potencialmente pressionando papéis de infraestrutura que perdem o suporte de compra passiva.",
-      "risco": "O impacto de curto prazo pode ser atenuado se o mercado já tiver precificado a troca antecipadamente ou se houver volatilidade sistêmica no Nasdaq que ofusque os fluxos específicos do rebalanceamento.",
-      "proximo_evento": "Data exata da efetivação da troca no índice (geralmente ocorre em um dia específico de dezembro ou início de janeiro, conforme calendário da Nasdaq) e a divulgação dos próximos relatórios trimestrais das empresas.",
+      "resumo": "A queda abrupta de ETFs alavancados da SK Hynix motivou uma ação regulatória coordenada por autoridades financeiras em diversos países asiáticos.",
+      "mecanismo": "A volatilidade extrema gerada pela alavancagem nesses instrumentos de derivativos criou riscos sistêmicos de liquidez, levando os reguladores a intervir para restringir o acesso ou aumentar os requisitos de capital, o que tende a reduzir a especulação de curto prazo e a normalizar a liquidez no setor de semicondutores.",
+      "implicacao": "Com a redução da pressão vendedora especulativa causada por ETFs alavancados, o setor de semicondutores tende a ver uma estabilização dos preços, já que a remoção de fluxos de capital de alta alavancagem diminui a volatilidade artificial e permite que a precificação reflita melhor os fundamentos operacionais.",
+      "risco": "A intervenção regulatória pode ser interpretada como um sinal de estresse sistêmico maior no mercado asiático, o que poderia desencadear um aversão ao risco mais ampla e afetar negativamente outros ativos de tecnologia na região.",
+      "proximo_evento": "Publicação das novas diretrizes regulatórias específicas por cada jurisdição asiática e a próxima divulgação de resultados trimestrais da SK Hynix.",
       "key_numbers": [
-        "Nasdaq 100: 100 componentes",
-        "Data da pesquisa Focus: 2026-12-04"
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.1822%",
+        "Câmbio R$/US$ (fim do ano): 5.6%",
+        "PIB (crescimento no ano): 1.7%"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
       "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
       "categorias": [
-        "acoes",
         "exterior"
       ],
-      "resumo": "A Anthropic será incluída no índice Nasdaq 100 em 21 de dezembro, juntando-se às principais empresas de tecnologia do mercado americano.",
-      "mecanismo": "A inclusão de uma empresa de IA de alto crescimento em um dos índices mais líquidos e seguidos do mundo tende a atrair fluxos passivos de fundos indexados e aumentar a visibilidade do setor, reforçando a narrativa de que a inteligência artificial continua sendo o motor principal da valorização das big techs, independentemente das condições de juros atuais.",
-      "implicacao": "Com a consolidação de players de IA em índices de referência, o setor de tecnologia e infraestrutura de computação tende a manter atratividade para capital de risco e investidores institucionais, já que a liquidez e a exposição passiva ampliam a base de compradores para ativos ligados a essa tecnologia.",
-      "risco": "A tese pode ser invalidada se a empresa não entregar crescimento de receita consistente ou se houver uma correção ampla no setor de tecnologia devido a mudanças regulatórias ou desaceleração da demanda corporativa por IA.",
-      "proximo_evento": "A efetivação da entrada da empresa no índice em 21 de dezembro de 2026 e os ajustes de carteira dos fundos que replicam o Nasdaq 100.",
+      "resumo": "As ações russas encerraram o pregão em queda, enquanto o índice MOEX permaneceu estável, refletindo uma sessão de mercado sem grandes movimentos direcionais.",
+      "mecanismo": "A estabilidade do índice MOEX em meio à queda das ações individuais sugere uma rotação setorial ou neutralidade geral no mercado russo, sem um catalisador macroeconômico forte que puxasse o índice para cima ou para baixo, mantendo o fluxo de capital em um patamar de espera.",
+      "implicacao": "Com a ausência de um direcionamento claro no índice principal, ativos de renda variável russos tendem a permanecer voláteis e dependentes de notícias geopolíticas ou setoriais específicas, já que o mercado não apresenta um consenso de alta ou baixa generalizado.",
+      "risco": "Uma escalada súbita de tensões geopolíticas ou novas sanções internacionais poderia quebrar a estabilidade do MOEX e provocar uma queda acentuada nos ativos russos.",
+      "proximo_evento": "Próxima divulgação de dados de inflação ou atividade econômica da Rússia, ou anúncios de política monetária do Banco Central Russo.",
       "key_numbers": [
-        "Data de inclusão: 21/12/2026",
-        "Índice de referência: Nasdaq 100"
+        "MOEX: Estável",
+        "Ações Russas: Em queda"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "PAAA: Rate Hikes Are Giving Income Investors A Raise",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4977416-paaa-rate-hikes-are-giving-income-investors-a-raise?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa"
+      ],
+      "resumo": "O aumento das taxas de juros está elevando os rendimentos oferecidos por ativos de renda fixa, tornando-os mais atrativos para investidores focados em geração de renda.",
+      "mecanismo": "Com a Selic projetada em 13,75% ao final de 2026, o custo de oportunidade de manter capital em aplicações de baixo risco aumenta, o que pressiona os preços de ativos de renda variável e direciona o fluxo de capital para títulos públicos e fundos de renda fixa que oferecem cupons mais altos.",
+      "implicacao": "Em um cenário de juros elevados, a classe de ativos de renda fixa tende a se valorizar em termos de retorno real, enquanto setores sensíveis a crédito, como varejo e construção civil, podem enfrentar pressão sobre margens devido ao encarecimento do financiamento.",
+      "risco": "Uma desaceleração econômica mais acentuada do que o PIB projetado de 1,7% poderia forçar cortes antecipados de juros, reduzindo a atratividade relativa da renda fixa e revertendo o fluxo de capital para a bolsa.",
+      "proximo_evento": "Reunião do Copom de dezembro de 2026 para definição da taxa Selic e divulgação do IPCA de novembro.",
+      "key_numbers": [
+        "Selic (fim 2026): 13.75%",
+        "IPCA (fim 2026): 5.1822%",
+        "PIB (2026): 1.7%",
+        "Câmbio (fim 2026): 5.6%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Plunging Energy Prices Tame Inflation",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4977420-plunging-energy-prices-tame-inflation?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa",
+        "exterior"
+      ],
+      "resumo": "A queda acentuada nos preços de energia está contribuindo para a desaceleração da inflação, reduzindo a pressão sobre os preços ao consumidor.",
+      "mecanismo": "A redução nos custos de energia diminui a pressão inflacionária direta, o que pode levar os bancos centrais a adotarem uma postura mais dovish ou a manterem juros altos por menos tempo, beneficiando ativos sensíveis a taxas de juros. No contexto brasileiro, embora o IPCA projetado para 2026 seja de 5.1822%, a deflação em componentes específicos como energia pode ajudar a ancorar expectativas e facilitar a trajetória de queda da Selic, atualmente projetada em 13.75%.",
+      "implicacao": "Com a inflação sendo contida pela energia, o setor de utilities e energia tende a enfrentar pressão sobre margens, enquanto classes de ativos sensíveis a juros, como títulos públicos longos (NTN-B) e ações de crescimento, podem se beneficiar da perspectiva de normalização mais rápida da política monetária.",
+      "risco": "A queda nos preços de energia pode ser temporária ou insuficiente para compensar a inércia inflacionária em outros setores, mantendo a Selic elevada por mais tempo do que o esperado.",
+      "proximo_evento": "Próxima divulgação do IPCA pelo IBGE e a reunião do Copom para definição da taxa Selic.",
+      "key_numbers": [
+        "IPCA (fim de 2026): 5.1822%",
+        "Selic (fim de 2026): 13.75%",
+        "PIB (2026): 1.7%",
+        "Câmbio R$/US$ (fim de 2026): 5.6%"
       ],
       "sentiment": "up"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [],
+    "renda_fixa": [
+      "O Franklin Limited Maturity Municipal SMA publicou seu comentário referente ao terceiro trimestre de 2026.",
+      "O Virtus Seix Floating Rate High Income Fund disponibilizou seu comentário referente ao terceiro trimestre de 2026.",
+      "A CEF Weekly Review destaca que as distribuições dos fundos de renda fixa municipal (Muni CEFs) começam a reverter."
+    ],
     "acoes": [
-      "O Bridgewater China enfrenta dificuldades, conforme demonstrado por cartas a investidores, enquanto sua estratégia 'all-weather' é testada.",
-      "Analisa-se se as ações da Zona do Euro podem recuperar sua vantagem em relação aos mercados do Reino Unido e da Suíça.",
-      "A Microsoft está sob ataque da Alphabet e da Anthropic, o que resultou em um rebaixamento de avaliação.",
-      "A Palantir acabou de cruzar um momento histórico."
+      "A PepsiCo está avaliando a sucessão do CEO e uma reestruturação estratégica, segundo a WSJ, em um contexto de desempenho abaixo do esperado das ações e das vendas nos EUA.",
+      "AWSJ reportou que o conselho da PepsiCo está considerando substitutos para o CEO Laguarta.",
+      "Um artigo da Seeking Alpha argumenta que a queda nos preços do petróleo fortalece o caso de compra da Air Canada.",
+      "Um artigo da Seeking Alpha classifica a Docusign como uma ação de software impulsionada por IA e subvalorizada."
     ],
     "cripto": [
-      "Ledger afirma que uma falha no Bitcoin Taproot foi corrigida em novembro, respondendo a questionamentos sobre o incidente.",
-      "Blockchain.com está entre as primeiras exchanges de criptomoedas registradas pela SEC da Nigéria.",
-      "A testnet do Zcash adicionou endereços pós-quânticos e congelou depósitos Sapling.",
-      "O co-fundador do Tezos propõe chaves de resgate de emergência no upgrade pós-quântico."
+      "O primeiro-ministro da Austrália discutirá uma onda de ataques cibernéticos com líderes de IA na G-20."
     ],
     "debentures": [],
     "exterior": [
-      "A estratégia 'all-weather' da Bridgewater China está sendo testada, conforme mostram cartas a investidores que indicam tropeços recentes.",
-      "Há uma discussão sobre se as ações da Zona do Euro conseguem recuperar sua vantagem em relação aos mercados do Reino Unido e da Suíça.",
-      "A OpenAI lançou o GPT-6.3 Astra em busca de manter o ritmo com a Anthropic."
+      "O mercado de ações da Índia, avaliado em 814 bilhões de dólares, enfrenta testes significativos em 2027.",
+      "Existe uma análise sobre o que o 'dólar da era Dot-com' pode ensinar sobre o 'dólar da era da IA'.",
+      "Há uma cobertura de notícias sobre política e mercados datada de 13/12/26."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "",
-    "acoes": "O cenário global de renda variável é marcado pela reestruturação de grandes índices, como a entrada da Anthropic no Nasdaq 100 em 21 de dezembro de 2026, que força ajustes de carteira em fundos passivos e impacta a liquidez de papéis como os da CoreWeave. Paralelamente, a dinâmica competitiva no setor de tecnologia intensifica-se com a pressão sobre a Microsoft por parte da Alphabet e da Anthropic, enquanto a Palantir atinge um marco histórico. No âmbito macroeconômico, a atenção se volta para o desempenho relativo das ações da Zona do Euro frente ao Reino Unido e à Suíça, além dos desafios enfrentados pela estratégia 'all-weather' do Bridgewater China.",
-    "cripto": "A categoria está dominada pela urgência da transição para a segurança pós-quântica, evidenciada pelas ações do Zcash e Tezos e pelo contexto do soft fork do Bitcoin, enquanto a regulação avança com o registro de exchanges na Nigéria e o desenvolvimento do euro digital no BCE. O foco permanece na mitigação de riscos de quebra de criptografia e na conformidade regulatória em mercados emergentes e desenvolvidos.",
+    "renda_fixa": "Com a Selic projetada em 13,75% ao final de 2026 e a pressão inflacionária sendo mitigada pela queda nos preços de energia, o foco permanece na reunião do Copom de dezembro e na divulgação do IPCA de novembro para definir a trajetória dos juros. A reversão nas distribuições dos fundos de renda fixa municipal sugere ajustes nos fluxos de capital, enquanto os comentários do terceiro trimestre de 2026 de fundos como o Franklin Limited Maturity Municipal SMA e o Virtus Seix Floating Rate High Income Fund oferecem insights sobre a alocação atual em ativos sensíveis a taxas de juros.",
+    "acoes": "O cenário local permanece pressionado pela incerteza fiscal e pelo custo de capital elevado, com o Ibovespa sofrendo derrocadas e a Selic mantida em 13,75%, enquanto o câmbio se aproxima de R$ 5,75. No exterior, a atenção se volta para a reestruturação estratégica e a sucessão de liderança na PepsiCo, além de oportunidades setoriais específicas como a Air Canada e a Docusign, que podem oferecer diversificação frente à volatilidade doméstica.",
+    "cripto": "A convergência entre segurança cibernética, avanços em IA e infraestrutura cripto está se tornando um tema central de governança global, evidenciado pela discussão do primeiro-ministro australiano na G-20. Esse cenário macro se alinha com a urgência técnica identificada na migração para algoritmos pós-quânticos na Coinbase e na necessidade de auditorias imediatas após exploits como o da Hylo, sugerindo que a resiliência da infraestrutura cripto dependerá tanto de atualizações de software quanto de coordenação política internacional.",
     "debentures": "",
-    "exterior": "O foco permanece na reconfiguração dos índices de tecnologia, com a efetivação da entrada da Anthropic no Nasdaq 100 em 21 de dezembro de 2026 e a saída da CoreWeave, movimentos que forçam ajustes de carteira em fundos passivos. Paralelamente, a corrida por IA continua intensa com o lançamento do GPT-6.3 Astra pela OpenAI, enquanto a Bridgewater enfrenta desafios em sua estratégia na China e o BCE avança no projeto de um euro digital com proteção contra riscos quânticos.",
+    "exterior": "A atenção deve se concentrar na publicação das novas diretrizes regulatórias asiáticas e nos resultados da SK Hynix, que podem normalizar a liquidez no setor de semicondutores após a intervenção regulatória. Paralelamente, é crucial monitorar como a deflação em energia impacta a trajetória da Selic e o IPCA no Brasil, além de observar as implicações macroeconômicas da comparação entre o 'dólar da era Dot-com' e o 'dólar da era da IA' para os mercados globais.",
     "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 12/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+3,88% na média) · que mais caiu: Energy Minerals (-3,59%)\n• Ações líquidas da B3: média de +0,16% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,36%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ55 (RAIZEN S.A.) +16,67% (R$ 0,17)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +8,06% (R$ 0,67)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,02% (R$ 10,97)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +5,56% (R$ 10,45)\n• ANIM3 (ANIMA HOLDING S.A.) +4,46% (R$ 2,81)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +4,40% (R$ 4,27)\n• RCSL4 (RECRUSUL S.A.) +4,35% (R$ 0,48)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +4,14% (R$ 17,85)\n• PINE4 (BCO PINE S.A.) +3,68% (R$ 10,43)\n• CURY3 (CURY CONSTRUTORA E INCORPORADO) +3,62% (R$ 25,16)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +3,09% (R$ 15,35)\n• RAPT4 (RANDONCORP S.A.) +2,96% (R$ 3,83)\n• MLAS3 (GRUPO MULTI S.A.) +2,91% (R$ 2,12)\n• SLCE3 (SLC AGRICOLA S.A.) +2,75% (R$ 17,58)\n• AXIA3 (AXIA ENERGIA S.A.) +2,54% (R$ 47,65)\n• SBFG3 (GRUPO SBF SA) +2,49% (R$ 3,71)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) +2,33% (R$ 6,58)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) +2,18% (R$ 5,15)\n• CYRE4 (CYRELA BRAZIL REALTY S.A.EMPRE) +2,16% (R$ 19,39)\n• AZZA3 (AZZAS 2154 S.A.) +2,13% (R$ 13,92)\n📉 Maiores baixas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -13,64% (R$ 0,38)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -10,39% (R$ 5,95)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -8,22% (R$ 0,67)\n• PRIO3 (PRIO S.A.) -6,50% (R$ 55,07)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,48% (R$ 4,33)\n• BRKM5 (BRASKEM S.A.) -5,00% (R$ 1,71)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) -4,09% (R$ 45,00)\n• PETR4 (PETROLEO BRASILEIRO S.A. PETRO) -3,94% (R$ 39,79)\n• RECV3 (PETRORECÔNCAVO S.A.) -3,89% (R$ 9,15)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -3,63% (R$ 16,19)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) -3,19% (R$ 3,34)\n• BRAV3 (BRAVA ENERGIA S.A.) -3,13% (R$ 10,83)\n• ARML3 (ARMAC LOCAÇÃO. LOGÍSTICA E SER) -2,68% (R$ 4,35)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -2,53% (R$ 3,85)\n• GOAU4 (METALURGICA GERDAU S.A.) -2,51% (R$ 10,89)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -2,38% (R$ 1,64)\n• NATU3 (NATURA COSMETICOS S.A.) -2,34% (R$ 4,17)\n• LIGT3 (LIGHT S.A.) -2,11% (R$ 2,32)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -2,08% (R$ 2,83)\n• BBAS3 (BCO BRASIL S.A.) -2,05% (R$ 15,30)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FGAA11 (FG AGRO FI NAS CADEIAS PROD AG) +2,34% (R$ 7,88)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) +2,00% (R$ 9,18)\n• MCRE11 (MAUÁ CAPITAL REAL ESTATE FUNDO) +1,97% (R$ 6,73)\n• SPXS11 (SPX REAL ESTATE MULTIESTRATÉGI) +1,78% (R$ 6,86)\n• BTHF11 (BTG PACTUAL REAL ESTATE HEDGE ) +1,42% (R$ 7,88)\n• KCRE11 (KINEA CREDITAS FUNDO DE INVEST) +1,42% (R$ 7,83)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +1,40% (R$ 88,99)\n• FNAM11 (FNAM11) +1,25% (R$ 0,81)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) +0,92% (R$ 6,58)\n• UTLL11 (INVESTO B3 UTILIDADE PÚBLICA F) +0,78% (R$ 119,14)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -8,44% (R$ 8,90)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) -5,86% (R$ 7,71)\n• FNOR11 (FNOR11) -5,33% (R$ 0,71)\n• VGIA11 (VALORA CRA FUNDO DE I. NAS C.  — Fiagro (CRA)) -3,27% (R$ 7,99)\n• QDFI11 (QR BLOOMBERG DEFI FUNDO DE ÍND) -3,18% (R$ 1,52)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -3,04% (R$ 23,62)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -2,69% (R$ 16,30)\n• IRIM11 (IRIDIUM FUNDO DE INVESTIMENTO ) -2,41% (R$ 54,68)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -2,27% (R$ 27,61)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) -2,26% (R$ 9,50)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,28%\n• Nasdaq (EUA): +1,09%\n• Dow Jones (EUA): -0,31%\n• Euro Stoxx 50 (Europa): -0,74%\n• Nikkei 225 (Japão): -3,76%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,50% (US$ 47,633)\n• Ethereum: +0,85% (US$ 1,461)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,5%"
+  "radar": "📊 Radar do Mercado · 13/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+3,88% na média) · que mais caiu: Energy Minerals (-3,59%)\n• Ações líquidas da B3: média de +0,16% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,36%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ55 (RAIZEN S.A.) +16,67% (R$ 0,17)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +8,06% (R$ 0,67)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,02% (R$ 10,97)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +5,56% (R$ 10,45)\n• ANIM3 (ANIMA HOLDING S.A.) +4,46% (R$ 2,81)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +4,40% (R$ 4,27)\n• RCSL4 (RECRUSUL S.A.) +4,35% (R$ 0,48)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) +4,14% (R$ 17,85)\n• PINE4 (BCO PINE S.A.) +3,68% (R$ 10,43)\n• CURY3 (CURY CONSTRUTORA E INCORPORADO) +3,62% (R$ 25,16)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +3,09% (R$ 15,35)\n• RAPT4 (RANDONCORP S.A.) +2,96% (R$ 3,83)\n• MLAS3 (GRUPO MULTI S.A.) +2,91% (R$ 2,12)\n• SLCE3 (SLC AGRICOLA S.A.) +2,75% (R$ 17,58)\n• AXIA3 (AXIA ENERGIA S.A.) +2,54% (R$ 47,65)\n• SBFG3 (GRUPO SBF SA) +2,49% (R$ 3,71)\n• ECOR3 (ECORODOVIAS INFRAESTRUTURA E L) +2,33% (R$ 6,58)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) +2,18% (R$ 5,15)\n• CYRE4 (CYRELA BRAZIL REALTY S.A.EMPRE) +2,16% (R$ 19,39)\n• AZZA3 (AZZAS 2154 S.A.) +2,13% (R$ 13,92)\n📉 Maiores baixas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -13,64% (R$ 0,38)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -10,39% (R$ 5,95)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -8,22% (R$ 0,67)\n• PRIO3 (PRIO S.A.) -6,50% (R$ 55,07)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -6,48% (R$ 4,33)\n• BRKM5 (BRASKEM S.A.) -5,00% (R$ 1,71)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) -4,09% (R$ 45,00)\n• PETR4 (PETROLEO BRASILEIRO S.A. PETRO) -3,94% (R$ 39,79)\n• RECV3 (PETRORECÔNCAVO S.A.) -3,89% (R$ 9,15)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -3,63% (R$ 16,19)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) -3,19% (R$ 3,34)\n• BRAV3 (BRAVA ENERGIA S.A.) -3,13% (R$ 10,83)\n• ARML3 (ARMAC LOCAÇÃO. LOGÍSTICA E SER) -2,68% (R$ 4,35)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -2,53% (R$ 3,85)\n• GOAU4 (METALURGICA GERDAU S.A.) -2,51% (R$ 10,89)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -2,38% (R$ 1,64)\n• NATU3 (NATURA COSMETICOS S.A.) -2,34% (R$ 4,17)\n• LIGT3 (LIGHT S.A.) -2,11% (R$ 2,32)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -2,08% (R$ 2,83)\n• BBAS3 (BCO BRASIL S.A.) -2,05% (R$ 15,30)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FGAA11 (FG AGRO FI NAS CADEIAS PROD AG) +2,34% (R$ 7,88)\n• CPSH11 (CAPITÂNIA SHOPPINGS FUNDO DE I) +2,00% (R$ 9,18)\n• MCRE11 (MAUÁ CAPITAL REAL ESTATE FUNDO) +1,97% (R$ 6,73)\n• SPXS11 (SPX REAL ESTATE MULTIESTRATÉGI) +1,78% (R$ 6,86)\n• BTHF11 (BTG PACTUAL REAL ESTATE HEDGE ) +1,42% (R$ 7,88)\n• KCRE11 (KINEA CREDITAS FUNDO DE INVEST) +1,42% (R$ 7,83)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +1,40% (R$ 88,99)\n• FNAM11 (FNAM11) +1,25% (R$ 0,81)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) +0,92% (R$ 6,58)\n• UTLL11 (INVESTO B3 UTILIDADE PÚBLICA F) +0,78% (R$ 119,14)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -8,44% (R$ 8,90)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) -5,86% (R$ 7,71)\n• FNOR11 (FNOR11) -5,33% (R$ 0,71)\n• VGIA11 (VALORA CRA FUNDO DE I. NAS C.  — Fiagro (CRA)) -3,27% (R$ 7,99)\n• QDFI11 (QR BLOOMBERG DEFI FUNDO DE ÍND) -3,18% (R$ 1,52)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -3,04% (R$ 23,62)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -2,69% (R$ 16,30)\n• IRIM11 (IRIDIUM FUNDO DE INVESTIMENTO ) -2,41% (R$ 54,68)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -2,27% (R$ 27,61)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) -2,26% (R$ 9,50)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,28%\n• Nasdaq (EUA): +1,09%\n• Dow Jones (EUA): -0,31%\n• Euro Stoxx 50 (Europa): -0,74%\n• Nikkei 225 (Japão): -3,76%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +0,13% (US$ 47,666)\n• Ethereum: +1,01% (US$ 1,472)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,5%"
 }
