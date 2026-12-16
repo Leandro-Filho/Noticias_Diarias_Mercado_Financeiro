@@ -1,223 +1,197 @@
 {
-  "gerado_em": "2026-12-16T05:13:18.661313+00:00",
+  "gerado_em": "2026-12-16T11:19:11.436996+00:00",
   "itens": [
     {
-      "title": "Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe",
+      "title": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O Ibovespa recuou 0,66% e fechou na mínima do dia, pressionado pela ata do Copom que reforçou o tom restritivo da política monetária e pela queda dos índices de Wall Street.",
-      "mecanismo": "A ata do Copom confirmou a manutenção da Selic em 13,75% e sinalizou que a política monetária permanecerá restritiva por mais tempo devido à piora das expectativas de inflação (IPCA projetado em 5,2% no Focus) e choques de oferta, o que reduz a probabilidade de cortes de juros no início de 2027 e pressiona o valuation de ativos de risco, enquanto a fraqueza em NY amplifica o aversão ao risco global.",
-      "implicacao": "Com a Selic mantida em patamar elevado (13,75%) e perspectiva de cortes adiados, o setor de bancos tende a manter margens robustas, enquanto setores sensíveis a juros, como varejo e construção civil, enfrentam pressão sobre os múltiplos devido ao custo de capital mais alto e à incerteza macroeconômica.",
-      "risco": "Uma desaceleração mais rápida da inflação do que o projetado no Focus (5,2%) ou uma mudança de tom do Fed poderia antecipar o ciclo de cortes de juros, invalidando a tese de manutenção da Selic em patamares altos por mais tempo.",
-      "proximo_evento": "Próxima reunião do Copom para definição da taxa Selic e divulgação dos dados de inflação (IPCA) que fundamentam a manutenção do ciclo restritivo.",
+      "resumo": "Os mercados globais operam com cautela nesta quarta-feira, aguardando a divulgação dos índices de atividade (PMIs) dos EUA e da Europa, enquanto o Ibovespa tenta se recuperar após a queda da véspera.",
+      "mecanismo": "A liquidez reduzida no fim do ano amplifica a sensibilidade dos ativos aos dados macroeconômicos; a expectativa de juros mais altos globalmente e a incerteza fiscal brasileira mantêm o Ibovespa pressionado, embora a força relativa em dólar sugira que o mercado está precificando uma desaceleração do câmbio em relação ao desempenho das ações.",
+      "implicacao": "Com a Selic projetada em 13,75% e o IPCA em 5,2%, o custo de capital permanece elevado, o que tende a penalizar setores de consumo sensíveis a juros e beneficiar ativos de proteção cambial ou commodities, já que o dólar está próximo de R$ 5,77 e o petróleo em alta.",
+      "risco": "Uma surpresa negativa nos PMIs dos EUA ou na Europa pode reforçar a tese de recessão global, derrubando as bolsas e pressionando o dólar para cima, invalidando a tese de recuperação do Ibovespa em dólar.",
+      "proximo_evento": "Divulgação dos PMIs preliminares de dezembro para a Zona do Euro, Reino Unido e EUA, além do IPC-S da segunda quadrissemana de dezembro no Brasil.",
       "key_numbers": [
-        "Selic: 13,75%",
         "Ibovespa: 162.465,66 pontos",
         "Dólar: R$ 5,7724",
+        "Selic (Focus): 13,75%",
         "IPCA (Focus): 5,2%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-queda-com-fed-no-radar-nvidia-nvda-renova-minima-do-ano/",
-      "categorias": [
-        "acoes",
-        "exterior"
-      ],
-      "resumo": "Os índices de Nova York encerraram o dia em queda após a divulgação de dados de inflação ao produtor (PPI) que superaram as expectativas no núcleo, reforçando as apostas de novas altas de juros pelo Fed.",
-      "mecanismo": "O núcleo do PPI subiu 0,4% em novembro, acima do previsto, o que indica pressão inflacionária persistente e eleva a probabilidade de o Fed elevar as taxas em janeiro e março, aumentando o custo de capital e pressionando múltiplos de ações, especialmente as de tecnologia que dependem de fluxos futuros descontados.",
-      "implicacao": "Com a perspectiva de juros mais altos por mais tempo nos EUA, o setor de tecnologia e ativos de crescimento (growth) tende a sofrer pressão de valuation, já que o aumento da taxa livre de risco reduz o valor presente dos fluxos de caixa futuros dessas empresas.",
-      "risco": "Um eventual arrefecimento brusco da inflação nos próximos meses ou uma desaceleração econômica mais acentuada poderia levar o Fed a adotar uma postura mais dovish, invalidando a tese de aperto monetário prolongado.",
-      "proximo_evento": "Reunião do Federal Reserve em janeiro de 2027, onde a decisão sobre a taxa de juros será anunciada.",
-      "key_numbers": [
-        "S&P 500: -1,30%",
-        "Núcleo do PPI (nov): 0,4%",
-        "Probabilidade de alta Fed (jan): 82,7%",
-        "NVDA (variação anual): -35%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Mais da metade dos gestores veem o Ibovespa acima dos 180 mil pontos e apostam em queda da Selic em 2027, diz BofA",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/mais-da-metade-dos-gestores-veem-ibovespa-acima-dos-180-mil-pontos-e-apostam-em-queda-da-selic-em-2027-diz-bofa-lils/",
-      "categorias": [
-        "renda_fixa",
-        "acoes"
-      ],
-      "resumo": "Pesquisa do BofA revela que a maioria dos gestores de fundos na América Latina projeta o Ibovespa acima de 180 mil pontos em 2027, apostando em cortes de juros, apesar de expectativas pessimistas para o crescimento econômico e lucros corporativos.",
-      "mecanismo": "A expectativa de afrouxamento monetário (com 62% dos gestores projetando cortes na Selic, que está em 13,75%) tende a reduzir o custo de capital e atrair fluxos para ações, sustentando a tese de alta do Ibovespa, mesmo com o PIB projetado em contração para 2027 e o câmbio pressionado para níveis mais altos (R$ 5,71 a R$ 6,00), o que impacta negativamente as margens de empresas exportadoras ou com dívida em dólar.",
-      "implicacao": "Com a perspectiva de queda da Selic, ativos sensíveis a juros, como o setor imobiliário e empresas de consumo doméstico, tendem a se beneficiar da redução do custo de crédito e do aumento do poder de compra, enquanto setores dependentes de importações podem sofrer com a desvalorização do real projetada.",
-      "risco": "A tese de queda de juros pode ser invalidada se a inflação (IPCA) permanecer acima da meta ou se os riscos externos, como o fortalecimento do dólar e a política monetária dos EUA, pressionarem o câmbio para além de R$ 6,00, forçando o BC a manter a Selic elevada por mais tempo.",
-      "proximo_evento": "Próxima reunião do Copom para definição da taxa Selic e divulgação dos dados de inflação (IPCA) que fundamentam a decisão de manutenção ou corte dos juros.",
-      "key_numbers": [
-        "Ibovespa 2027: >180 mil pontos",
-        "Selic atual: 13,75%",
-        "Dólar 2027: R$ 5,71 a R$ 6,00",
-        "Gestores expecting PIB negativo 2027: ~60%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Dólar tem ligeira queda e fecha a R$ 5,77 em dia de ata de Copom e inflação nos EUA",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-15-12-26-lils/",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O dólar fechou em queda leve a R$ 5,77, impulsionado por dados de inflação nos EUA que reforçam a expectativa de juros altos por mais tempo e pela ata do Copom que sinaliza manutenção da Selic em 13,75%.",
-      "mecanismo": "A persistência da inflação nos EUA (PPI) e a postura restritiva do Copom elevam a taxa de juros real no Brasil, aumentando o diferencial de juros em relação aos emergentes e pressionando o câmbio para cima, apesar da leve queda pontual do dia.",
-      "implicacao": "Com a Selic mantida em 13,75% e o câmbio pressionado, ativos atrelados ao dólar e títulos públicos indexados à inflação (IPCA+) tendem a se valorizar, enquanto ações de setores sensíveis a juros altos, como varejo e construção civil, enfrentam pressão de valuation.",
-      "risco": "Uma surpresa negativa nos dados de inflação dos EUA ou uma melhora abrupta no cenário fiscal brasileiro poderia reverter a pressão sobre o câmbio e reduzir a atratividade dos ativos de juros reais.",
-      "proximo_evento": "Decisão de juros do Fed em janeiro de 2027 e a próxima reunião do Copom, onde o mercado espera manutenção da Selic em 13,75%.",
-      "key_numbers": [
-        "Dólar: R$ 5,77",
-        "Selic: 13,75%",
-        "IPCA (Focus): 5.2%",
-        "PIB (Focus): 1.6974%"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Bolsas da Europa fecham em queda com cautela antes de decisões de juros e pressão de bancos",
+      "title": "Bolsas da Ásia fecham sem direção única, com ações de tecnologia em alta",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-queda-com-cautela-antes-de-decisoes-de-juros-e-pressao-de-bancos-jcav/",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-sem-direcao-unica-com-acoes-de-tecnologia-em-alta-rens/",
       "categorias": [
         "exterior"
       ],
-      "resumo": "Os principais índices europeus encerraram o pregão em território negativo, impulsionados por uma postura defensiva dos investidores diante das iminentes decisões de política monetária e por resultados fracos no setor bancário.",
-      "mecanismo": "A expectativa de que o Banco Central Europeu (BCE) e o Banco da Inglaterra (BoE) mantenham ou endureçam a postura restritiva, somada à cautela gerada pela inflação americana, eleva o custo de capital e pressiona os múltiplos de empresas sensíveis a juros, como bancos e consumo discricionário, resultando em vendas generalizadas nos mercados da região.",
-      "implicacao": "Com a manutenção de juros elevados e a pressão sobre o crédito, o setor bancário tende a enfrentar margens comprimidas e maior aversão ao risco, enquanto o consumo discricionário sofre com a redução do poder de compra das famílias, favorecendo a rotação para setores defensivos ou ativos atrelados a juros reais.",
-      "risco": "A produção industrial da zona do euro superou as expectativas, o que pode indicar uma resiliência econômica maior do que o sugerido pela fraqueza do mercado de trabalho no Reino Unido, potencialmente invalidando a tese de um aperto monetário mais agressivo ou prolongado.",
-      "proximo_evento": "Reuniões de política monetária do Banco da Inglaterra (BoE) e do Banco Central Europeu (BCE) agendadas para a quinta-feira.",
+      "resumo": "Os mercados asiáticos encerraram o pregão com resultados mistos, impulsionados pela alta do setor de tecnologia, enquanto investidores monitoram sinais de endurecimento monetário nos EUA.",
+      "mecanismo": "A expectativa de novos aumentos de juros pelo Fed, reforçada por dados de inflação ao produtor e comentários de autoridades, pressiona os mercados globais, mas a força do setor de chips e IA sustenta as bolsas de Taiwan e Coreia do Sul, criando uma divergência em relação à queda observada em Hong Kong e Austrália.",
+      "implicacao": "Com a perspectiva de juros mais altos por mais tempo nos EUA, a classe de ativos de tecnologia tende a manter resiliência seletiva, já que a demanda estrutural por semicondutores e infraestrutura de IA pode superar o impacto do custo de capital elevado no curto prazo.",
+      "risco": "A tese de resiliência tecnológica pode ser invalidada se os próximos dados de inflação nos EUA confirmarem uma aceleração que force o Fed a adotar um tom ainda mais agressivo, desencadeando uma correção ampla em ativos de crescimento.",
+      "proximo_evento": "Próxima divulgação de dados de inflação ao consumidor (CPI) dos Estados Unidos e a próxima reunião do Federal Reserve para definição da taxa de juros.",
       "key_numbers": [
-        "FTSE 100: -1,42%",
-        "DAX: -0,77%",
-        "Desemprego UK: 4,7%",
-        "Setor Bancário: -2,3%"
+        "Taiex: +2,12%",
+        "Nikkei 225: -0,28%",
+        "Selic (fim do ano): 13,75%",
+        "IPCA (fim do ano): 5,2%"
       ],
-      "sentiment": "down"
+      "sentiment": "neutral"
     },
     {
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Tempo real: Ibovespa fica à mercê do exterior com dados de atividade nos EUA em foco",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/tempo-real-16-12-26-lils/",
       "categorias": [
-        "cripto"
+        "acoes"
       ],
-      "resumo": "O Ethereum prepara o upgrade Glamsterdam para acelerar em mais de cinco vezes a capacidade diária de saque de tokens em staking, visando aliviar uma fila de aproximadamente 2 bilhões de dólares em ETH aguardando retirada.",
-      "mecanismo": "A queda de 44% no preço do ETH desde outubro inverteu a dinâmica de staking, fazendo com que a fila de saques (1,37 milhão de ETH) superasse em quatro vezes a fila de depósitos; o upgrade aumenta o limite diário de saída de 57.600 para cerca de 305.000 ETH, o que pode liberar uma oferta concentrada equivalente a 42% do volume diário de negociação, pressionando o preço no curto prazo.",
-      "implicacao": "Para a classe de ativos criptomoedas, especificamente o Ethereum, a liquidez imediata de grandes quantidades de tokens em staking tende a criar pressão vendedora, já que a oferta disponível no mercado aumenta abruptamente sem um aumento proporcional na demanda de compra.",
-      "risco": "O impacto no preço pode ser mitigado se a demanda por ETH em protocolos de finanças descentralizadas (DeFi) ou para colaterais em exchanges absorver o fluxo de saques sem gerar um desequilíbrio significativo na liquidez.",
-      "proximo_evento": "Implantação do upgrade Glamsterdam na mainnet, com data-alvo de 26 de janeiro de 2027.",
+      "resumo": "O Ibovespa opera lateralizado nesta quarta-feira, com investidores focados nos indicadores de atividade econômica dos EUA e Europa devido à ausência de dados locais relevantes. O mercado também monitora o início da escala 5x2 no STF e as tensões geopolíticas no G20, enquanto o rali de dezembro enfrenta resistência.",
+      "mecanismo": "Com a agenda doméstica fraca, o fluxo de capital segue a direção dos PMIs americanos e europeus, que determinam as expectativas de política monetária do Fed e BCE; dado que a mediana do Focus para a Selic em 2026 está em 13,75% e o IPCA em 5,2%, a sensibilidade do mercado a sinais externos de inflação e crescimento é elevada, impactando diretamente o apetite por risco em ativos brasileiros.",
+      "implicacao": "A dependência do Ibovespa em relação ao exterior sugere que setores exportadores e sensíveis a commodities, como energia e mineração, tendem a acompanhar a força do dólar e das cotações globais, já que a falta de catalisadores locais internos mantém o prêmio de risco atrelado ao cenário macro global.",
+      "risco": "Uma surpresa negativa nos dados de atividade dos EUA poderia reavivar temores de recessão global, pressionando os preços de commodities e forçando uma correção mais acentuada no Ibovespa, invalidando a tese de estabilidade lateral.",
+      "proximo_evento": "Divulgação dos índices de Produção Industrial e Vendas no Varejo dos Estados Unidos, além dos PMIs de dezembro para EUA, Zona do Euro, Alemanha e Reino Unido.",
       "key_numbers": [
-        "ETH em fila de saque: 1,37 milhões",
-        "Preço atual do ETH: $1.412",
-        "Queda do ETH no ano: 52,5%",
-        "Capacidade diária de saque pós-upgrade: ~305.000 ETH"
+        "Selic (fim 2026): 13.75%",
+        "IPCA (fim 2026): 5.2%",
+        "PIB (2026): 1.6974%",
+        "Bitcoin: US$ 43.792,19"
       ],
-      "sentiment": "down"
+      "sentiment": "neutral"
     },
     {
-      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Petróleo sobe com queda dos estoques nos EUA e tensões no transporte marítimo",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/petroleo-sobe-com-queda-dos-estoques-nos-eua-e-tensoes-no-transporte-maritimo-fets/",
       "categorias": [
-        "cripto"
+        "exterior"
       ],
-      "resumo": "Os preços ao produtor nos EUA caíram menos do que o esperado em novembro, mantendo viva a expectativa de um novo aumento de juros pelo Fed em janeiro. Em reação, o Bitcoin recuou para a faixa de US$ 44 mil, refletindo a aversão a risco e a pressão sobre ativos de alta volatilidade.",
-      "mecanismo": "A desaceleração menor que o previsto nos preços ao produtor sugere que a inflação americana é mais persistente do que indicado pelos dados de consumo recentes, o que reforça a tese de que o Fed pode elevar os juros novamente em janeiro para conter a pressão inflacionária. Esse cenário de juros mais altos por mais tempo tende a direcionar capital para ativos de menor risco, como títulos do governo, reduzindo a liquidez e a demanda por criptomoedas, que são sensíveis ao custo de oportunidade do capital.",
-      "implicacao": "Com a perspectiva de juros americanos mais altos por mais tempo, a classe de ativos criptomoedas tende a enfrentar pressão de venda, já que o aumento do custo de capital desvia investidores para rendimentos fixos seguros e reduz a liquidez disponível para mercados de risco.",
-      "risco": "O raciocínio pode ser invalidado se as negociações comerciais entre EUA e China resultarem em um acordo que reduza a incerteza macroeconômica global, ou se os fluxos para ETFs de Bitcoin reverterem para entradas líquidas, sustentando o preço independentemente do ciclo de juros.",
-      "proximo_evento": "Divulgação do índice PCE (Personal Consumption Expenditures) dos EUA, que é a métrica preferida pelo Fed para medir inflação e será analisada antes da decisão de política monetária de janeiro.",
+      "resumo": "Os preços do petróleo recuperam parte das perdas recentes após a divulgação de uma queda inesperada nos estoques de bruto nos EUA e a confirmação de um ataque a um petroleiro no Iraque, fatores que tensionam a oferta global.",
+      "mecanismo": "A combinação de estoques menores que o esperado nos EUA e a interrupção de fluxos no Oriente Médio cria um aperto logístico de curto prazo que sustenta o prêmio de risco nos preços, embora a perspectiva de excesso de oferta global e a fraqueza da demanda chinesa impeçam uma alta mais acentuada.",
+      "implicacao": "Com a manutenção de preços elevados no Brent e no WTI, o setor de exploração e produção de petróleo tende a se beneficiar, já que a margem bruta das operadoras aumenta, enquanto o setor de aviação e transporte aéreo enfrenta pressão de custos operacionais.",
+      "risco": "Uma resolução rápida das tensões no Oriente Médio ou uma aceleração da oferta de outros produtores (como os EUA ou a Arábia Saudita) poderia reverter o aperto de oferta e derrubar os preços abaixo dos níveis atuais.",
+      "proximo_evento": "Divulgação dos dados oficiais de estoques de petróleo dos EUA pela EIA (Agência de Informação de Energia dos EUA), que confirmará ou refutará a tendência apontada pelos dados preliminares da API.",
       "key_numbers": [
-        "Bitcoin: US$ 44.908",
-        "PPI anual: 5,7%",
-        "Saída líquida ETFs BTC: US$ 527 milhões",
-        "Juros Fed: 4% a 4,25%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "renda_fixa",
-        "debentures"
-      ],
-      "resumo": "O Banco Central da França e a Euroclear iniciaram a operação de infraestrutura para emissão de papéis comerciais tokenizados, conectando o maior mercado de dívida de curto prazo em euros da UE à tecnologia de ledger distribuído.",
-      "mecanismo": "A migração do mercado de papéis comerciais (cerca de €300 bilhões) para a infraestrutura da Euroclear visa modernizar a liquidação e custódia de ativos, utilizando a plataforma Pontes para permitir liquidação com moeda digital de banco central no atacado, o que tende a reduzir custos operacionais e aumentar a eficiência do mercado de dívida corporativa europeia.",
-      "implicacao": "Com a infraestrutura de tokenização de dívida madurando na Europa, o setor de infraestrutura financeira e tecnologia blockchain tende a se beneficiar, já que a adoção de ativos digitais por grandes bancos centrais e custodiantes valida o modelo de negócio e pode atrair mais capital para plataformas de ativos tokenizados.",
-      "risco": "A adoção em massa pode ser retardada por barreiras regulatórias ou legais, especialmente considerando que a expansão para outros tipos de ativos, como Eurobonds, depende de aprovações adicionais até 2028.",
-      "proximo_evento": "As primeiras emissões tokenizadas estão agendadas para esta semana, com a participação de oito emissores iniciais, incluindo Crédit Agricole e Bpifrance.",
-      "key_numbers": [
-        "Mercado de dívida: $322 bilhões",
-        "Emissores iniciais: 8",
-        "Prazo de migração: 2028",
-        "Desenvolvimento: 14 meses"
+        "Brent: US$ 83,70",
+        "WTI: US$ 76,46",
+        "Estoque EUA (API): -1,43 mi barris"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Northern Global Real Estate Index Fund Q3 2026 Commentary",
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "A Strategy admitiu ter emitido excessivamente suas ações preferenciais STRC no primeiro semestre de 2026 e está reavaliando sua estratégia para reter mais caixa em vez de converter todo o capital levantado em Bitcoin.",
+      "mecanismo": "A empresa reconheceu que a emissão agressiva de STRC (75,3 milhões de ações) durante um período de otimismo do mercado gerou pressão sobre o preço das ações, forçando a realização de recompras (buybacks) de US$ 2,3 bilhões desde outubro. Para evitar essa dinâmica no futuro, a Strategy planeja usar a média móvel de 200 semanas do Bitcoin como guia para decidir quanto do capital levantado será mantido em caixa para financiar dividendos e recompras, em vez de ser imediatamente alocado em compras de criptomoedas.",
+      "implicacao": "Com a Strategy, maior detentora corporativa de Bitcoin, sinalizando uma pausa ou redução no ritmo de compras para priorizar a liquidez e a sustentabilidade de seus dividendos, a classe de ativos de criptomoedas perde um comprador institucional estrutural de grande porte, o que pode limitar o suporte de demanda em cenários de baixa liquidez de mercado.",
+      "risco": "A tese de que a Strategy vai reduzir compras pode ser invalidada se o preço do Bitcoin cair para níveis onde a empresa considere a oportunidade de acumulação irresistível, ou se a liquidez de mercado expandir rapidamente, permitindo que a empresa retome as compras sem comprometer sua estrutura de dívida.",
+      "proximo_evento": "Novas divulgações regulatórias da Strategy (SEC filings) que detalhem a execução do novo limite de recompra de US$ 5 bilhões e a alocação real do caixa entre reservas e compras de Bitcoin.",
+      "key_numbers": [
+        "Perda contábil em Bitcoin: US$ 25,9 bilhões",
+        "Recompras de STRC (out-dez): US$ 2,3 bilhões",
+        "Reserva em dólar: US$ 3,68 bilhões",
+        "Preço atual do Bitcoin: abaixo de US$ 45.000"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O Bitcoin opera em torno de US$ 44.000 com o índice de medo e ganância em nível recorde de baixa, enquanto analistas apontam US$ 40.000 como suporte principal e US$ 30.000 como cenário de estresse máximo.",
+      "mecanismo": "A liquidez dos livros de ordens caiu cerca de 60% desde outubro, o que significa que volumes de venda menores são suficientes para pressionar o preço para baixo; essa fragilidade técnica, somada à incerteza macroeconômica global e à correlação crescente com o mercado de ações asiático, amplifica a volatilidade e aumenta a probabilidade de o ativo testar os níveis de custo médio (realized price) identificados por analistas on-chain.",
+      "implicacao": "Com a liquidez esgotada e o sentimento em pânico extremo, a classe de ativos criptoativos tende a apresentar alta volatilidade e correlação negativa com ativos de risco tradicionais, já que a falta de profundidade no mercado impede a absorção de ordens de venda sem grandes movimentos de preço.",
+      "risco": "A tese de fundo em US$ 40.000 pode ser invalidada se a deterioração da liquidez global se intensificar ou se houver novos choques macroeconômicos, levando o preço a romper o suporte e buscar o cenário de estresse em US$ 30.000.",
+      "proximo_evento": "A confirmação ou rejeição do suporte técnico em US$ 40.000 e a divulgação de novos dados macroeconômicos que possam impactar a liquidez global e as expectativas de juros em 2027.",
+      "key_numbers": [
+        "Preço atual BTC: US$ 44.102",
+        "Suporte principal: US$ 40.000",
+        "Cenário de estresse: US$ 30.000",
+        "Queda na liquidez: 60%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Rates Spark: Inflation First But Growth A Close Second",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4978146-northern-global-real-estate-index-fund-q3-2026-commentary?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4978222-rates-spark-inflation-first-growth-close-second?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa"
+      ],
+      "resumo": "Estrategistas da ING argumentam que o mercado está superdimensionando a probabilidade de a taxa terminal do BCE permanecer em 3% ou mais, sugerindo que os próximos dados de PMI podem reforçar uma narrativa mais dovish para a zona do euro.",
+      "mecanismo": "A leitura de que o crescimento econômico europeu está mais frágil do que o consenso sugere, combinada com a possibilidade de novos PMIs abaixo das expectativas, pressiona as expectativas de inflação para baixo e incentiva o BCE a adotar uma postura mais expansionista, o que tende a reduzir as taxas de juros de curto prazo e alargar os spreads de soberanos europeus devido ao pior sentimento de risco.",
+      "implicacao": "Com a perspectiva de cortes mais agressivos ou manutenção de taxas mais baixas pelo BCE, a classe de ativos de renda fixa europeia tende a se beneficiar de ganhos de capital, enquanto títulos soberanos de países periféricos podem ver seus spreads se alargarem se o enfraquecimento do crescimento for interpretado como um risco fiscal maior.",
+      "risco": "O cenário se invalida se os PMIs vierem acima do consenso (acima de 52 para o composto da zona do euro), confirmando a resiliência do crescimento e sustentando a tese de que o BCE não precisa ser tão dovish, mantendo as taxas mais elevadas por mais tempo.",
+      "proximo_evento": "Divulgação dos próximos índices de Gerentes de Compras (PMIs) da zona do euro, Alemanha e França, que servirão como gatilho para a reprecificação das taxas de juros europeias.",
+      "key_numbers": [
+        "Taxa terminal BCE (consenso de mercado): 3% ou mais",
+        "PMI composto zona do euro (expectativa): 52",
+        "PMI Alemanha (expectativa): acima de 55",
+        "PMI França (expectativa): abaixo de 50"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Clube FII News - Notícias para o Investidor de Fundos Imobiliários",
+      "source": "Clube FII News",
+      "link": "https://www.clubefiinews.com.br",
       "categorias": [
         "imobiliario"
       ],
-      "resumo": "O setor imobiliário global registrou queda de 5,33% no terceiro trimestre de 2026, subdesempenhando o mercado acionário mundial, impulsionado por pressões de juros e energia.",
-      "mecanismo": "A alta nos preços de energia e o aumento acentuado das taxas de juros globais elevaram o custo de capital, o que penalizou as empresas imobiliárias menores e mais sensíveis a juros, concentrando os ganhos apenas em grandes capitalizações e resultando no desempenho negativo do índice setorial.",
-      "implicacao": "Com o custo de capital em alta e a sensibilidade a juros pressionando o setor, a classe de ativos imobiliária tende a enfrentar valuations mais baixos e menor apetite de investidores, já que o aumento das taxas reduz a atratividade de ativos de renda fixa e de imóveis alavancados.",
-      "risco": "O cenário de alta de juros globais pode ser interrompido por uma desaceleração econômica mais rápida do que o esperado, o que forçaria cortes de taxas e reverteria a pressão negativa sobre o setor imobiliário.",
-      "proximo_evento": "A divulgação dos resultados financeiros do quarto trimestre de 2026 pelas empresas do setor imobiliário global, para verificar a resiliência dos lucros frente ao custo de capital elevado.",
+      "resumo": "O mercado de Fundos Imobiliários apresenta um cenário de divergência, com o índice Ifix em alta de 0,65% enquanto o setor enfrenta desafios operacionais, como a venda bilionária de escritórios e a concentração de inquilinos em grandes varejistas.",
+      "mecanismo": "A combinação de uma Selic projetada em 13,75% (Focus) e um prêmio de até 44% sobre o valor de mercado cria uma pressão de arbitragem: investidores buscam FIIs descontados na bolsa em vez de imóveis físicos, mas a liquidez de ativos como escritórios e a dependência de inquilinos específicos (como a Casas Bahia) geram volatilidade setorial e riscos de desvalorização pontual.",
+      "implicacao": "Com a Selic em patamar elevado (13,75%) e o setor imobiliário financeiro em saldo negativo de empregos, a classe de ativos de FIIs tende a sofrer com a compressão de margens e a dificuldade de captação, já que o custo de dívida alto e a incerteza sobre a qualidade dos inquilinos reduzem a atratividade para novos investidores de curto prazo.",
+      "risco": "A tese de desconto pode ser invalidada se a venda dos escritórios em São Paulo e Rio de Janeiro for concluída com sucesso, o que poderia aumentar a liquidez e a confiança no setor, ou se a nova desenvolvedora de galpões captar recursos rapidamente, alterando a dinâmica competitiva do segmento logístico.",
+      "proximo_evento": "Estreia da nova desenvolvedora de galpões rival da Ares, prevista para janeiro de 2027, e a divulgação dos próximos relatórios de gestão dos FIIs envolvidos nas vendas de escritórios e no caso JiveMauá.",
       "key_numbers": [
-        "Retorno do Índice Imobiliário (Q3 2026): -5.33%",
-        "Retorno do MSCI World (Q3 2026): 1.88%",
-        "Retorno da Coreia (Q3 2026): 16.87%",
-        "Retorno da Turquia (Q3 2026): -25.93%"
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.2%",
+        "PIB (crescimento no ano): 1.6974%",
+        "Prêmio de imóveis: 44%"
       ],
-      "sentiment": "down"
+      "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [
-      "Regras de stablecoins nos EUA podem impulsionar Circle e SoFi em direção a Treasurys.",
-      "PGIM Short Duration Multi-Sector Bond Fund publicou comentário do Q3 2026.",
-      "Franklin Municipal Ladder 5-20 Year SMA publicou comentário do Q3 2026."
-    ],
+    "renda_fixa": [],
     "acoes": [
-      "O Santander selecionou sete ações brasileiras para 2027, priorizando empresas de setores variados que possuem espaço para crescer sem depender fortemente de uma melhora da economia.",
-      "O Citi manteve a recomendação neutra para ações brasileiras, projetando uma valorização de apenas 11% do Ibovespa até dezembro de 2027.",
-      "O UBS BB identificou uma redução no apetite de investidores estrangeiros por bancos brasileiros, com rotação para outros mercados da América Latina, embora Itaú e BTG permaneçam no radar."
+      "Ações indianas encerraram o pregão em queda, com o índice Nifty 50 recuando 0,97%.",
+      "A ação da Cummins está em alta no mercado.",
+      "A ação da Valero Energy está em alta no mercado.",
+      "A ação da Applovin está em alta no mercado."
     ],
     "cripto": [
-      "Segundo a Galaxy, um Bitcoin que estava inativo há 15 anos se moveu em ritmo recorde.",
-      "A WisdomTree obteve alívio regulatório da SEC para ações de ETF tokenizadas.",
-      "O Banco da Inglaterra apresentou os termos finais para stablecoins em libras esterlinas.",
-      "O regulador da UE instou os usuários de criptomoedas a evitar provedores não autorizados."
+      "O CEO da Bybit afirma que as listagens de IA podem 'sugar o oxigênio' do mercado cripto por seis meses.",
+      "Hong Kong está utilizando CBDC no atacado para o comércio de derivativos fora do horário comercial.",
+      "Um desenvolvedor do Ethereum afirma que a pressa em adotar carteiras seguras contra quânticos não vale o risco.",
+      "Uma proposta da Aave busca reduzir o empréstimo de tokens, argumentando que os riscos superam a receita."
     ],
     "debentures": [],
     "exterior": [
-      "Ações asiáticas recuaram devido a preocupações com a IA e a perspectiva de um Federal Reserve mais hawkish.",
-      "O Secretário de Comércio dos EUA, Lutnick, defendeu a aplicação das regras sobre chips da Nvidia antes de uma audiência no Senado.",
-      "A TSMC escolheu o Texas para a construção de um novo campus de chips no valor de 22,6 bilhões de dólares, segundo o governador.",
-      "A Oracle subiu 10% em suas ações após o anúncio de seus resultados financeiros."
+      "O ouro subiu mais de 1% em recuperação, ignorando a valorização do dólar que encarece o metal.",
+      "As ações da Índia fecharam em queda, com o índice Nifty 50 recuando 0,97%.",
+      "No Japão, o crescimento da produção acelerou e a inflação amaciou, mas a confiança dos negócios enfraqueceu ainda mais.",
+      "A Imperial Brands subiu após supostamente rejeitar uma oferta da Altria e da Japan Tobacco.",
+      "A Imperial Brands subiu após supostamente rejeitar uma oferta da Altria e da Japan Tobacco."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O cenário de renda fixa global está sendo moldado pela persistência da inflação nos EUA e pela postura restritiva do Copom, que mantêm a Selic em 13,75% e pressionam o câmbio, enquanto a expectativa de cortes de juros em 2027 atrai gestores para o Ibovespa. Paralelamente, a modernização da infraestrutura de dívida com a tokenização de papéis comerciais na Europa e a potencial migração de stablecoins para Treasurys nos EUA indicam uma reestruturação nos fluxos de liquidez e custódia de ativos de renda fixa.",
-    "acoes": "O cenário para o Ibovespa em 2027 é marcado por divergências entre a expectativa de cortes na Selic, que sustentam a tese de alta do índice, e a cautela de bancos como o Citi, que apontam um desconto persistente e limitam a projeção de valorização. Enquanto o Santander destaca papéis com crescimento independente da macroeconomia, a rotação de capital estrangeiro para outros mercados da América Latina e a pressão inflacionária global, evidenciada pelo PPI dos EUA, continuam a pesar sobre o valuation dos ativos brasileiros.",
-    "cripto": "O cenário regulatório global está se consolidando com marcos específicos, como os termos finais do Banco da Inglaterra para stablecoins em libras e a autorização da SEC para ETFs tokenizados da WisdomTree, enquanto a União Europeia reforça a fiscalização contra provedores não autorizados. No mercado de ativos, a atividade de longo prazo no Bitcoin e a pressão de oferta do Ethereum, com a fila de saques de staking superando os depósitos, indicam uma dinâmica de liquidez complexa que interage com a persistência inflacionária nos EUA.",
-    "debentures": "O mercado de crédito privado europeu está em transição para a infraestrutura tokenizada, com a Euroclear e o banco central francês lançando papéis de dívida em um mercado de 322 bilhões de dólares. A atenção deve se concentrar nas primeiras emissões tokenizadas agendadas para esta semana, que contarão com a participação de oito emissores iniciais, incluindo o Crédit Agricole e a Bpifrance, utilizando a plataforma Pontes para liquidação com moeda digital de banco central no atacado.",
-    "exterior": "O mercado global enfrenta pressão combinada pela perspectiva de um Fed mais restritivo, que eleva o custo de capital e pressiona múltiplos, especialmente no setor de tecnologia e IA, como evidenciado pelas quedas na Ásia e na mínima da Nvidia. Enquanto isso, a geopolítica e a cadeia de suprimentos de semicondutores ganham destaque com a defesa das regras de exportação dos EUA e a expansão da TSMC no Texas, fatores que podem modular a resiliência do setor de hardware frente à cautela macroeconômica.",
-    "imobiliario": "O cenário atual é marcado pela penalização das empresas imobiliárias menores e mais sensíveis a juros devido à alta no custo de capital, concentrando ganhos apenas em grandes capitalizações. O próximo ponto de atenção é a divulgação dos resultados financeiros do quarto trimestre de 2026, que permitirá verificar a resiliência dos lucros do setor frente a esse ambiente de juros elevados."
+    "renda_fixa": "A atenção deve se concentrar na divulgação dos próximos índices de Gerentes de Compras (PMIs) da zona do euro, Alemanha e França, que atuarão como gatilho para a reprecificação das taxas de juros europeias. Esse movimento está ligado à leitura de que o crescimento econômico europeu é mais frágil do que o consenso sugere, o que pode incentivar o BCE a adotar uma postura mais expansionista e reduzir as taxas de curto prazo.",
+    "acoes": "O Ibovespa permanece sensível aos dados macroeconômicos dos EUA e da Europa, como os PMIs preliminares de dezembro, devido à liquidez reduzida no fim do ano e à incerteza fiscal brasileira. Enquanto o mercado local aguarda o IPC-S da segunda quadrissemana de dezembro, o movimento de alta em ações específicas de setores industriais e de tecnologia nos EUA, como Cummins, Valero Energy e Applovin, pode influenciar o apetite por risco global e o fluxo de capital para ativos brasileiros.",
+    "cripto": "O cenário combina a fragilidade técnica do Bitcoin, com liquidez reduzida e risco de queda para US$ 40.000, com a necessidade da Strategy de gerenciar seu caixa para recompras e dividendos. Enquanto isso, a atenção do mercado pode ser desviada por listagens de IA e a adoção de infraestrutura institucional, como o uso de CBDC em Hong Kong e ajustes de risco em protocolos DeFi como a Aave.",
+    "debentures": "",
+    "exterior": "O mercado global segue dividido entre a pressão de juros nos EUA, que sustenta a valorização do dólar e impacta commodities como o ouro, e a resiliência setorial de tecnologia e chips na Ásia. Enquanto isso, a dinâmica corporativa internacional, exemplificada pela rejeição de fusões no setor de tabaco, e os sinais mistos de atividade econômica no Japão adicionam variáveis de risco e oportunidade para os investidores.",
+    "imobiliario": "A combinação de uma Selic projetada em 13,75% e prêmios de arbitragem de até 44% sobre o valor de mercado continua pressionando a busca por FIIs descontados, embora a liquidez de ativos como escritórios e a dependência de inquilinos específicos gerem volatilidade setorial. O próximo evento a ser monitorado é a estreia da nova desenvolvedora de galpões rival da Ares, prevista para janeiro de 2027, além da divulgação dos relatórios de gestão dos FIIs envolvidos nas vendas de escritórios e no caso JiveMauá."
   },
-  "radar": "📊 Radar do Mercado · 16/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+9,02% na média) · que mais caiu: Consumer Services (-1,82%)\n• Ações líquidas da B3: média de -0,08% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,90%\n\n📈 Maiores altas — ações (top 20):\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +22,54% (R$ 0,87)\n• PMAM3 (PARANAPANEMA S.A.) +9,09% (R$ 0,12)\n• MOVI3 (MOVIDA PARTICIPACOES SA) +7,65% (R$ 5,91)\n• LIGT3 (LIGHT S.A.) +6,88% (R$ 2,64)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +5,83% (R$ 10,90)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +5,24% (R$ 11,65)\n• MLAS3 (GRUPO MULTI S.A.) +5,24% (R$ 2,21)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) +4,94% (R$ 1,70)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,89% (R$ 8,81)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) +3,64% (R$ 22,50)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +3,63% (R$ 10,28)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) +3,53% (R$ 4,11)\n• SMTO3 (SAO MARTINHO S.A.) +3,16% (R$ 15,65)\n• CEAB3 (CEA MODAS S.A.) +3,07% (R$ 7,71)\n• ORVR3 (ORIZON VALORIZACAO DE RESIDUOS) +3,02% (R$ 18,45)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +2,67% (R$ 4,62)\n• AZZA3 (AZZAS 2154 S.A.) +2,44% (R$ 14,27)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) +2,18% (R$ 10,30)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +2,10% (R$ 1,46)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +1,98% (R$ 1,03)\n📉 Maiores baixas — ações (top 20):\n• RAIZ55 (RAIZEN S.A.) -12,73% (R$ 0,14)\n• KEPL3 (KEPLER WEBER S.A.) -6,62% (R$ 7,48)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -5,93% (R$ 2,54)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -5,41% (R$ 0,35)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -4,25% (R$ 11,05)\n• ALPA4 (ALPARGATAS S.A.) -4,06% (R$ 10,41)\n• LAVV3 (LAVVI EMPREENDIMENTOS IMOBILIÁ) -3,99% (R$ 8,18)\n• GRND3 (GRENDENE S.A.) -3,99% (R$ 3,37)\n• POMO3 (MARCOPOLO S.A.) -3,73% (R$ 2,84)\n• SYNE3 (SYN PROP E TECH S.A.) -3,64% (R$ 2,65)\n• AMER3 (AMERICANAS S.A) -3,61% (R$ 3,47)\n• MTRE3 (MITRE REALTY EMPREENDIMENTOS E) -3,24% (R$ 2,99)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -3,17% (R$ 0,61)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -3,04% (R$ 4,15)\n• FLRY3 (FLEURY S.A.) -2,77% (R$ 21,03)\n• SUZB3 (SUZANO S.A.) -2,57% (R$ 48,47)\n• PRIO3 (PRIO S.A.) -2,46% (R$ 54,33)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) -2,44% (R$ 3,20)\n• NATU3 (NATURA COSMETICOS S.A.) -2,21% (R$ 3,98)\n• JHSF3 (JHSF PARTICIPACOES S.A.) -2,18% (R$ 9,41)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• CNES11 (FII CENESP) +5,39% (R$ 1,76)\n• FNOR11 (FNOR11) +4,29% (R$ 0,73)\n• LVBI11 (FII LVBI VBI — tijolo: logística) +2,09% (R$ 102,50)\n• GOLD11 (TREND OURO) +1,23% (R$ 22,14)\n• XINA11 (XPETFCHINA) +1,00% (R$ 7,07)\n• BODB11 (FIC FI BCNA) +1,00% (R$ 7,09)\n• GOLX11 (TREND OURO H) +1,00% (R$ 44,57)\n• PMIS11 (FII PMIS) +0,73% (R$ 6,90)\n• HGLG11 (FII HGLG PAX — tijolo: logística) +0,59% (R$ 142,70)\n• SMAL11 (ISHARES SMAL) +0,45% (R$ 98,59)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• TRXB11 (FII TRX R II) -6,63% (R$ 194,21)\n• VGRI11 (FII VGRI) -6,53% (R$ 4,58)\n• CPTS11 (FII CAPI SEC — papel) -3,76% (R$ 6,40)\n• GRUL11 (FII GRUL) -3,16% (R$ 7,35)\n• RZAG11 (FIAGRO RIZA AGRO IMOBILIÁRIO) -3,06% (R$ 7,29)\n• ETHE11 (ETHER HASH) -2,89% (R$ 23,20)\n• RBVA11 (FII RIOB VA) -2,85% (R$ 7,15)\n• XPSF11 (FII XP SELEC) -2,79% (R$ 5,58)\n• BITH11 (BITCOIN HASH) -2,74% (R$ 58,99)\n• VGIR11 (FII VALREIII — papel (CDI)) -2,71% (R$ 7,55)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -1,30%\n• Nasdaq (EUA): -0,87%\n• Dow Jones (EUA): -1,62%\n• Euro Stoxx 50 (Europa): -0,00%\n• Nikkei 225 (Japão): -1,00%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -1,57% (US$ 44,978)\n• Ethereum: +1,77% (US$ 1,408)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
+  "radar": "📊 Radar do Mercado · 16/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+9,02% na média) · que mais caiu: Consumer Services (-1,82%)\n• Ações líquidas da B3: média de -0,08% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,90%\n\n📈 Maiores altas — ações (top 20):\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +22,54% (R$ 0,87)\n• PMAM3 (PARANAPANEMA S.A.) +9,09% (R$ 0,12)\n• MOVI3 (MOVIDA PARTICIPACOES SA) +7,65% (R$ 5,91)\n• LIGT3 (LIGHT S.A.) +6,88% (R$ 2,64)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +5,83% (R$ 10,90)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +5,24% (R$ 11,65)\n• MLAS3 (GRUPO MULTI S.A.) +5,24% (R$ 2,21)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) +4,94% (R$ 1,70)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,89% (R$ 8,81)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) +3,64% (R$ 22,50)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +3,63% (R$ 10,28)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) +3,53% (R$ 4,11)\n• SMTO3 (SAO MARTINHO S.A.) +3,16% (R$ 15,65)\n• CEAB3 (CEA MODAS S.A.) +3,07% (R$ 7,71)\n• ORVR3 (ORIZON VALORIZACAO DE RESIDUOS) +3,02% (R$ 18,45)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +2,67% (R$ 4,62)\n• AZZA3 (AZZAS 2154 S.A.) +2,44% (R$ 14,27)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) +2,18% (R$ 10,30)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +2,10% (R$ 1,46)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +1,98% (R$ 1,03)\n📉 Maiores baixas — ações (top 20):\n• RAIZ55 (RAIZEN S.A.) -12,73% (R$ 0,14)\n• KEPL3 (KEPLER WEBER S.A.) -6,62% (R$ 7,48)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -5,93% (R$ 2,54)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -5,41% (R$ 0,35)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -4,25% (R$ 11,05)\n• ALPA4 (ALPARGATAS S.A.) -4,06% (R$ 10,41)\n• LAVV3 (LAVVI EMPREENDIMENTOS IMOBILIÁ) -3,99% (R$ 8,18)\n• GRND3 (GRENDENE S.A.) -3,99% (R$ 3,37)\n• POMO3 (MARCOPOLO S.A.) -3,73% (R$ 2,84)\n• SYNE3 (SYN PROP E TECH S.A.) -3,64% (R$ 2,65)\n• AMER3 (AMERICANAS S.A) -3,61% (R$ 3,47)\n• MTRE3 (MITRE REALTY EMPREENDIMENTOS E) -3,24% (R$ 2,99)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -3,17% (R$ 0,61)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -3,04% (R$ 4,15)\n• FLRY3 (FLEURY S.A.) -2,77% (R$ 21,03)\n• SUZB3 (SUZANO S.A.) -2,57% (R$ 48,47)\n• PRIO3 (PRIO S.A.) -2,46% (R$ 54,33)\n• HBSA3 (HIDROVIAS DO BRASIL S.A.) -2,44% (R$ 3,20)\n• NATU3 (NATURA COSMETICOS S.A.) -2,21% (R$ 3,98)\n• JHSF3 (JHSF PARTICIPACOES S.A.) -2,18% (R$ 9,41)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• CNES11 (FII CENESP) +5,39% (R$ 1,76)\n• FNOR11 (FNOR11) +4,29% (R$ 0,73)\n• LVBI11 (FII LVBI VBI — tijolo: logística) +2,09% (R$ 102,50)\n• GOLD11 (TREND OURO) +1,23% (R$ 22,14)\n• XINA11 (XPETFCHINA) +1,00% (R$ 7,07)\n• BODB11 (FIC FI BCNA) +1,00% (R$ 7,09)\n• GOLX11 (TREND OURO H) +1,00% (R$ 44,57)\n• PMIS11 (FII PMIS) +0,73% (R$ 6,90)\n• HGLG11 (FII HGLG PAX — tijolo: logística) +0,59% (R$ 142,70)\n• SMAL11 (ISHARES SMAL) +0,45% (R$ 98,59)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• TRXB11 (FII TRX R II) -6,63% (R$ 194,21)\n• VGRI11 (FII VGRI) -6,53% (R$ 4,58)\n• CPTS11 (FII CAPI SEC — papel) -3,76% (R$ 6,40)\n• GRUL11 (FII GRUL) -3,16% (R$ 7,35)\n• RZAG11 (FIAGRO RIZA AGRO IMOBILIÁRIO) -3,06% (R$ 7,29)\n• ETHE11 (ETHER HASH) -2,89% (R$ 23,20)\n• RBVA11 (FII RIOB VA) -2,85% (R$ 7,15)\n• XPSF11 (FII XP SELEC) -2,79% (R$ 5,58)\n• BITH11 (BITCOIN HASH) -2,74% (R$ 58,99)\n• VGIR11 (FII VALREIII — papel (CDI)) -2,71% (R$ 7,55)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -1,15%\n• Nasdaq (EUA): -1,18%\n• Dow Jones (EUA): -1,01%\n• Euro Stoxx 50 (Europa): -1,92%\n• Nikkei 225 (Japão): -1,11%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -1,17% (US$ 43,715)\n• Ethereum: -0,93% (US$ 1,367)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,3%"
 }
