@@ -1,235 +1,221 @@
 {
-  "gerado_em": "2026-12-18T16:56:21.463090+00:00",
+  "gerado_em": "2026-12-19T11:19:37.055007+00:00",
   "itens": [
     {
-      "title": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
+      "title": "Bolsas de Nova York fecham no azul em sessão com volume recorde de vencimento de opções",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-azul-em-sessao-com-volume-recorde-de-vencimento-de-opcoes-davs/",
       "categorias": [
-        "acoes",
         "exterior"
       ],
-      "resumo": "Wall Street opera mista sob forte volatilidade do 'triple witching', com o Nasdaq pressionado pela queda das ações da Micron após resultados que, apesar de recordes, não superaram as expectativas de receita.",
-      "mecanismo": "O vencimento recorde de US$ 7,6 trilhões em opções aumenta a volatilidade técnica do mercado, enquanto a reação negativa ao balanço da Micron ocorre porque a previsão de receita ficou apenas ligeiramente acima das estimativas, o que é interpretado como um teto de crescimento para o setor de memória, impactando negativamente o índice de tecnologia.",
-      "implicacao": "Com a pressão sobre o setor de tecnologia e a perspectiva de juros mais altos nos EUA, ativos de crescimento (growth) tendem a sofrer com o aumento do custo de capital, enquanto setores defensivos ou sensíveis a taxas de juros podem ganhar relativo destaque em carteiras globais.",
-      "risco": "A volatilidade do 'triple witching' pode gerar movimentos bruscos e não direcionais que invalidem leituras técnicas de curto prazo, além de a Micron poder recuperar o terreno se a demanda por chips de memória continuar acelerando além do previsto.",
-      "proximo_evento": "Reuniões do Federal Reserve em janeiro e março de 2027, onde o mercado já precifica altas de juros de 25 pontos-base.",
+      "resumo": "Os principais índices de Nova York encerraram a semana em alta, impulsionados pela recuperação do setor de tecnologia e pelo maior volume de vencimento de opções da história, que totalizou US$ 7,6 trilhões.",
+      "mecanismo": "A liquidez recorde do triple witching e a resiliência das ações de tecnologia, apesar de resultados mistos, sustentaram a alta dos índices; simultaneamente, o aumento dos juros no Japão para 1,5% e os comentários do Fed sobre inflação de IA reforçam a perspectiva de juros elevados globalmente, o que tende a pressionar múltiplos de crescimento e manter o custo de capital elevado, impactando negativamente a atratividade de ativos de risco em relação a renda fixa.",
+      "implicacao": "Com a manutenção de juros elevados globalmente e a volatilidade estrutural dos derivativos, o setor de tecnologia tende a apresentar maior dispersão de resultados, favorecendo empresas com margens robustas e fluxo de caixa forte, enquanto setores sensíveis a crédito, como varejo e imobiliário, enfrentam pressão sobre valuations devido ao custo de capital mais alto.",
+      "risco": "A tese de alta nos índices pode ser invalidada se a inflação impulsionada por investimentos em IA for mais persistente do que o esperado, forçando o Fed a adotar uma postura mais restritiva ou se os resultados corporais futuros confirmarem a desaceleração de demanda vista em empresas como a Nike.",
+      "proximo_evento": "Próximos relatórios trimestrais de grandes empresas de tecnologia e a próxima reunião do Federal Reserve (Fed) para definição da política monetária americana.",
       "key_numbers": [
-        "Vencimento de opções: US$ 7,6 trilhões",
-        "Queda das ações MU: 8,2%",
-        "Juros Fed (faixa atual): 4,0% a 4,25%",
-        "Lucro líquido Micron: US$ 47,21 bilhões"
+        "Volume de opções vencidas: US$ 7,6 trilhões",
+        "Juros do Banco do Japão: 1,5%",
+        "Variação semanal do Nasdaq: 5,51%",
+        "Variação semanal do S&P 500: 3,33%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/",
+      "categorias": [
+        "acoes"
+      ],
+      "resumo": null,
+      "mecanismo": "A aprovação do PLOA 2027 com meta fiscal de 0,5% do PIB e a avaliação negativa da IFI sobre a sustentabilidade da dívida reforçam a percepção de risco fiscal, o que eleva a prêmio de risco exigido pelo mercado e pressiona o custo de captação das empresas, especialmente as de capital intensivo e sensível a juros, como o setor de construção civil, que viu suas ações caírem significativamente.",
+      "implicacao": "Com a persistência do prêmio de risco fiscal e a Selic projetada em 13,75%, o setor de construção civil tende a enfrentar custos de captação mais elevados e menor demanda por crédito, pressionando seus papais, já que a incerteza fiscal desestimula o investimento e o financiamento imobiliário.",
+      "risco": "A sanção presidencial do orçamento ou novas sinalizações do Banco Central sobre a trajetória da Selic podem alterar a percep de risco fiscal e inverter a pressão sobre os setores sensível a juros.",
+      "proximo_evento": "Sanção presidencial do PLOA 2027 e divulgação dos dados de inflação (IPCA) e atividade econômica (PIB) de dezembro, além da próxima reunião do Copom.",
+      "key_numbers": [
+        "Selic (fim do ano): 13,75%",
+        "IPCA (fim do ano): 5,2%",
+        "Câmbio (R$/US$): 5,6603",
+        "Ibovespa: 165.061,41"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
+      "title": "Brent volta aos US$ 90 o barril e avança 6% na semana com tensões no Oriente Médio",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/petroleo-fecha-misto-mas-brent-avanca-6-na-semana-com-fluxos-do-oriente-medio-ameacados-davs/",
       "categorias": [
-        "acoes"
+        "exterior"
       ],
-      "resumo": "O Ibovespa opera em queda nesta sexta-feira, anulando os ganhos da semana, impulsionado pela cautela após a aprovação do Orçamento de 2027 e pelo impacto do maior vencimento de opções da história em Wall Street.",
-      "mecanismo": "A aprovação do PLOA 2027, que fixa a meta fiscal em 0,5% do PIB e prevê superávit primário de R$ 108,5 bilhões, reforça a disciplina fiscal, o que tende a reduzir o prêmio de risco soberano e sustenta a atratividade dos juros reais, alinhando-se com a mediana de 13,75% para a Selic no fim de 2026; simultaneamente, o 'triple witching' nos EUA aumenta a volatilidade global, pressionando o apetite por risco em mercados emergentes como o Brasil.",
-      "implicacao": "Com a confirmação da meta fiscal e a Selic projetada em 13,75%, o setor de bancos e instituições financeiras tende a se beneficiar, já que a manutenção de juros elevados preserva a margem de lucro e a rentabilidade dos ativos de crédito, enquanto a estabilidade cambial (dólar em R$ 5,68) reduz a pressão sobre setores importadores.",
-      "risco": "A escalada das tensões no Oriente Médio, com ataques a petroleiros, pode elevar o preço do petróleo e o risco geopolítico global, o que poderia reverter o fluxo de capitais para ativos de refúgio e pressionar o Ibovespa independentemente da melhora fiscal doméstica.",
-      "proximo_evento": "Sanção presidencial do Projeto de Lei Orçamentária Anual (PLOA) de 2027 e divulgação dos dados de inflação (IPCA) de dezembro, que podem ajustar as expectativas para a meta de 5,2% no ano.",
+      "resumo": null,
+      "mecanismo": "A escalada dos ataques físicos a navios comerciais no Golfo de Áden e no Mar Negro, atribuídos a atores como Rússia, Irã e Houthis, reduz a oferta disponível de petróleo no curto prazo e aumenta o prêmio de risco logístico, o que sustenta o preço do Brent acima de US$ 90, apesar de o WTI ter fechado em leve baixa, indicando que o movimento é mais especulativo e amplificado por algoritmos do que uma mudança estrutural de oferta e demanda.",
+      "implicacao": "Com a tensão logística elevando o prêmio de risco no petróleo, o setor de exploração e produção (E&P) e as transportes marítimos tendem a se beneficiar no curto prazo, já que a escassez de oferta e o aumento do custo de frete sustentam margens e preços, embora a sustentabilidade dependam da resolução diplomática dos conflitos.",
+      "risco": "A tese de alta de preços pode ser invalidada se a reunião diplomática resultar em um acordo de trégua ou normalização das rotas marítimas, eliminando o prêmio de risco e revertendo a pressão de oferta, ou se o excesso de oferta estrutural voltar a dominar o mercado, como alertado por analistas.",
+      "proximo_evento": "Reunião do ministro das Relações Exteriores da Alemanha, Johan Wadephul, para discutir a liberdade de navegação e a proteção das rotas comerciais marítimas no Oriente Médio e no Mar Negro.",
       "key_numbers": [
-        "Ibovespa: 164.632,89 pontos",
-        "Dólar: R$ 5,6797",
-        "Meta Fiscal 2027: 0,5% do PIB",
-        "Selic (Fim 2026): 13,75%"
+        "Brent: US$ 90,02",
+        "WTI: US$ 80,69",
+        "Ganho semanal Brent: 6,19%",
+        "Ganho semanal WTI: 4,52%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/dolar-ignora-preocupacoes-fiscais-e-fecha-em-queda-de-031-a-r-56603-davs/",
+      "categorias": [
+        "renda_fixa"
+      ],
+      "resumo": null,
+      "mecanismo": "A aprovação do Orçamento 2027 com meta de superávit de R$ 73,2 bilhões e a cautela gerada pela avaliação da IFI de que o pacote fiscal é insufível para estabilizar a dívida criam um teto de resistência para o câmbio; simultaneamente, a resistência do real à alta do DXY no exterior (que subiu 0,25%) sugere que o fluxo de remessas sazonais de fim de ano está sustentando a moeda, mantendo-a próxima da mediana de 5,60 do Focus, mas sem espaço para novas altas fortes.",
+      "implicacao": "Com a Selic projetada em 13,75% e a cautela fiscal mantendo o prêmio de risco elevado, ativos de renda Fixa indexados ao IPCA (especialmente os mais longos) tendem a ter liquidez reduzida e spreads maiores, pois o investidor exige compensação adicional pela incerteza sobre a trajetória da dívida, beneficiando menos os papões de curto prazo que são mais sensiveis a liquidez imediata.",
+      "risco": "Se o fluxo de remessas sazonais de fim de ano se inverter ou se houver nova sinalização de aperto fiscal mais agressivo que a prevista, a pressão de alta sobre o dólar pode se intensificar, invalidando a tese de consolidação e puxando o câmbio para cima.",
+      "proximo_evento": "Próximo Boletim Focus (semana de 22/12) e divulgação dos dados de fluxo de capitais e remessas de dezembro.",
+      "key_numbers": [
+        "Dólar: R$ 5,6603",
+        "Dólar (Focus): R$ 5,60",
+        "Selic (Focus): 13,75%",
+        "Superávit Orçamentário 2027: R$ 73,2 bilhões"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Day trade: Compre Direcional (DIRR3) e venda Usiminas (USIM5) para ganhar até 1,5% hoje (18), segundo a Ágora",
+      "title": "Ouro cai 1,5% após dirigentes do Fed reforçar perspectiva de juros elevados nos EUA; saldo da semana também é negativo",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/day-trade-compre-direcional-dirr3-e-venda-usiminas-usim5-para-ganhar-ate-15-hoje-18-segundo-a-agora-lils/",
+      "link": "https://www.moneytimes.com.br/ouro-18-12-26-lils/",
       "categorias": [
-        "acoes"
+        "renda_fixa",
+        "exterior"
       ],
-      "resumo": "A Ágora Investimentos sugere operações de day trade para a sexta-feira (18), indicando compra de ações como Direcional (DIRR3) e venda de Usiminas (USIM5), com alvos de lucro intradiário de até 1,5%.",
-      "mecanismo": "A recomendação baseia-se em análise técnica de curtíssimo prazo, onde os analistas identificam padrões gráficos que sugerem uma reversão ou continuação de tendência imediata; a compra de DIRR3 visa capturar um movimento de alta projetado em 1,46%, enquanto a venda de USIM5 busca lucrar com uma queda esperada de 1,52%, ambos com stops loss definidos para limitar perdas caso o preço se mova contra a posição.",
-      "implicacao": "Para o investidor de curto prazo, a atenção deve se voltar para a liquidez e volatilidade intradiária de pequenos e médios papéis, já que estratégias de day trade dependem de movimentos rápidos e precisos, enquanto o cenário macroeconômico com Selic projetada em 13,75% e IPCA em 5,2% mantém o custo de capital elevado, o que pode limitar a sustentabilidade de rallies prolongados em ativos de menor capitalização.",
-      "risco": "O principal risco é a ineficácia da análise técnica em dias de baixa liquidez ou notícias de última hora, onde o preço pode atingir o stop loss antes do alvo, resultando em perda de 0,65% a 0,76% conforme os parâmetros definidos, invalidando a tese de ganho intradiário.",
-      "proximo_evento": "O fechamento da sessão de hoje (18/12), quando as operações de day trade expiram e os resultados das posições abertas serão realizados, além da possível divulgação de novos dados econômicos ou notícias setoriais que possam alterar a volatilidade no pregão.",
+      "resumo": "O ouro recuou 1,52% nesta sexta-feira, acumulando perda semanal de 1,76%, após autoridades do Fed reforçarem a perspectiva de manutenção de juros elevados nos EUA devido a pressões inflacionárias ligadas a investimentos em IA.",
+      "mecanismo": "Declarações hawkish de dirigentes do Fed, como John Williams e Beth Hammack, indicam que a inflação persistente (impulsionada por custos de IA) exigirá taxas de juros mais altas por mais tempo; isso eleva o custo de oportunidade de manter ativos sem rendimento, como o ouro, e tende a fortalecer o dólar e os rendimentos dos Treasuries, pressionando o preço do metal para baixo no curto prazo.",
+      "implicacao": "Com a perspectiva de juros elevados nos EUA se mantendo, a classe de ativos de metais preciosos tende a enfrentar pressão de venda no curto prazo, já que o aumento dos rendimentos reais e a força do dólar tornam o ouro menos atrativo para investidores globais em busca de proteção contra inflação.",
+      "risco": "A tese de queda pode ser invalidada se os próximos dados de inflação (PCE) mostrarem desaceleração mais rápida que o esperado, levando o Fed a antecipar cortes de juros ou se houver uma desaceleração econômica abrupta nos EUA que force uma resposta de emergência do banco central.",
+      "proximo_evento": "Divulgação do índice de preços de gastos de consumo (PCE) dos EUA, prevista para a próxima semana, que é o principal indicador de inflação monitorado pelo Fed.",
       "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.2%",
-        "Ganho alvo DIRR3: 1.46%",
-        "Ganho alvo USIM5: 1.52%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Dólar fecha em queda de 1,72% com retorno do apetite por risco global",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-fecha-em-queda-de-172-a-r-56781-com-retorno-do-apetite-por-risco-global-davs/",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O dólar caiu 1,72% nesta quinta-feira, fechando a R$ 5,6781, impulsionado por um movimento global de retorno do apetite por risco e pelo enfraquecimento da moeda americana frente a outras divisas.",
-      "mecanismo": "O apetite global por risco, reforçado por declarações de Trump sobre chips e pela alta das bolsas de NY, pressionou o DXY para baixo, o que favoreceu o real; simultaneamente, o Relatório de Política Monetária do BC, ao reduzir a projeção de PIB para 2027 de 1,4% para 0,7% e manter a inflação projetada em 5,5% para 2026 (acima do teto da meta), sinaliza que a atividade fraca pode aliviar pressões inflacionárias, mas mantém a cautela sobre a trajetória dos juros, que segue elevada conforme a mediana do Focus de 13,75% para a Selic no fim do ano.",
-      "implicacao": "Com o dólar em queda e o retorno do apetite por risco, ativos de risco brasileiros, como ações de setores cíclicos e exportadores, tendem a se beneficiar da entrada de capital estrangeiro e da redução do prêmio de risco cambial, enquanto a manutenção de juros altos no Brasil (Selic projetada em 13,75%) continua a atrair fluxos para renda fixa de curto prazo.",
-      "risco": "A alta de juros nos EUA em janeiro ou uma piora no cenário fiscal brasileiro podem reverter o movimento, devolvendo o dólar para perto de R$ 5,80 e pressionando os ativos de risco locais.",
-      "proximo_evento": "A reunião do Federal Reserve (Fed) em janeiro, onde há 83% de probabilidade precificada de novo aumento de juros, e a divulgação dos próximos dados de inflação no Brasil.",
-      "key_numbers": [
-        "Dólar: R$ 5,6781",
-        "Queda do Dólar: 1,72%",
-        "Projeção PIB 2027 (BC): 0,7%",
-        "Selic (Focus): 13,75%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "Roubos de criptomoedas atingiram recorde de US$ 10 bilhões em 2026, impulsionados por avanços em IA e ataques norte-coreanos, enquanto o CEO da Bybit alerta que IPOs de gigantes de IA podem drenar capital do setor cripto nos próximos seis meses.",
-      "mecanismo": "A combinação de ataques cibernéticos sofisticados (com 86% das perdas atribuídas à Coreia do Norte) e a expectativa de listagem de empresas de IA como DeepSeek e OpenAI cria uma dinâmica de realocação de capital: investidores podem migrar de ativos cripto voláteis para ações de IA com fundamentos de receita, reduzindo a liquidez e a demanda por criptomoedas no curto prazo.",
-      "implicacao": "Com a percepção de risco cibernético elevado e a competição por capital com o setor de IA, a classe de ativos criptomoedas tende a enfrentar pressão de venda ou estagnação, já que o fluxo de capital institucional pode priorizar ações de tecnologia com maior liquidez e narrativa de crescimento regulado.",
-      "risco": "O cenário de drenagem de capital pode ser invalidado se os IPOs de IA não atingirem as expectativas de valuation ou se houver uma adoção massiva de infraestrutura CBDC (como em Hong Kong) que aumente a confiança institucional em ativos digitais.",
-      "proximo_evento": "Submissão do pedido de IPO da DeepSeek, prevista para 6 de fevereiro de 2027, e a entrada em vigor das novas regulamentações de tokens de segurança na Coreia do Sul em 4 de fevereiro de 2027.",
-      "key_numbers": [
-        "Roubos de cripto em 2026: US$ 10 bilhões",
-        "Perdas atribuídas à Coreia do Norte: US$ 8 bilhões",
-        "Valuation alvo da DeepSeek: US$ 250 bilhões",
-        "Ataques registrados: 350+"
+        "Ouro (fev): US$ 3.677,90/oz",
+        "Queda diária do ouro: 1,52%",
+        "Perda semanal do ouro: 1,76%",
+        "Prata (mar): US$ 43,139/oz"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "Grupos de defesa do setor cripto nos EUA estão abandonando a busca por novas leis abrangentes após a vitória democrata nas eleições de meio de termo, focando agora em educar os 117 novos congressistas e atuar via regulamentação federal.",
-      "mecanismo": "Com a perda do controle legislativo e a chegada de críticos históricos como Warren e Waters, a via legislativa (como o CLARITY Act) tornou-se inviável; o lobby migra para a educação de novos parlamentares e para a influência em regras executivas (rulemaking) para garantir a continuidade da indústria sem depender de votações partidárias, o que pode criar um ambiente regulatório mais estável, porém mais lento e burocrático.",
-      "implicacao": "A transição para um modelo de regulação por agências federais, em vez de leis do Congresso, tende a reduzir a volatilidade política imediata para ativos digitais, pois remove a incerteza de votações legislativas, mas pode aumentar a rigidez regulatória a médio prazo, impactando positivamente a percepção de segurança institucional para investidores institucionais.",
-      "risco": "A investigação anunciada pelos democratas sobre os negócios cripto da família Trump pode gerar um ambiente hostil e regulatório severo, invalidando a estratégia de 'depoliticização' e aumentando o risco de compliance para todo o setor.",
-      "proximo_evento": "Início da 120ª Sessão do Congresso dos EUA em 3 de janeiro de 2027 e a entrada em vigor do GENIUS Act em 18 de janeiro de 2027.",
+      "resumo": "A Binance suspendeu o processamento de transações envolvendo a KuCoin e outras 15 entidades após a adoção do 22º pacote de sanções da União Europeia contra a Rússia. A medida visa impedir o uso da plataforma para evasão de sanções, com exceções limitadas apenas para encerramento de relações existentes até janeiro de 2027.",
+      "mecanismo": "A inclusão de plataformas de criptoativos no pacote de sanções da UE força as exchanges globais a implementarem controles de conformidade rígidos para evitar penalidades, o que resulta no bloqueio imediato de fluxos de capital direcionados a essas entidades específicas, independentemente da jurisdição do usuário, criando uma barreira operacional direta para quem tentava usar esses canais.",
+      "implicacao": "Com o aumento da fragmentação regulatória e a restrição de liquidez em plataformas específicas, o setor de infraestrutura de criptoativos tende a ver uma migração de volume para exchanges com maior aderência a padrões de compliance globais, já que a incerteza regulatória penaliza ativos com dependência de canais de custódia ou transação menos transparentes.",
+      "risco": "A Binance não especificou se as medidas se aplicam globalmente ou apenas em jurisdições específicas, o que pode limitar o impacto real no volume de transações se a restrição for apenas nominal ou se houver rotas alternativas não sancionadas.",
+      "proximo_evento": "O prazo de 7 de janeiro de 2027, quando expira a janela de exceção para que usuários elegíveis finalizem transações necessárias para encerrar relações com os provedores sancionados.",
       "key_numbers": [
-        "Novos congressistas: 117",
-        "Início do Congresso: 03/01/2027",
-        "Vigência GENIUS Act: 18/01/2027"
+        "Pacote de sanções: 22º",
+        "Entidades listadas: 16",
+        "Prazo de exceção: 07/01/2027"
       ],
-      "sentiment": "neutral"
+      "sentiment": "down"
     },
     {
-      "title": "Wall Street surges, picking up momentum even as Micron drags down chip stocks",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "acoes",
+        "renda_fixa",
+        "cripto",
         "exterior"
       ],
-      "resumo": "As bolsas americanas registraram forte alta, ganhando fôlego no pregão, apesar de a queda nas ações da Micron ter pressionado o desempenho do setor de semicondutores.",
-      "mecanismo": "O avanço generalizado do mercado indica que o apetite por risco está prevalecendo sobre os fundamentos específicos do setor de chips, sugerindo que investidores estão priorizando a recuperação de índices amplos em detrimento da cautela com a cadeia de suprimentos de tecnologia, o que pode sustentar a liquidez em ativos de maior capitalização.",
-      "implicacao": "Com o mercado acionário em alta e o setor de chips apresentando divergência, a classe de ativos de tecnologia tende a manter volatilidade, já que a força dos índices amplos pode mascarar ajustes setoriais específicos, exigindo atenção à rotação de capital entre setores defensivos e de crescimento.",
-      "risco": "A alta do mercado pode ser revertida se os próximos relatórios trimestrais confirmarem uma desaceleração na demanda por semicondutores, invalidando a tese de que a fraqueza da Micron é um evento isolado.",
-      "proximo_evento": "Divulgação dos relatórios trimestrais das grandes empresas de tecnologia e semicondutores, que ocorrerão nas próximas semanas, para verificar se a fraqueza da Micron é isolada ou reflete uma desaceleração mais ampla no setor.",
+      "resumo": "O Banco do Japão elevou sua taxa de juros para 1,5%, o maior nível em 31 anos, enquanto o Bitcoin recuperou a marca de US$ 45.000 após uma queda intradiária.",
+      "mecanismo": "O aumento dos juros japoneses encarece o financiamento do 'carry trade' em ienes, forçando a liquidação de posições alavancadas em ativos de risco global, o que explica a pressão vendedora e as saídas de US$ 1,15 bilhão dos ETFs de Bitcoin nos últimos seis dias, apesar da recuperação técnica do ativo.",
+      "implicacao": "Com o custo de capital global subindo e a liquidez sendo drenada dos ETFs de criptoativos, a classe de ativos digitais tende a enfrentar volatilidade elevada e pressão de baixa, já que a redução do alavancamento forçada pela alta de juros japoneses e americanas diminui a demanda especulativa.",
+      "risco": "A tese de pressão vendedora pode ser invalidada se a recuperação das relações comerciais entre EUA e China gerar um fluxo de capital institucional robusto que supere o efeito da liquidação do carry trade.",
+      "proximo_evento": "Novas reuniões do Banco do Japão e do Federal Reserve para avaliar a continuidade do ciclo de alta de juros e seus impactos na liquidez global.",
       "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.2%",
-        "Câmbio R$/US$ (fim do ano): 5.6%",
-        "PIB (crescimento no ano): 1.6974%"
+        "Juros do Japão: 1,5%",
+        "Bitcoin: US$ 45.167",
+        "Saídas de ETFs BTC: US$ 1,15 bilhão",
+        "Capitalização de mercado cripto: US$ 1,66 trilhão"
       ],
-      "sentiment": "up"
+      "sentiment": "down"
     },
     {
-      "title": "Thoughts From The Municipal Bond Desk",
+      "title": "BRT Apartments' Leverage Is A Problem As Market Conditions Weaken (Downgrade)",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4979034-thoughts-from-municipal-bond-desk?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O Fed elevou os juros em 25 bps e projetou mais dois aumentos para 2027, mas a qualidade de crédito dos títulos municipais deve se manter estável, com poucas rebaixamentos esperados apesar da pressão orçamentária.",
-      "mecanismo": "O aumento da taxa de juros pelo Fed reflete a persistência da inflação, o que encarece o custo de captação para governos locais; contudo, a resiliência do crédito municipal é sustentada pelo crescimento projetado de 5% a 7% na receita de impostos estaduais em 2027 e por reservas acima dos níveis pré-pandemia, o que mitiga o risco de default mesmo com a desaceleração do crescimento das receitas municipais (2,0% vs inflação de 2,8%).",
-      "implicacao": "Com a perspectiva de juros mais altos por mais tempo, a classe de ativos de títulos municipais tende a atrair investidores em busca de proteção fiscal e renda, já que a qualidade de crédito estável e a demanda sólida devem sustentar os preços, embora o custo de emissão de novas dívidas aumente.",
-      "risco": "A tese de estabilidade de crédito pode ser invalidada se a desaceleração das receitas municipais for mais acentuada que o projetado ou se os custos de infraestrutura e obrigações de pensão superarem as reservas acumuladas, forçando uma onda de rebaixamentos de rating.",
-      "proximo_evento": "Próxima reunião do FOMC para avaliação da trajetória de juros e divulgação dos dados de receita tributária municipal e estadual do primeiro trimestre de 2027.",
-      "key_numbers": [
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.2%",
-        "Crescimento receita estadual 2027: 5%-7%",
-        "Crescimento receita municipal 2027: 2.0%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "VICI Properties: Don't Miss Out On This 8% Yield Now",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4979005-vici-properties-dont-miss-out-on-this-8-percent-yield-now?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4979142-brt-apartments-leverage-is-a-problem-as-market-conditions-weaken-downgrade?source=feed_all_articles",
       "categorias": [
         "imobiliario"
       ],
-      "resumo": "A VICI Properties elevou seu dividendo pelo oitavo ano consecutivo, mantendo alavancagem líquida abaixo da meta e preservando a classificação de crédito BBB- com perspectiva estável, o que sugere que o desconto atual de 26% em relação ao valor justo pode refletir pessimismo excessivo do mercado.",
-      "mecanismo": "O aumento contínuo do dividendo é sustentado por contratos de arrendamento indexados à inflação e pela expansão para setores além do entretenimento, o que gera fluxo de caixa previsível e resiliente; essa solidez operacional permite que a empresa mantenha a alavancagem sob controle, protegendo a nota de crédito e sustentando a tese de que o desconto de 26% ao valor justo representa uma oportunidade de valorização, especialmente em um cenário onde a Selic projetada para 13,75% no Brasil e a inflação de 5,2% indicam um ambiente global de juros elevados que tende a pressionar múltiplos, mas favorece ativos com proteção inflacionária e renda fixa embutida.",
-      "implicacao": "Em um ambiente de juros elevados e inflação persistente, o setor de REITs de arrendamento líquido (net lease) tende a se destacar como classe de ativo defensiva, pois os contratos indexados à inflação protegem o poder de compra dos dividendos e a baixa alavancagem reduz a sensibilidade ao custo de capital, atraindo investidores que buscam renda estável sem a volatilidade de ações cíclicas.",
-      "risco": "A tese pode ser invalidada se a expansão para novos setores enfrentar resistência regulatória ou se a alavancagem líquida subir acima da faixa-alvo, comprometendo a perspectiva estável da nota de crédito e forçando um corte no dividendo.",
-      "proximo_evento": "Próxima divulgação trimestral de resultados e confirmação da manutenção do programa de recompra de ações de US$ 2 bilhões.",
+      "resumo": null,
+      "mecanismo": "O aumento dos custos de juros e de propriedade está comprimindo a lucratividade e o fluxo de caixa da empresa, apesar da alta de aluguels e boa ocunpção; como a alavancagem líquida da BRT é superior à de quatro de seus cinco pares e seu múltiplo EV/EBITDA projetado é o mais alto do grupo, a empresa está vulnerável a um novo aumento de custos de refinanciamento, especialmente se a desacelaração do mercado residencial pressionar a demanda por imóveis residenciais.",
+      "implicacao": "Com a Selic projetada em 13,75% e o IPCA em 5,2% para o fim de 2026, o custo de capital elevado tende a penalizar o setor de imóveis residenciais (REITs) com alta alavancagem, pois o aumento dos juros encarece o refinanciamento da dívida e reduz a margem de lucro, tornando esses ativos menos atrativos em relação a pares com estrutura de capital mais conservadora.",
+      "risco": "A tese de rebaixamento pode ser invalidada se a BRT conseguir refinanciar sua dívida a taxas mais baixas do que o esperado ou se a demanda por imóveis residenciais se mostrar mais resiliente à desacelaração do mercado residencial do que o previsto.",
+      "proximo_evento": "Próximo relatório trimestral da BRT para verificar a evolução do fluxo de caixa e a gestão da dívida, além de possíveis anúncios de novas aquisições.",
       "key_numbers": [
-        "Desconto ao valor justo: 26%",
-        "Retorno total projetado até dez/2027: 47%",
-        "Programa de recompra: US$ 2 bilhões",
-        "Anos consecutivos de aumento de dividendo: 8"
+        "Selic (fim de 2026): 13,75%",
+        "IPCA (fim de 2026): 5,2%",
+        "Pares com alavancagem inferior: 4 de 5",
+        "Múltiplo EV/EBITDA projetado: acima dos 5 pares diretos"
       ],
-      "sentiment": "up"
+      "sentiment": "down"
     },
     {
-      "title": "Notícias de Agências Bancárias de Fundos Imobiliários",
-      "source": "Clube FII News",
-      "link": "https://www.clubefiinews.com.br/agencias-bancarias",
+      "title": "Notícias sobre investimentos e o mercado financeiro",
+      "source": "Bora Investir",
+      "link": "https://borainvestir.b3.com.br/noticias/",
       "categorias": [
-        "imobiliario"
+        "acoes"
       ],
-      "resumo": "O texto apresentado é apenas um aviso legal padrão do Clube FII News, informando que o conteúdo é informativo e não constitui recomendação de investimento.",
-      "mecanismo": "Não há mecanismo causal de mercado descrito, pois o texto não contém notícias, dados econômicos ou eventos corporativos, limitando-se a uma cláusula de isenção de responsabilidade.",
-      "implicacao": "Como não há informação fundamental ou técnica, não há implicação direta para setores ou classes de ativos, servindo apenas como contexto de compliance para as próximas publicações.",
-      "risco": "O risco principal é a confusão do investidor ao interpretar a ausência de dados como neutralidade de mercado, quando na verdade trata-se apenas de um aviso legal sem conteúdo analítico.",
-      "proximo_evento": "Não há próximo evento específico derivado deste texto; o investidor deve aguardar a publicação de notícias concretas sobre agências bancárias de FIIs.",
-      "key_numbers": [],
+      "resumo": null,
+      "mecanismo": "A estabilidade do índice e a leve desvalorização do dólar refletem a cautela do mercado aguardando a confirmação das contas públicas e indicadores econômicos, o que mantém o fluxo de capital neutro e evita movimentos brusivos de alta ou baixa, sustentando a mediana de inflação em 5,2% e câmbio em R$ 5,65 projetadas pelo Focus.",
+      "implicacao": "Com a inflação projetada em 5,2% e a Selic em 13,75%, o setor de defensivos e commodities tende a se beneficiar da estabilidade cambial, já que a previsabilidade macro reduz a volatilidade de preços e favorece ativos menos sensivos a juros de curto prazo.",
+      "risco": "A confirmação de défits maiores que o esperado nas contas públicas ou uma surpresa inflacionista acima da mediana de 5,2% poderia reverter a estabilidade e pressionar o dólar para cima, invalidando a tese de neutralidade.",
+      "proximo_evento": "Divulgação das contas públicas e dados econômicos nacionais que estavam no radar para a sexta-feira (18/12).",
+      "key_numbers": [
+        "Selic: 13,75%",
+        "IPCA: 5,2%",
+        "Câmbio: R$ 5,65",
+        "PGB: 1,6974%"
+      ],
       "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
     "renda_fixa": [
-      "A Seeking Alpha publicou uma matéria com o título 'What Do CFOs Expect For Prices During 2027?', mas o resumo fornecido não contém detalhes específicos sobre as expectativas dos CFOs."
+      "A BNY New York AMT Free Municipal Bond Fund publicou seu comentário do terceiro trimestre de 2026.",
+      "A Allspring Short-Term Municipal Bond Fund publicou seu comentário do terceiro trimestre de 2026.",
+      "Foi publicado o comentário 'High Yields, High Quality: Positioning For 2027'."
     ],
     "acoes": [
-      "A Nvidia viveu um ano de 2026 turbulento, marcado pela transição da euforia para a ansiedade em relação à inteligência artificial.",
-      "Um analista sugere que a Nvidia pode gerar mais receita alugando seus chips de IA do que vendendo-os."
+      "O Safra rebaixou a recomendação da Caixa Seguridade (CXSE3) de compra para neutra, argumentando que a ação está cara, mas aumentou o preço-alvo de R$ 20 para R$ 21.",
+      "O mercado de ações fechou em alta pelo terceiro dia consecutivo, embora a Micron tenha pesado sobre o rali do setor de chips.",
+      "A SEC descartou uma regra de negociação de ações de décadas em uma grande reforma do mercado.",
+      "O relatório da Seeking Alpha descreve a Alphabet como mal compreendida, pouco amada e em promoção para o Natal."
     ],
     "cripto": [
-      "Block concordou em pagar uma multa de 964 milhões de dólares por falhas no combate à lavagem de dinheiro no Cash App.",
-      "Coinbase entrou no mercado australiano oferecendo futuros perpétuos para varejo, seguindo o exemplo da OKX.",
-      "Bitget obteve uma licença em Dubai para operar com negociação de criptomoedas à vista e com margem.",
-      "OKX atribuiu o aumento de volume na Europa à oferta de derivativos regulados."
+      "Bittensor implementou uma atualização para assinatura resistente a quântica com um 'interruptor de emergência'.",
+      "O Parlamento Francês aprovou o orçamento de 2027 sem a inclusão de imposto sobre a troca de stablecoins.",
+      "A staff da SEC concedou alívio regulatório para a tokenização de ações da Bullish e Equiniti.",
+      "A Aave está avaliando uma contribuição de US$ 53 milhões do tesouro para quitar a dívida da Kelp na Ethereum."
     ],
     "debentures": [],
     "exterior": [
-      "A Nvidia viveu um ano de 2026 turbulento, marcado pela transição da euforia para a ansiedade em relação à inteligência artificial.",
-      "Um analista sugere que a Nvidia pode gerar mais receita alugando seus chips de IA do que vendendo-os.",
-      "A Micron recebeu um rebaixamento de classificação, sendo descrita como o primeiro de muitos desapontamentos.",
-      "A Microsoft recebeu uma elevação de classificação para 'Strong Buy', destacando-se por um perfil de risco-retorno particularmente atraente."
+      "A SEC descartou uma regra de negociação de ações com décadas de existência em uma grande reforma do mercado.",
+      "Um artigo do Seeking Alpha destaca três grandes questões que estão moldando os mercados globais em 2027."
     ],
-    "imobiliario": [
-      "Gaming and Leisure Properties oferece rendimentos de dividendos que superam a inflação, com exposição estratégica a regiões e ao setor industrial."
-    ]
+    "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O cenário de renda fixa permanece marcado pela tensão entre a fraqueza da atividade econômica, que reduziu a projeção de PIB para 2027, e a persistência da inflação acima do teto da meta, mantendo a Selic em patamares elevados conforme a mediana do Focus. Enquanto isso, no exterior, o aumento das taxas pelo Fed e a pressão sobre o custo de captação de governos locais exigem atenção à resiliência do crédito municipal, sustentada por reservas robustas e crescimento projetado de receitas tributárias.",
-    "acoes": "O mercado brasileiro segue sensível à disciplina fiscal, com a aprovação do PLOA 2027 e a meta de superávit primário sustentando a atratividade dos juros reais, enquanto a volatilidade global é impulsionada pelo 'triple witching' nos EUA. No setor de tecnologia, a atenção se volta para a Nvidia, cuja dinâmica de 2026 oscilou entre euforia e ansiedade, e para a possibilidade de o modelo de negócio baseado no aluguel de chips de IA superar as vendas diretas, impactando o apetite por risco em ativos de maior capitalização.",
-    "cripto": "A categoria apresenta uma dinâmica de tensão entre a expansão agressiva de plataformas globais em novos mercados regulados, como Austrália, Dubai e Europa, e o endurecimento das sanções contra falhas de conformidade, exemplificado pela multa bilionária imposta à Block. Enquanto o lobby cripto nos EUA se adapta à nova realidade legislativa com foco em regras executivas, a entrada de grandes players em jurisdições com licenças específicas sugere uma consolidação do setor em torno da conformidade regulatória como diferencial competitivo.",
+    "renda_fixa": "O cenário de renda Fixa segue marcado pela cautela com a insuficiência do pacote fiscal para estabilizar a dívida e pela perspectiva de juros elevados por mais tempo nos EUA, o que pressiona os rendimentos e o custo de oportunidade dos ativos. A atenção deve se voltar para o Boletim Focus da semana de 22/12 e a divulgação dos dados de fluxo de capitais e remessas de dezembro, além da divulgação do índice PCE dos EUA na próxima semana.",
+    "acoes": "O cenário local permanece marcado pela cautela fiscal, com o mercado aguardando a sanção presidencial do PLOA 2027 e a divulgação dos dados de inflação (IPCA) e atividade econômica (PIB) de dezembro, além da próxima reunião do Copom. Enquanto isso, o fluxo de capital mantém-se neutro, sustentando a mediana de inflação em 5,2% e o câmbio em R$ 5,65, refletindo a estabilidade do índice e a leve desvalorização do dólar. No âmbito corporativo, a reclassificação da Caixa Seguridade para neutra pelo Safra, apesar do aumento do preço-alvo, sinaliza uma avaliação de que o papel está caro, o que pode influenciar a percepção de risco em outras ações do setor financeiro.",
+    "cripto": "A atenção deve se concentrar na interseção entre a liquidez global pressionada pelo carry trade e as novas barreiras regulatórias, como o prazo de 7 de janeiro de 2027 para o encerramento de transações com entidades sancionadas na UE. Paralelamente, monitorar como as decisões de conformidade da SEC e as mudanças de infraestrutura de segurança nas redes de criptoativos impactam a estabilidade dos protocolos e a execução orçamentaria em jurisdições como a França.",
     "debentures": "",
-    "exterior": "O mercado está em um ponto de inflexão onde a volatilidade técnica do 'triple witching' e a cautela com a cadeia de suprimentos de chips, evidenciada pela fraqueza da Micron, contrastam com o otimismo renovado em grandes nomes como Microsoft e a potencial mudança de modelo de negócio da Nvidia. A atenção deve se concentrar na capacidade do apetite por risco de sustentar a liquidez em ativos de maior capitalização enquanto o setor de semicondutores enfrenta revisões de expectativas, com o mercado já precificando altas de juros de 25 pontos-base nas reuniões do Federal Reserve de janeiro e março de 2027.",
-    "imobiliario": "O mercado de fundos imobiliários e ativos de renda continua a destacar a importância de fluxos de caixa previsíveis e proteção contra a inflação, como visto na tese de valorização de ativos com contratos indexados e na oferta de rendimentos acima da inflação em propriedades de lazer e industriais. Investidores devem monitorar a sustentabilidade desses dividendos e a resiliência operacional das empresas, especialmente em um cenário de juros elevados que pressiona múltiplos, mas favorece ativos com renda fixa embutida e alavancagem controlada."
+    "exterior": "O mercado global enfrenta a pressão combinada de juros elevados nos EUA e no Japão, que encarecem o custo de capital e forçam a liquidação de posições alavancadas, enquanto a volatilidade no setor de energia persiste devido a tensões geopolíticas no Oriente Médio. A reforma regulatória da SEC e as incertezas estruturais para 2027 adicionam camadas de risco à já desafiadora perspectiva de inflação persistente e política monetária restritiva.",
+    "imobiliario": "Acompanhar a evolução do fluxo de caixa e a gestão da dívida da BRT no seu relatório trimestral, bem como possíveis anúncios de novas aquisições. Monitorar como o aumento dos custos de juros e de propriedade continua comprimindo a lucratividade e a vulnerabilidade da empresa a novos custos de refinanciamento, especialmente sob pressão de desacelaração do mercado residencial."
   },
-  "radar": "📊 Radar do Mercado · 18/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+2,61% na média) · que mais caiu: Commercial Services (-2,50%)\n• Ações líquidas da B3: média de -0,28% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,47%\n\n📈 Maiores altas — ações (top 20):\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +8,11% (R$ 0,80)\n• RAIZ55 (RAIZEN S.A.) +6,64% (R$ 0,13)\n• CEAB3 (CEA MODAS S.A.) +5,58% (R$ 8,13)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +4,88% (R$ 0,43)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) +4,69% (R$ 0,67)\n• MGLU3 (MAGAZINE LUIZA S.A.) +4,20% (R$ 9,17)\n• GMAT3 (GRUPO MATEUS S.A.) +4,08% (R$ 4,34)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +3,96% (R$ 7,62)\n• LREN3 (LOJAS RENNER S.A.) +3,31% (R$ 9,04)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +3,21% (R$ 4,83)\n• PINE4 (BCO PINE S.A.) +2,53% (R$ 10,93)\n• SBFG3 (GRUPO SBF SA) +2,33% (R$ 3,96)\n• MOVI3 (MOVIDA PARTICIPACOES SA) +2,13% (R$ 6,22)\n• POMO3 (MARCOPOLO S.A.) +2,07% (R$ 2,96)\n• SUZB3 (SUZANO S.A.) +1,99% (R$ 47,60)\n• RIAA3 (GUARARAPES CONFECCOES S.A.) +1,92% (R$ 5,31)\n• AZZA3 (AZZAS 2154 S.A.) +1,80% (R$ 14,14)\n• PETR3 (PETROLEO BRASILEIRO S.A. PETRO) +1,53% (R$ 45,80)\n• NATU3 (NATURA COSMETICOS S.A.) +1,48% (R$ 4,12)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +1,40% (R$ 1,45)\n📉 Maiores baixas — ações (top 20):\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) -10,12% (R$ 9,77)\n• CSED3 (CRUZEIRO DO SUL EDUCACIONAL S.) -7,60% (R$ 3,16)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) -5,47% (R$ 4,84)\n• TEND3 (CONSTRUTORA TENDA S.A.) -5,39% (R$ 16,14)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) -4,81% (R$ 4,35)\n• MEAL3 (INTERNATIONAL MEAL COMPANY ALI) -3,75% (R$ 0,77)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -3,57% (R$ 4,05)\n• ABEV3 (AMBEV S.A.) -3,00% (R$ 14,87)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) -2,86% (R$ 1,02)\n• KEPL3 (KEPLER WEBER S.A.) -2,83% (R$ 7,20)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -2,81% (R$ 5,54)\n• CASH3 (MÉLIUZ S.A.) -2,78% (R$ 3,50)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) -2,76% (R$ 16,23)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -2,72% (R$ 60,42)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -2,71% (R$ 3,95)\n• USIM5 (USINAS SID DE MINAS GERAIS S.A) -2,60% (R$ 4,50)\n• LWSA3 (LWSA S.A.) -2,52% (R$ 3,10)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -2,35% (R$ 21,19)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -2,26% (R$ 11,23)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) -2,16% (R$ 8,14)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• RECR11 (FUNDO DE INVESTIMENTO IMOBILIÁ — papel) +11,61% (R$ 50,28)\n• EBIT11 (EMPIRICUS TEVA BITCOIN FUNDO D) +3,69% (R$ 42,41)\n• FNAM11 (FNAM11) +2,50% (R$ 0,82)\n• MCCI11 (FUNDO DE INVESTIMENTO IMOBILIÁ) +2,24% (R$ 83,06)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) +2,23% (R$ 7,34)\n• LVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: logística) +2,09% (R$ 102,50)\n• RZAG11 (FIAGRO RIZA AGRO IMOBILIÁRIO) +2,08% (R$ 7,35)\n• CPTS11 (CAPITÂNIA SECURITIES II FUNDO  — papel) +2,05% (R$ 6,47)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +1,90% (R$ 85,60)\n• RBRX11 (PATRIA PLUS MULTIESTRATÉGIA RE) +1,87% (R$ 5,99)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• BITI11 (IT NOW BLOOMBERG GALAXY BITCOI) -3,98% (R$ 22,93)\n• OUJP11 (OURINVEST JPP FUNDO DE INVESTI) -2,75% (R$ 53,00)\n• FNOR11 (FNOR11) -2,53% (R$ 0,77)\n• EXES11 (EXES FUNDO DE INVESTIMENTO IMO) -2,09% (R$ 9,35)\n• AGRI11 (BB ETF IAGRO-FFS B3 FUNDO DE Í) -1,79% (R$ 38,51)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -1,58% (R$ 57,78)\n• GOLX11 (TREND ETF B3 OURO CLASSE DE ÍN) -1,54% (R$ 44,09)\n• COIN11 (BUENA VISTA NEOS BITCOIN HIGH ) -1,52% (R$ 25,98)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) -1,38% (R$ 21,42)\n• QBTC11 (QR CME CF BITCOIN REFERENCE RA) -1,21% (R$ 15,57)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +1,47%\n• Nasdaq (EUA): +1,37%\n• Dow Jones (EUA): +1,70%\n• Euro Stoxx 50 (Europa): +1,22%\n• Nikkei 225 (Japão): +2,99%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,67% (US$ 45,520)\n• Ethereum: +4,09% (US$ 1,494)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,2%"
+  "radar": "📊 Radar do Mercado · 19/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Non-Energy Minerals (+1,57% na média) · que mais caiu: Consumer Services (-2,97%)\n• Ações líquidas da B3: média de -0,40% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,74%\n\n📈 Maiores altas — ações (top 20):\n• PMAM3 (PARANAPANEMA S.A.) +18,18% (R$ 0,13)\n• RAIZ55 (RAIZEN S.A.) +11,74% (R$ 0,14)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +7,32% (R$ 0,44)\n• NATU3 (NATURA COSMETICOS S.A.) +4,19% (R$ 4,23)\n• PINE4 (BCO PINE S.A.) +4,03% (R$ 11,09)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +3,68% (R$ 7,60)\n• CSNA3 (CIA SIDERURGICA NACIONAL) +3,36% (R$ 2,77)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +3,18% (R$ 10,99)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +2,80% (R$ 1,47)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +2,56% (R$ 4,80)\n• GMAT3 (GRUPO MATEUS S.A.) +2,40% (R$ 4,27)\n• LREN3 (LOJAS RENNER S.A.) +2,29% (R$ 8,95)\n• ORVR3 (ORIZON VALORIZACAO DE RESIDUOS) +2,06% (R$ 18,79)\n• VTRU3 (VITRU EDUCAÇÃO S.A) +2,03% (R$ 13,58)\n• SIMH3 (SIMPAR S.A.) +1,94% (R$ 5,26)\n• CSAN3 (COSAN S.A.) +1,90% (R$ 3,21)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +1,90% (R$ 1,07)\n• CEAB3 (CEA MODAS S.A.) +1,82% (R$ 7,84)\n• SUZB3 (SUZANO S.A.) +1,78% (R$ 47,50)\n• MGLU3 (MAGAZINE LUIZA S.A.) +1,70% (R$ 8,95)\n📉 Maiores baixas — ações (top 20):\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) -9,75% (R$ 9,81)\n• TEND3 (CONSTRUTORA TENDA S.A.) -7,39% (R$ 15,80)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) -6,84% (R$ 4,77)\n• CSED3 (CRUZEIRO DO SUL EDUCACIONAL S.) -6,43% (R$ 3,20)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) -6,35% (R$ 4,28)\n• LWSA3 (LWSA S.A.) -5,03% (R$ 3,02)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -4,93% (R$ 59,05)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -3,81% (R$ 4,04)\n• KEPL3 (KEPLER WEBER S.A.) -3,78% (R$ 7,13)\n• EZTC3 (EZ TEC EMPREEND. E PARTICIPACO) -3,52% (R$ 9,33)\n• RADL3 (RAIA DROGASIL S.A.) -3,33% (R$ 15,98)\n• VBBR3 (VIBRA ENERGIA S.A.) -3,24% (R$ 31,93)\n• MDNE3 (MOURA DUBEUX ENGENHARIA S/A) -3,18% (R$ 16,16)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -3,17% (R$ 0,61)\n• LAVV3 (LAVVI EMPREENDIMENTOS IMOBILIÁ) -3,15% (R$ 8,30)\n• CASH3 (MÉLIUZ S.A.) -3,06% (R$ 3,49)\n• ABEV3 (AMBEV S.A.) -2,94% (R$ 14,88)\n• CYRE3 (CYRELA BRAZIL REALTY S.A.EMPRE) -2,83% (R$ 19,94)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -2,81% (R$ 1,73)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -2,81% (R$ 21,09)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• RECR11 (FUNDO DE INVESTIMENTO IMOBILIÁ — papel) +11,92% (R$ 50,42)\n• VGIR11 (VALORA CRI CDI FUNDO DE INVEST — papel (CDI)) +5,71% (R$ 7,59)\n• EBIT11 (EMPIRICUS TEVA BITCOIN FUNDO D) +4,91% (R$ 42,91)\n• GRUL11 (ICATU VANGUARDA GRU  LOGÍSTICO) +4,87% (R$ 7,53)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +4,15% (R$ 81,34)\n• BBOI11 (BB ETF ÍNDICE FUTURO DE BOI GO) +3,98% (R$ 12,79)\n• GARE11 (GUARDIAN REAL ESTATE FUNDO DE ) +3,85% (R$ 7,83)\n• KNUQ11 (KINEA UNIQUE HY CDI FUNDO DE I) +2,73% (R$ 93,97)\n• IVVB11 (ISHARES S&amp;P 500 CLASSE DE ÍNDI) +2,44% (R$ 471,22)\n• PVBI11 (FUNDO DE INVESTIMENTO IMOBILIÁ — tijolo: lajes) +2,24% (R$ 58,49)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -5,06% (R$ 0,75)\n• SOLH11 (HASHDEX NASDAQ SOLANA FUNDO DE) -3,59% (R$ 8,87)\n• BDIF11 (BTG PACTUAL DÍVIDA INFRA FIF E) -2,14% (R$ 60,85)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -1,39% (R$ 34,15)\n• BITH11 (HASHDEX NASDAQ BITCOIN REFEREN) -1,23% (R$ 57,99)\n• GOLX11 (TREND ETF B3 OURO CLASSE DE ÍN) -1,21% (R$ 44,24)\n• GOLD11 (TREND ETF LBMA OURO CLASSE DE ) -1,20% (R$ 21,46)\n• VRTM11 (FATOR VERITÀ MULTIESTRATÉGIA F) -1,05% (R$ 4,71)\n• ETHE11 (HASHDEX NASDAQ ETHEREUM REFERE) -1,05% (R$ 24,51)\n• TRXF11 (TRX REAL ESTATE FUNDO DE INVES — renda urbana) -1,05% (R$ 47,00)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +1,46%\n• Nasdaq (EUA): +1,92%\n• Dow Jones (EUA): +1,23%\n• Euro Stoxx 50 (Europa): +1,15%\n• Nikkei 225 (Japão): +1,20%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +3,04% (US$ 47,092)\n• Ethereum: +3,46% (US$ 1,567)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~10,2%"
 }
