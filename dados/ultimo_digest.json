@@ -1,139 +1,97 @@
 {
-  "gerado_em": "2026-12-24T11:17:59.129376+00:00",
+  "gerado_em": "2026-12-24T17:50:14.524551+00:00",
   "itens": [
     {
-      "title": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64",
+      "title": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
-      "categorias": [
-        "acoes"
-      ],
-      "resumo": "O Ibovespa encerrou o pregão em alta de 0,63% e o dólar recuou a R$ 5,64, impulsionados pela definição da equipe econômica com perfil técnico e pelo otimismo gerado pela recuperação dos mercados de Wall Street.",
-      "mecanismo": "A confirmação de nomes técnicos na equipe econômica (como Trabuco e Pessôa) reduziu o prêmio de risco soberano, o que, somado à força externa de Wall Street, atraiu fluxo para ativos de risco brasileiros, pressionando o dólar para baixo e elevando o Ibovespa, apesar da liquidez reduzida pela véspera de Natal.",
-      "implicacao": "Com a redução do prêmio de risco e a perspectiva de uma gestão fiscal mais técnica, o setor financeiro tende a se beneficiar, já que a confiança na estabilidade macroeconômica e na implementação de reformas (como a tributária) melhora as expectativas de rentabilidade e reduz o custo de capital para os bancos.",
-      "risco": "O otimismo pode ser invalidado se a nova equipe econômica não apresentar medidas concretas e críveis para a consolidação fiscal em 2027, o que poderia reverter a queda dos prêmios de risco e pressionar o câmbio novamente.",
-      "proximo_evento": "Retomada das negociações na segunda-feira (28/12), quando o mercado testará a sustentabilidade do otimismo pós-feriado e a reação inicial à nova equipe econômica.",
-      "key_numbers": [
-        "Ibovespa: 166.987,43 pontos",
-        "Dólar: R$ 5,6476",
-        "IPCA-15 (dez): 0,67%",
-        "IPCA (2026): 5,08%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/wall-23-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
       "categorias": [
         "exterior"
       ],
-      "resumo": "O mercado americano fechou em alta, liderado pelo setor de tecnologia, apesar de a inflação dos EUA ter superado as expectativas e o PIB ter mostrado crescimento robusto. A incerteza sobre a assinatura de uma lei de controle de exportação de chips por Trump adicionou volatilidade ao setor de semicondutores.",
-      "mecanismo": "A combinação de inflação persistente (PCE de 3,8%) e forte crescimento econômico (PIB de 4,3%) reforça a tese de que o Fed manterá juros altos por mais tempo, elevando a probabilidade de alta para 85% em janeiro; contudo, o otimismo com a demanda por IA e a resiliência do consumo permitiram que os índices de tecnologia ignorassem o dado macro negativo e seguissem em alta, enquanto a hesitação de Trump em assinar a lei de exportação cria um risco regulatório específico para as exportações de chips avançados.",
-      "implicacao": "Com a perspectiva de juros americanos mais altos por mais tempo e a incerteza regulatória sobre exportações de chips, o setor de tecnologia e semicondutores tende a enfrentar pressão de valuation e volatilidade, já que o custo de capital elevado e a restrição potencial de vendas para a China limitam o crescimento futuro das empresas do setor.",
-      "risco": "A assinatura imediata da lei de exportação por Trump poderia restringir drasticamente as receitas das fabricantes de chips para o mercado chinês, invalidando a tese de crescimento ininterrupto do setor de IA e provocando uma correção mais acentuada nos papéis de tecnologia.",
-      "proximo_evento": "Reunião do FOMC em janeiro, onde a probabilidade de alta de 25 pontos-base está em 85%, e a decisão final de Donald Trump sobre a assinatura da Lei de Modernização dos Controles de Exportação.",
+      "resumo": "Os principais índices europeus encerraram o pregão de 24 de dezembro em território positivo, com destaque para as ações de bancos e empresas de tecnologia, em um mercado com volume reduzido devido ao feriado.",
+      "mecanismo": "A queda nos preços do petróleo, mencionada no texto, reduziu as preocupações com a inflação e o custo de energia, o que, somado à baixa liquidez típica do período, favoreceu o apetite por risco e impulsionou setores sensíveis a juros e crescimento, como bancos e tech, estendendo a sequência de ganhos recentes.",
+      "implicacao": "Com a melhora no sentimento de risco e a pressão inflacionária aliviada pela queda do petróleo, os setores bancário e de tecnologia na Europa tendem a manter o momentum, já que a perspectiva de juros reais mais baixos ou estáveis favorece a valuation de ativos de crescimento e a margem de lucro de bancos.",
+      "risco": "A baixa liquidez do pregão pode ter amplificado artificialmente os movimentos de preço, e uma reversão abrupta nos preços do petróleo ou uma surpresa inflacionária nos dados de janeiro pode invalidar a tese de alívio macroeconômico.",
+      "proximo_evento": "Retorno do volume normal de negociação na segunda-feira (28/12) e a divulgação dos dados de inflação (CPI/HICP) da zona do euro e dos EUA no início de janeiro, que podem confirmar ou reverter o alívio inflacionário.",
       "key_numbers": [
-        "PCE (inflação): 3,8%",
-        "PIB (crescimento): 4,3%",
-        "Probabilidade de alta Fed: 85%",
-        "Nasdaq: +1,14%"
+        "Data da sessão: 24/12/2026",
+        "Setores líderes: Bancos e Tech",
+        "Volume: Reduzido (feriado)"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco",
+      "title": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-23-12-26-lils/",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
       "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O dólar recuou para R$ 5,6476 nesta quarta-feira, impulsionado pela confirmação da equipe econômica de Luiz Carlos Trabuco para o próximo mandato, o que superou o impacto negativo da prévia de inflação acima do esperado.",
-      "mecanismo": "A confirmação de nomes técnicos e experientes (como Samuel Pessôa e Felipe Salto) para a Fazenda e o Tesouro sinaliza continuidade na disciplina fiscal e credibilidade da política econômica, o que reduz o prêmio de risco soberano e atrai fluxo estrangeiro, pressionando o câmbio para baixo mesmo com o IPCA-15 de dezembro em 0,67% e o acumulado em 5,08%, alinhado à mediana do Focus de 5,20% para o ano.",
-      "implicacao": "Com a percepção de maior estabilidade macroeconômica e câmbio em queda, ativos de risco domésticos, como ações de empresas exportadoras e títulos públicos indexados ao câmbio, tendem a se valorizar, já que a redução do dólar diminui o custo de importação de insumos e melhora a competitividade relativa, enquanto a confiança na equipe fiscal sustenta a curva de juros.",
-      "risco": "O cenário de 'Fed mais duro' nos EUA, mencionado no texto, pode reverter o fluxo de capitais para o exterior se os juros americanos subirem mais do que o esperado, pressionando o dólar para cima e invalidando a tese de desvalorização cambial.",
-      "proximo_evento": "Retomada das negociações na segunda-feira (28/12) e a divulgação do IPCA oficial de dezembro pelo IBGE, que ocorrerá no início de janeiro de 2027.",
-      "key_numbers": [
-        "Dólar à vista: R$ 5,6476",
-        "IPCA-15 (dez/26): 0,67%",
-        "IPCA acumulado 12m: 5,08%",
-        "Projeção Focus IPCA (fim 2026): 5,2028%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Ouro  fecha em leve alta com inflação dos EUA e dólar no radar",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ouro-23-12-26-lils/",
-      "categorias": [
-        "renda_fixa",
         "exterior"
       ],
-      "resumo": "O ouro encerrou a sessão em leve alta, apesar da pressão vendedora inicial causada por dados de inflação dos EUA acima do esperado e pelo fortalecimento do dólar.",
-      "mecanismo": "A inflação americana (PCE) veio acima do consenso e o mercado de trabalho segue resiliente, o que eleva as apostas de que o Fed manterá um ciclo de juros altos por mais tempo; isso fortalece o dólar e aumenta os rendimentos dos Treasuries, criando um custo de oportunidade elevado que limita a capacidade de recuperação do ouro, um ativo sem rendimento nominal.",
-      "implicacao": "Com a perspectiva de juros reais elevados nos EUA e dólar forte, a classe de ativos de metais preciosos tende a enfrentar pressão de curto prazo, enquanto ativos atrelados ao dólar e títulos de renda fixa americana podem se beneficiar do ambiente de taxas altas.",
-      "risco": "Uma desaceleração econômica mais abrupta nos EUA ou uma reversão inesperada na trajetória de inflação poderia forçar o Fed a adotar uma postura mais dovista, revertendo a força do dólar e impulsionando o ouro.",
-      "proximo_evento": "Reunião do Federal Reserve em janeiro de 2027, onde se espera a decisão sobre a manutenção ou elevação das taxas de juros.",
+      "resumo": "Os mercados asiáticos registraram alta nesta quinta-feira, 24, movidos pela expectativa de que o presidente dos EUA vete a legislação que restringiria a exportação de semicondutores avançados.",
+      "mecanismo": "A antecipação de um veto presidencial remove a ameaça de novas barreiras comerciais específicas para o setor de tecnologia, o que reduz a incerteza regulatória e melhora as perspectivas de fluxo de caixa para as empresas de hardware e semicondutores, sustentando a valorização dos ativos de risco na região.",
+      "implicacao": "Com a redução do risco de sanções direcionadas, o setor de tecnologia e semicondutores tende a se beneficiar, já que a manutenção do acesso a mercados globais preserva a demanda por equipamentos de fabricação e componentes avançados.",
+      "risco": "O risco principal é que o veto não ocorra ou que novas restrições sejam implementadas por outros canais administrativos, o que reverteria a melhora no sentimento de mercado e pressionaria os papéis de tecnologia.",
+      "proximo_evento": "A assinatura formal do veto pelo presidente dos EUA ou a promulgação da lei, o que definirá o novo regime regulatório para o comércio de chips entre as duas maiores economias.",
       "key_numbers": [
-        "Ouro (fev/27): US$ 3.618,6/oz",
-        "PCE EUA (nov/26): 3,8% a.a.",
-        "Prata (mar/27): US$ 41,807/oz",
-        "Variação Ouro desde máx: -35%"
+        "Data da notícia: 24/12/2026",
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.2028%",
+        "PIB (crescimento no ano): 1.6949%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O Bitcoin subiu para a faixa de US$ 49.756 impulsionado pelo alívio nas tensões geopolíticas entre EUA, China e Irã, mas enfrenta resistência técnica e fluxo de saída de capital dos ETFs à vista.",
+      "mecanismo": "A extensão da trégua comercial entre EUA e China e a redução das tensões com o Irã diminuíram o prêmio de risco global, favorecendo ativos de risco como criptomoedas; contudo, a liquidez institucional está se contraindo, com saídas líquidas de US$ 7,8 bilhões dos ETFs de Bitcoin em 2026, o que limita a sustentabilidade da alta e mantém o ativo vulnerável a liquidações rápidas em momentos de estresse.",
+      "implicacao": "Com a liquidez tradicional apertada e o dólar forte pressionando ativos de risco, a classe de criptoativos tende a sofrer maior pressão vendedora institucional, já que a Bitcoin é o ativo mais líquido e pode ser o primeiro a ser liquidado para cobrir perdas em outras carteiras.",
+      "risco": "A tese de recuperação pode ser invalidada se os fluxos dos ETFs continuarem negativos e se o vencimento das opções de sexta-feira resultar em uma queda brusca abaixo da faixa de US$ 40.000 a US$ 41.000, confirmando a ausência de fundo de mercado.",
+      "proximo_evento": "Vencimento de aproximadamente US$ 9,5 bilhões em opções de Bitcoin na Deribit nesta sexta-feira (25/12), que pode amplificar a volatilidade de curto prazo.",
+      "key_numbers": [
+        "Bitcoin: US$ 49.756",
+        "Opções vencendo: US$ 9,5 bilhões",
+        "Saída líquida ETFs 2026: US$ 7,8 bilhões",
+        "Queda YTD Bitcoin: 43%"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "A extensão da trégua comercial entre EUA e China por seis meses aliviou as tensões geopolíticas, impulsionando levemente o Bitcoin e as bolsas asiáticas. O mercado também precifica alta probabilidade de aumento de juros pelo Fed em janeiro, apesar da desaceleração da inflação americana.",
-      "mecanismo": "A prorrogação da trégua até julho de 2027 reduz o risco imediato de novas tarifas, o que melhora o apetite por risco em ativos globais como cripto e ações asiáticas. Paralelamente, a expectativa de alta de 25 bps na taxa dos Fed em janeiro reflete a persistência da inflação acima da meta, mantendo o custo de capital elevado nos EUA, o que contrasta com o cenário brasileiro onde a Selic projetada é de 13,75%.",
-      "implicacao": "Com a redução do risco geopolítico, a classe de ativos de risco (cripto e ações de tecnologia) tende a se beneficiar do fluxo de capital, enquanto a perspectiva de juros mais altos nos EUA pode pressionar o dólar e afetar a competitividade de exportadores brasileiros, embora o câmbio projetado no Focus para o fim de 2026 seja de R$ 5,68.",
-      "risco": "A aprovação de novas leis de controle de exportação de chips de IA nos EUA pode reverter o otimismo, criando barreiras comerciais específicas que a trégua geral não cobre.",
-      "proximo_evento": "Reunião do Federal Reserve em 27 de janeiro de 2027, onde se espera a decisão sobre a taxa de juros.",
+      "resumo": "O Sberbank, maior banco da Rússia, iniciou a negociação de Bitcoin e Ether diretamente em seu aplicativo bancário, atendendo a mais de 40 mil solicitações de carteiras cripto desde o início de dezembro.",
+      "mecanismo": "A integração de criptoativos no app do maior banco estatal russo (que detém um terço dos ativos do setor bancário) reduz drasticamente a fricção de entrada para o varejo, validando a infraestrutura regulatória criada em 1º de dezembro e sinalizando uma adoção institucional massiva que tende a aumentar a liquidez e a demanda por BTC e ETH no mercado global.",
+      "implicacao": "Com a barreira de entrada caindo para o varejo russo via infraestrutura bancária tradicional, a classe de ativos criptoativos tende a ganhar tração de demanda estrutural, já que a legitimidade institucional atrai capital que antes estava fora do ecossistema digital.",
+      "risco": "A expansão pode ser limitada pela imposição de tetos rígidos de compra para investidores não qualificados (300 mil rubles/ano) e pela possibilidade de novas restrições regulatórias ou sanções que impeçam a interoperabilidade com o sistema financeiro global.",
+      "proximo_evento": "Lançamento planejado para o início de 2027 da negociação de USDT e da funcionalidade de transferências para carteiras externas, impulsionado pela isenção de IVA aprovada pela Duma Estatal em 17 de dezembro.",
       "key_numbers": [
-        "Bitcoin: $47.595",
-        "Probabilidade de alta Fed: 85%",
-        "Juro Treasury 10 anos: 5,03%",
-        "Selic (Focus): 13,75%"
+        "Aplicações de carteira: 40.000+",
+        "Limite anual não qualificado: 300.000 RUB",
+        "Limite por transação qualificado: 500.000 RUB",
+        "Participação de ativos Sberbank: ~33%"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "A Ucrânia sancionou uma lei que regulamenta o mercado de criptomoedas e institui a tributação de lucros, alinhando o país ao padrão europeu MiCA. As novas regras entram em vigor em julho de 2027, exigindo autorização para provedores de serviços e definindo alíquotas para investidores.",
-      "mecanismo": "A formalização regulatória e a clareza fiscal reduzem a incerteza jurídica e atraem capital institucional, pois o alinhamento com a MiCA da UE facilita a integração de exchanges ucranianas ao mercado europeu, enquanto a isenção para trocas cripto-cripto preserva a liquidez interna do ecossistema.",
-      "implicacao": "Com a criação de um ambiente regulatório claro e alinhado à UE, o setor de infraestrutura de criptoativos e exchanges com presença na Europa tende a se beneficiar, já que a redução do risco regulatório aumenta a atratividade para fluxos de capital institucional e integração de stablecoins.",
-      "risco": "A instabilidade geopolítica persistente na região pode limitar a capacidade de execução das reformas e a confiança dos investidores internacionais, independentemente do arcabouço legal aprovado.",
-      "proximo_evento": "Prazo de março de 2027 para a aprovação de emendas à lei exigidas pelo programa de financiamento do FMI, focando em monitoramento financeiro e acesso ao mercado.",
-      "key_numbers": [
-        "Vigência da lei: 01/07/2027",
-        "Imposto de renda sobre lucros: 18%",
-        "Contribuição militar: 5%",
-        "Alíquota transitória (venda até 2028): 10%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
+      "title": "Why is MARA Holdings stock gaining today?",
       "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-gaining-today-93CH-5103982",
       "categorias": [
-        "exterior"
+        "acoes"
       ],
-      "resumo": "Os futuros das bolsas americanas operam em alta leve, impulsionados pela melhora no sentimento de mercado após a consolidação de uma trégua comercial entre os Estados Unidos e a China.",
-      "mecanismo": "A redução das tensões comerciais diminui a incerteza sobre a cadeia de suprimentos e a demanda global, o que tende a fortalecer a confiança dos investidores e sustentar o apetite por risco, beneficiando diretamente os ativos de renda variável nos EUA.",
-      "implicacao": "Com a redução do risco geopolítico, o setor de tecnologia e bens de consumo discricionário tende a se beneficiar, já que a estabilidade comercial favorece a previsibilidade de custos e a recuperação da demanda internacional.",
-      "risco": "A trégua pode ser temporária ou frágil, e novos atritos tarifários ou retaliações poderiam reverter rapidamente o otimismo e pressionar os mercados para baixo.",
-      "proximo_evento": "Novas rodadas de negociações comerciais ou anúncios oficiais sobre a extensão e os termos específicos da trégua entre Washington e Pequim.",
+      "resumo": "As ações da MARA Holdings registraram alta no pregão, impulsionadas por fatores específicos da empresa ou do setor de mineração de criptomoedas, embora o texto da fonte não detalhe o gatilho exato.",
+      "mecanismo": "A ausência de detalhes no texto impede a construção de uma cadeia causal específica baseada em dados macroeconômicos ou notícias corporativas concretas; portanto, a alta é atribuída a movimentos de mercado internos ou especulação setorial, sem vínculo direto com as variáveis do Boletim Focus (Selic, IPCA, Câmbio, PIB) fornecidas.",
+      "implicacao": "Como a MARA é uma proxy para o setor de infraestrutura de criptoativos, movimentos positivos tendem a elevar a percepção de risco e apetite por ativos digitais, beneficiando o setor de tecnologia e criptomoedas, já que a valorização de mineradoras sinaliza confiança na viabilidade econômica da mineração.",
+      "risco": "A falta de informação sobre o motivo da alta torna a tese frágil, pois a reversão pode ocorrer rapidamente se for apenas um movimento especulativo sem fundamentos corporativos ou de preço do Bitcoin sustentáveis.",
+      "proximo_evento": "Divulgação dos próximos relatórios financeiros trimestrais da MARA Holdings ou anúncios sobre a expansão de sua capacidade de mineração de Bitcoin.",
       "key_numbers": [
         "Selic (fim do ano): 13.75%",
         "IPCA (fim do ano): 5.2028%",
@@ -143,52 +101,72 @@
       "sentiment": "up"
     },
     {
-      "title": "Alstom stock rises, extending gains after €107M Brazil contract",
+      "title": "Why is CoreWeave stock climbing today?",
       "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/alstom-stock-rises-extending-gains-after-107m-brazil-contract-93CH-5103738",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-climbing-today-93CH-5103981",
       "categorias": [
         "acoes"
       ],
-      "resumo": "A Alstom anunciou a assinatura de um contrato de 107 milhões de euros para operações no Brasil, movimento que impulsionou a valorização de suas ações.",
-      "mecanismo": "A confirmação de uma receita significativa no mercado brasileiro valida a estratégia de expansão da companhia na América Latina, o que tende a reforçar as expectativas de crescimento futuro e atrair fluxo de capital para o papel, estendendo os ganhos recentes.",
-      "implicacao": "Com a consolidação de contratos internacionais de grande porte, o setor de infraestrutura e transporte ferroviário tende a ganhar visibilidade, já que a demanda por modernização de frotas e logística no Brasil sustenta a tese de crescimento para empresas globais do setor.",
-      "risco": "A execução do contrato pode enfrentar atrasos ou custos adicionais devido a burocracias regulatórias locais ou instabilidades cambiais, o que poderia comprometer a rentabilidade projetada.",
-      "proximo_evento": "Divulgação dos próximos relatórios trimestrais da empresa para verificar a materialização da receita e o impacto nos margens de lucro.",
-      "key_numbers": [
-        "Contrato Brasil: €107M"
-      ],
+      "resumo": "As ações da CoreWeave registraram alta no pregão de hoje, impulsionadas por fatores específicos da empresa que não foram detalhados no texto fornecido.",
+      "mecanismo": "A ausência de detalhes no texto impede a identificação da cadeia causal específica (como novos contratos, resultados financeiros ou parcerias) que motivou a valorização do papel, limitando a análise ao movimento de preço em si.",
+      "implicacao": "O movimento positivo em uma empresa de infraestrutura de IA tende a beneficiar o setor de tecnologia e semicondutores, já que sinaliza demanda contínua por capacidade computacional avançada, embora o impacto seja idiossincrático sem confirmação de fundamentos.",
+      "risco": "A falta de informação sobre o gatilho da alta impede a validação da tese de investimento, criando o risco de a valorização ser especulativa e insustentável se não houver suporte fundamentalista.",
+      "proximo_evento": "Divulgação dos próximos relatórios trimestrais da empresa ou anúncios oficiais sobre a expansão de sua infraestrutura de nuvem para IA.",
+      "key_numbers": [],
       "sentiment": "up"
+    },
+    {
+      "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
+      "categorias": [
+        "renda_fixa",
+        "debentures"
+      ],
+      "resumo": "O fechamento de 2026 no mercado de crédito privado é marcado por uma redução nas resgates de capital pelos investidores, ocorrendo simultaneamente a um aumento no estresse dos empréstimos ativos.",
+      "mecanismo": "A combinação de menor saída de capital (redemptions) e maior estresse nos ativos sugere que os investidores estão retendo capital em um ambiente de deterioração da qualidade de crédito, o que pode indicar uma tentativa de segurar perdas ou uma falta de alternativas de alocação líquidas, enquanto o risco de crédito sobe.",
+      "implicacao": "Com o aumento do estresse nos empréstimos, a classe de ativos de crédito privado tende a enfrentar maior volatilidade e potencial de perdas, o que pode levar a uma rotação de capital para classes de ativos mais defensivos ou para títulos públicos, especialmente se a Selic permanecer elevada em 13,75% como projetado.",
+      "risco": "O aumento do estresse pode ser temporário e pontual, ou as taxas de inadimplência podem não se materializar em perdas significativas se as garantias forem suficientes, invalidando a tese de deterioração estrutural do setor.",
+      "proximo_evento": "Divulgação dos relatórios trimestrais das gestoras de crédito privado e dados de inadimplência (default rates) do primeiro trimestre de 2027.",
+      "key_numbers": [
+        "Selic (fim de 2026): 13.75%",
+        "IPCA (fim de 2026): 5.2028%",
+        "PIB (crescimento 2026): 1.6949%",
+        "Câmbio R$/US$ (fim de 2026): 5.68%"
+      ],
+      "sentiment": "down"
     }
   ],
   "outras_noticias_por_categoria": {
     "renda_fixa": [],
     "acoes": [
-      "A ação da Alstom está em alta hoje.",
-      "Ações de terras raras recuam após a extensão da trégua comercial entre EUA e China aliviar os temores de oferta.",
-      "As ações da Índia fecharam em queda, com o índice Nifty 50 caindo 1,03%.",
-      "As ações europeias atingiram o nível mais alto em cinco semanas em meio a um comércio esparso devido às férias."
+      "A ausência de detalhes no texto impede a identificação da causa específica para a alta das ações da Resources Connection.",
+      "A ausência de detalhes no texto impede a identificação da causa específica para a alta das ações da Relmada Therapeutics.",
+      "A ausência de detalhes no texto impede a identificação da causa específica para a alta das ações da Energy Fuels.",
+      "A ausência de detalhes no texto impede a identificação da causa específica para a queda das ações da WhiteFiber."
     ],
     "cripto": [
-      "O Tesouro dos EUA finaliza regras para supervisão estadual de stablecoins.",
-      "Uma pesquisa indica que mais de 70% dos bancos e corretores sul-coreanos investigados estão interessados em negócios com stablecoins.",
-      "A Paribu estima o roubo em sua carteira quente em US$ 13,6 milhões e retoma as saques.",
-      "Um grupo de trabalho francês busca tornar Paris um hub de ações tokenizadas até 2030."
+      "Polícia de Singapura e Tether recuperaram 3,8 milhões de dólares em criptomoedas roubadas em 6 horas.",
+      "Butter Network orienta usuários a revogar aprovações de tokens após perdas com exploração superarem 3 milhões de dólares.",
+      "Evernode anunciou que encerrará as operações e relançará após um hack, alertando contra a compra de EVR.",
+      "O rastreador de carteiras de criptomoedas Cielo encerrará as operações cinco meses após a aquisição de um robô de negociação."
     ],
     "debentures": [],
     "exterior": [
-      "Os índices europeus atingiram o nível mais alto em cinco semanas durante o comércio esparso de fim de ano.",
-      "O Nifty 50 fechou o pregão na Índia com uma queda de 1,03%.",
-      "O petróleo caiu mais de 3% após Trump descartar ação militar imediata contra o Irã, pressionado também pela valorização do dólar e pelo aumento dos estoques nos EUA."
+      "Singapura processará a Megaspeed, empresa de nuvem no centro do escândalo de contrabando de chips da Nvidia.",
+      "A indústria financeira global lida com o aumento de ataques cibernéticos.",
+      "Um artigo do Seeking Alpha discute um ano geopolítico à frente.",
+      "Um artigo do Seeking Alpha apresenta cinco temas que moldam a perspectiva de investimento para 2027."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O mercado de renda fixa segue atento à confirmação da equipe econômica, que reduziu o prêmio de risco soberano e pressionou o dólar para baixo, apesar do IPCA-15 de dezembro em 0,67%. Os próximos passos incluem a retomada das negociações na segunda-feira (28/12) e a divulgação do IPCA oficial de dezembro pelo IBGE no início de janeiro de 2027, além do impacto da política de juros altos do Fed, cuja reunião está agendada para janeiro de 2027.",
-    "acoes": "O mercado global apresenta sinais de recuperação, com a Europa em máximas de cinco semanas e a Alstom subindo após contrato no Brasil, enquanto a extensão da trégua comercial EUA-China alivia pressões sobre commodities. No Brasil, a atenção se volta para a segunda-feira (28/12), quando o Ibovespa testará a sustentabilidade do otimismo gerado pela nova equipe econômica e a reação inicial ao cenário pós-feriado.",
-    "cripto": "A categoria apresenta um avanço regulatório global, com os EUA finalizando regras para supervisão estadual de stablecoins e a França planejando um hub de ações tokenizadas até 2030, o que se soma à formalização ucraniana alinhada à MiCA. Paralelamente, a adoção institucional avança na Ásia, com mais de 70% dos bancos e corretores sul-coreanos interessados em stablecoins, enquanto a segurança permanece um risco operacional, evidenciado pelo roubo de US$ 13,6 milhões na Paribu.",
-    "debentures": "",
-    "exterior": "O mercado global opera sob a tensão entre a resiliência econômica dos EUA, que sustenta a tese de juros altos por mais tempo, e a redução das tensões comerciais com a China, que melhora o sentimento de risco. Enquanto a Europa e a Índia apresentam movimentos divergentes, a queda no petróleo reflete a diminuição do prêmio de risco geopolítico no Oriente Médio, um fator que pode influenciar a inflação e as decisões futuras do Fed.",
+    "renda_fixa": "O cenário de crédito privado em 2026 é marcado pela combinação de menor saída de capital e aumento do estresse nos ativos, sugerindo retenção de capital em meio à deterioração da qualidade de crédito. O próximo ponto de atenção será a divulgação dos relatórios trimestrais das gestoras e os dados de inadimplência do primeiro trimestre de 2027.",
+    "acoes": "O movimento das ações de MARA Holdings e CoreWeave, assim como as variações de Resources Connection, Relmada Therapeutics, Energy Fuels e WhiteFiber, ocorre sem detalhes explícitos que permitam vincular os preços a variáveis macroeconômicas específicas. A atenção deve se concentrar na divulgação dos próximos relatórios financeiros trimestrais dessas empresas e em anúncios oficiais sobre a expansão de suas capacidades operacionais, como mineração de Bitcoin ou infraestrutura de nuvem para IA, que podem esclarecer as motivações por trás das oscilações atuais.",
+    "cripto": "Enquanto o mercado global enfrenta a volatilidade do vencimento de US$ 9,5 bilhões em opções de Bitcoin na Deribit e a liquidez institucional se contrai, o cenário de segurança e infraestrutura local mostra sinais mistos: a rápida recuperação de fundos em Singapura e a expansão do Sberbank na Rússia contrastam com o aumento de exploits em redes como Butter e Evernode, além do fechamento de ferramentas de rastreamento como a Cielo, indicando que a adoção institucional avança paralelamente a riscos operacionais e de segurança persistentes.",
+    "debentures": "O cenário atual de crédito privado é marcado pela combinação de menor saída de capital e aumento do estresse nos ativos, indicando que investidores estão retendo recursos em meio à deterioração da qualidade de crédito. O próximo ponto de atenção será a divulgação dos relatórios trimestrais das gestoras e os dados de inadimplência do primeiro trimestre de 2027.",
+    "exterior": "O mercado global observa a interseção entre a regulação de semicondutores, evidenciada pelo processo contra a Megaspeed e a expectativa de veto a projetos de chips, e a crescente vulnerabilidade da infraestrutura financeira a cibernética. Enquanto a baixa liquidez pré-Natal sustenta ganhos em setores sensíveis a juros, a atenção se volta para os dados de inflação de janeiro e a definição do novo regime regulatório de comércio de chips, que podem redefinir o fluxo de caixa das empresas de tecnologia e o apetite por risco.",
     "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 24/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+4,24% na média) · que mais caiu: Retail Trade (-2,54%)\n• Ações líquidas da B3: média de +0,38% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +1,04%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +18,68% (R$ 17,22)\n• JALL3 (JALLES MACHADO S.A.) +5,97% (R$ 2,13)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) +5,77% (R$ 12,09)\n• RAIZ44 (RAIZEN S.A.) +5,39% (R$ 0,18)\n• CASH3 (MÉLIUZ S.A.) +4,93% (R$ 3,62)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +4,88% (R$ 0,43)\n• SIMH3 (SIMPAR S.A.) +4,40% (R$ 5,69)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +4,26% (R$ 4,89)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +4,11% (R$ 0,76)\n• KLBN11 (KLABIN S.A.) +3,84% (R$ 14,06)\n• KLBN4 (KLABIN S.A.) +3,69% (R$ 2,81)\n• EMBJ3 (EMBRAER S.A.) +3,42% (R$ 115,47)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,23% (R$ 8,96)\n• PINE4 (BCO PINE S.A.) +2,95% (R$ 11,50)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +2,88% (R$ 1,07)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +2,67% (R$ 15,37)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +2,61% (R$ 8,27)\n• MYPK3 (IOCHPE MAXION S.A.) +2,58% (R$ 10,32)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +2,44% (R$ 2,94)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) +2,44% (R$ 14,25)\n📉 Maiores baixas — ações (top 20):\n• RAIZ53 (RAIZEN S.A.) -25,12% (R$ 0,11)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) -11,77% (R$ 2,40)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) -11,55% (R$ 5,59)\n• CEAB3 (CEA MODAS S.A.) -11,39% (R$ 7,00)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -4,62% (R$ 57,66)\n• ALPA4 (ALPARGATAS S.A.) -4,39% (R$ 9,79)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -3,73% (R$ 5,16)\n• LIGT3 (LIGHT S.A.) -2,40% (R$ 2,44)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -2,11% (R$ 2,78)\n• LREN3 (LOJAS RENNER S.A.) -2,05% (R$ 8,62)\n• SAPR4 (CIA SANEAMENTO DO PARANA - SAN) -1,94% (R$ 6,56)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,75% (R$ 1,68)\n• BRAV3 (BRAVA ENERGIA S.A.) -1,74% (R$ 10,75)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) -1,73% (R$ 31,72)\n• ALUP11 (ALUPAR INVESTIMENTO S/A) -1,72% (R$ 32,64)\n• AMER3 (AMERICANAS S.A) -1,69% (R$ 3,48)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -1,59% (R$ 0,62)\n• SBFG3 (GRUPO SBF SA) -1,58% (R$ 3,74)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) -1,57% (R$ 58,35)\n• CMIG4 (CIA ENERGETICA DE MINAS GERAIS) -1,54% (R$ 10,87)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VCRI11 (VINCI CREDIT SECURITIES FUNDO ) +4,94% (R$ 6,80)\n• WHGR11 (WHG REAL ESTATE FUNDO DE INVES) +4,69% (R$ 8,03)\n• RECR11 (FUNDO DE INVESTIMENTO IMOBILIÁ — papel) +4,36% (R$ 54,37)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +3,83% (R$ 91,03)\n• SNEL11 (SUNO ENERGIAS LIMPAS FUNDO DE ) +3,75% (R$ 6,64)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) +3,40% (R$ 3,95)\n• HGCR11 (PÁTRIA RECEBÍVEIS IMOBILIÁRIOS — papel) +3,34% (R$ 88,87)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +3,30% (R$ 86,15)\n• PCIP11 (PATRIA CRÉDITO IMOBILIÁRIO ÍND) +3,10% (R$ 68,10)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) +3,03% (R$ 9,85)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• TEPP11 (TELLUS PROPERTIES - FUNDO DE I — tijolo: lajes) -4,33% (R$ 6,40)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) -0,95% (R$ 73,79)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) -0,88% (R$ 6,79)\n• AZPL11 (AZ QUEST PANORAMA LOGÍSTICA FU) -0,66% (R$ 7,55)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -0,57% (R$ 35,00)\n• MIDW11 (MIDWAY MALL FUNDO DE INVESTIME) -0,45% (R$ 11,00)\n• TD5011 (TD5011) -0,42% (R$ 54,33)\n• RIFF11 (RIFF CIC DE CLASSES INCENTIVAD) -0,29% (R$ 6,95)\n• DEBB11 (BTG PACTUAL TEVA DEBÊNTURES DI) -0,06% (R$ 17,57)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,82%\n• Nasdaq (EUA): +1,14%\n• Dow Jones (EUA): +0,65%\n• Euro Stoxx 50 (Europa): +0,00%\n• Nikkei 225 (Japão): +0,70%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +2,46% (US$ 48,153)\n• Ethereum: +2,57% (US$ 1,563)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,9%"
+  "radar": "📊 Radar do Mercado · 24/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+4,24% na média) · que mais caiu: Retail Trade (-2,54%)\n• Ações líquidas da B3: média de +0,38% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +1,04%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +18,68% (R$ 17,22)\n• JALL3 (JALLES MACHADO S.A.) +5,97% (R$ 2,13)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) +5,77% (R$ 12,09)\n• RAIZ44 (RAIZEN S.A.) +5,39% (R$ 0,18)\n• CASH3 (MÉLIUZ S.A.) +4,93% (R$ 3,62)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +4,88% (R$ 0,43)\n• SIMH3 (SIMPAR S.A.) +4,40% (R$ 5,69)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +4,26% (R$ 4,89)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +4,11% (R$ 0,76)\n• KLBN11 (KLABIN S.A.) +3,84% (R$ 14,06)\n• KLBN4 (KLABIN S.A.) +3,69% (R$ 2,81)\n• EMBJ3 (EMBRAER S.A.) +3,42% (R$ 115,47)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,23% (R$ 8,96)\n• PINE4 (BCO PINE S.A.) +2,95% (R$ 11,50)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +2,88% (R$ 1,07)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +2,67% (R$ 15,37)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +2,61% (R$ 8,27)\n• MYPK3 (IOCHPE MAXION S.A.) +2,58% (R$ 10,32)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +2,44% (R$ 2,94)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) +2,44% (R$ 14,25)\n📉 Maiores baixas — ações (top 20):\n• RAIZ53 (RAIZEN S.A.) -25,12% (R$ 0,11)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) -11,77% (R$ 2,40)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) -11,55% (R$ 5,59)\n• CEAB3 (CEA MODAS S.A.) -11,39% (R$ 7,00)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -4,62% (R$ 57,66)\n• ALPA4 (ALPARGATAS S.A.) -4,39% (R$ 9,79)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -3,73% (R$ 5,16)\n• LIGT3 (LIGHT S.A.) -2,40% (R$ 2,44)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -2,11% (R$ 2,78)\n• LREN3 (LOJAS RENNER S.A.) -2,05% (R$ 8,62)\n• SAPR4 (CIA SANEAMENTO DO PARANA - SAN) -1,94% (R$ 6,56)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,75% (R$ 1,68)\n• BRAV3 (BRAVA ENERGIA S.A.) -1,74% (R$ 10,75)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) -1,73% (R$ 31,72)\n• ALUP11 (ALUPAR INVESTIMENTO S/A) -1,72% (R$ 32,64)\n• AMER3 (AMERICANAS S.A) -1,69% (R$ 3,48)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -1,59% (R$ 0,62)\n• SBFG3 (GRUPO SBF SA) -1,58% (R$ 3,74)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) -1,57% (R$ 58,35)\n• CMIG4 (CIA ENERGETICA DE MINAS GERAIS) -1,54% (R$ 10,87)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VCRI11 (VINCI CREDIT SECURITIES FUNDO ) +4,94% (R$ 6,80)\n• WHGR11 (WHG REAL ESTATE FUNDO DE INVES) +4,69% (R$ 8,03)\n• RECR11 (FUNDO DE INVESTIMENTO IMOBILIÁ — papel) +4,36% (R$ 54,37)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +3,83% (R$ 91,03)\n• SNEL11 (SUNO ENERGIAS LIMPAS FUNDO DE ) +3,75% (R$ 6,64)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) +3,40% (R$ 3,95)\n• HGCR11 (PÁTRIA RECEBÍVEIS IMOBILIÁRIOS — papel) +3,34% (R$ 88,87)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +3,30% (R$ 86,15)\n• PCIP11 (PATRIA CRÉDITO IMOBILIÁRIO ÍND) +3,10% (R$ 68,10)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) +3,03% (R$ 9,85)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• TEPP11 (TELLUS PROPERTIES - FUNDO DE I — tijolo: lajes) -4,33% (R$ 6,40)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) -0,95% (R$ 73,79)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) -0,88% (R$ 6,79)\n• AZPL11 (AZ QUEST PANORAMA LOGÍSTICA FU) -0,66% (R$ 7,55)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -0,57% (R$ 35,00)\n• MIDW11 (MIDWAY MALL FUNDO DE INVESTIME) -0,45% (R$ 11,00)\n• TD5011 (TD5011) -0,42% (R$ 54,33)\n• RIFF11 (RIFF CIC DE CLASSES INCENTIVAD) -0,29% (R$ 6,95)\n• DEBB11 (BTG PACTUAL TEVA DEBÊNTURES DI) -0,06% (R$ 17,57)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,70%\n• Nasdaq (EUA): +0,64%\n• Dow Jones (EUA): +0,83%\n• Euro Stoxx 50 (Europa): +0,25%\n• Nikkei 225 (Japão): -1,34%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +5,78% (US$ 49,714)\n• Ethereum: +3,72% (US$ 1,581)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,9%"
 }
