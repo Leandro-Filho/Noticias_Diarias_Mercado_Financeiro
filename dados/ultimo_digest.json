@@ -1,230 +1,154 @@
 {
-  "gerado_em": "2026-12-26T11:18:53.493430+00:00",
+  "gerado_em": "2026-12-27T11:17:10.138504+00:00",
   "itens": [
     {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "A operadora Launchnodes iniciou a saída de seus validadores da rede Lido após uma violação de segurança, transferindo a custódia de cerca de 185 mil ETH para outros provedores.",
-      "mecanismo": "A indisponibilidade dos validadores por aproximadamente 20 dias gera uma perda contínua de recompensas de staking (estimada em 19 ETH/dia) e incide penalidades sobre o pool, o que reduz o rendimento líquido distribuído aos detentores do token stETH, impactando diretamente a atratividade do protocolo de staking líquido em relação a alternativas.",
-      "implicacao": "Com a redução temporária dos retornos e a exposição a riscos operacionais, a classe de ativos de DeFi e staking líquido tende a sofrer pressão de saída de capital, já que investidores buscam minimizar a incerteza sobre a integridade das chaves e a continuidade dos rendimentos.",
-      "risco": "O impacto pode ser limitado se a Launchnodes assumir integralmente o custo das perdas e se a migração ocorrer sem incidentes adicionais, mantendo a confiança dos usuários no protocolo Lido.",
-      "proximo_evento": "Conclusão da migração dos validadores para novos operadores (prazo estimado de 20 dias) e eventual anúncio sobre a cobertura dos prejuízos pela Launchnodes.",
-      "key_numbers": [
-        "ETH afetados: 185.305",
-        "Valor estimado: $289 milhões",
-        "Perda diária estimada: 19 ETH",
-        "Prazo de migração: 20 dias"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "A adoção institucional do Bitcoin atingiu níveis recorde nos EUA, com investidores profissionais representando 26,5% das carteiras de ETFs à vista, o que intensifica o debate sobre a preservação da descentralização da rede frente ao poder de mercado de grandes emissores.",
-      "mecanismo": "O aumento da participação de instituições financeiras nos ETFs de Bitcoin altera a dinâmica de governança e liquidez do ativo, pois, embora a tecnologia da rede permaneça inalterada, a concentração de holdings em grandes emissores cria um cenário onde decisões futuras sobre a segurança da rede (como a proteção contra ataques quânticos) podem ser influenciadas por interesses corporativos, potencialmente testando a resiliência do consenso descentralizado.",
-      "implicacao": "Com a consolidação do Bitcoin como ativo institucional, a classe de ativos cripto tende a se correlacionar mais com o mercado tradicional de renda variável, já que a entrada de capital institucional reduz a volatilidade idiossincrática e alinha o fluxo de caixa aos ciclos de alocação de grandes gestoras, em vez de seguir apenas a narrativa de adoção de varejo.",
-      "risco": "A tese de que a institucionalização preserva a essência revolucionária do Bitcoin pode ser invalidada se a pressão por mudanças na governança da rede, motivada por riscos de segurança ou interesses regulatórios, levar a uma fragmentação da comunidade ou a uma centralização de fato que comprometa a soberania individual.",
-      "proximo_evento": "Desdobramentos da discussão sobre a implementação de mecanismos de proteção contra ataques quânticos e a eventual participação de grandes emissores de ETFs nas decisões de governança da rede Bitcoin.",
-      "key_numbers": [
-        "Investidores profissionais em ETFs: 26.5%",
-        "Instituições novas no Q3: 327",
-        "Queda no mercado: prolongada"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
-      "categorias": [
-        "exterior"
-      ],
-      "resumo": "Tempestades de neve no Japão forçaram a Japan Airlines e a ANA a cancelarem 117 voos, impactando a operação aérea no país.",
-      "mecanismo": "A interrupção massiva de voos indica uma falha operacional temporária causada por condições climáticas extremas, o que gera incerteza imediata sobre a capacidade de transporte e pode elevar custos operacionais de curto prazo para as companhias, sem necessariamente alterar a tendência estrutural de demanda por viagens.",
-      "implicacao": "O setor de aviação tende a enfrentar pressão de curto prazo em seus resultados operacionais, já que cancelamentos em massa geram custos de reacomodação de passageiros e perda de receita imediata, embora o efeito seja transitório e dependente da duração do evento climático.",
-      "risco": "O raciocínio de impacto negativo pode ser invalidado se a tempestade for breve e as companhias conseguirem reprogramar os voos rapidamente sem custos significativos adicionais ou perda de mercado para concorrentes.",
-      "proximo_evento": "Monitorar os relatórios de pontualidade e cancelamentos das próximas 48 a 72 horas para avaliar a extensão do impacto operacional e possíveis compensações financeiras.",
-      "key_numbers": [
-        "Voos cancelados: 117",
-        "Companhias afetadas: 2"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-      "categorias": [
-        "exterior"
-      ],
-      "resumo": "O índice MOEX da bolsa russa encerrou o pregão com alta de 1,08%, refletindo um movimento positivo no mercado acionário local.",
-      "mecanismo": "A alta do índice indica que os investidores estão otimistas com o desempenho das empresas listadas ou com a estabilidade macroeconômica local, o que atrai capital para o mercado de ações em detrimento de ativos de renda fixa ou moeda, aumentando a liquidez e os preços das ações.",
-      "implicacao": "Com o mercado acionário russo em alta, o setor de commodities e energia tende a se beneficiar, já que a maioria das empresas do MOEX é ligada a exportações de petróleo e gás, e a valorização do índice sugere confiança na demanda global por esses insumos.",
-      "risco": "A escalada de sanções internacionais ou uma deterioração súbita na situação geopolítica pode reverter rapidamente o otimismo, causando uma fuga de capitais e uma queda acentuada nos preços das ações.",
-      "proximo_evento": "Próxima divulgação de dados de inflação (CPI) ou PIB da Rússia, ou anúncios de resultados trimestrais das principais empresas do índice MOEX.",
-      "key_numbers": [
-        "MOEX Russia Index: +1.08%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "The 1-Minute Market Report, December 26, 2026",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980374-1-minute-market-report-december-26-2026?source=feed_all_articles",
+      "title": "Banco do Brasil (BBAS3): Luiz Barsi vê recuperação em algum momento e diz: ‘não vai quebrar’",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-luiz-barsi-ve-recuperacao-em-algum-momento-e-diz-nao-vai-quebrar/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O S&P 500 subiu 1,8% na última semana, impulsionado por grandes empresas de tecnologia, mas ainda permanece 5% abaixo de sua máxima histórica devido às expectativas de aperto monetário do Fed.",
-      "mecanismo": "A liderança do rali por Big Tech e a extensão da trégua comercial entre EUA e China sustentam a demanda por ativos de crescimento e infraestrutura de IA, enquanto a persistência de expectativas de aperto do Fed impede que o índice atue em máximas, mantendo o apetite por barganhas em vez de perseguição de preços.",
-      "implicacao": "Com o mercado favorecendo setores de energia, REITs e baixa volatilidade em detrimento de commodities e crescimento puro, a rotação setorial tende a beneficiar ativos defensivos e de valor, já que o custo de capital elevado e a incerteza macroeconômica penalizam múltiplos esticados.",
-      "risco": "Uma reversão abrupta na trégua comercial EUA-China ou uma surpresa inflacionária que force o Fed a adotar um tom mais agressivo de aperto poderia invalidar o rali de Big Tech e provocar uma correção mais ampla.",
-      "proximo_evento": "Próxima reunião do Federal Reserve (FOMC) para definição da política de juros e divulgação dos dados de inflação (CPI/PCE) dos EUA.",
-      "key_numbers": [
-        "S&P 500 (variação semanal): 1.8%",
-        "S&P 500 (distância da máxima): -5%",
-        "IPCA (projeção Focus 2026): 5.2028%",
-        "Selic (projeção Focus 2026): 13.75%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "A Contrarian View On Interest Rates - Selectively Add EDV",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980367-a-contrarian-view-on-interest-rates-selectively-add-edv?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O artigo propõe uma visão contrária sobre a trajetória dos juros, sugerindo que o mercado pode estar precificando incorretamente a persistência da alta, e recomenda a alocação seletiva em ETFs de dividendos (EDV) como proteção.",
-      "mecanismo": "A tese contrária parte da premissa de que, com a Selic projetada em 13,75% e o IPCA em 5,20% para o fim de 2026, o custo de capital elevado tende a comprimir múltiplos de crescimento, fazendo com que ativos de valor e dividendos (como o EDV) se tornem mais atrativos por oferecerem fluxo de caixa real e proteção contra a erosão do poder de compra, independentemente da direção exata dos juros de curto prazo.",
-      "implicacao": "Em um cenário de juros elevados e incerteza macroeconômica, a classe de ativos de dividendos e valor tende a se defender melhor que a de crescimento, pois a prioridade do investidor se desloca para a geração de renda imediata e a preservação de capital, reduzindo a dependência de múltiplos futuros.",
-      "risco": "O raciocínio pode ser invalidado se a inflação acelerar além do projetado de 5,20%, forçando o Banco Central a manter a Selic acima de 13,75% por mais tempo, o que poderia pressionar ainda mais os preços dos ativos de renda variável, inclusive os de dividendos, se o mercado interpretar como estagnação econômica.",
-      "proximo_evento": "Próxima reunião do Copom e divulgação dos dados de inflação (IPCA) de dezembro, que podem confirmar ou refutar a tese de que os juros estão no pico.",
-      "key_numbers": [
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.20%",
-        "Câmbio R$/US$ (fim de 2026): 5.68",
-        "PIB (crescimento 2026): 1.69%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Home Depot: Building A Stronger Business In A Weak Housing Market",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980357-home-depot-building-a-stronger-business-in-a-weak-housing-market?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "A Home Depot está implementando estratégias para fortalecer sua base de negócios e manter a resiliência operacional mesmo diante de um mercado imobiliário norte-americano em desaceleração.",
-      "mecanismo": "A empresa busca mitigar o impacto da fraqueza no setor de construção e reformas (housing) através de otimização de custos e foco em clientes de manutenção, o que sustenta a margem de lucro e a geração de caixa mesmo quando o volume de novas construções cai, protegendo o valor do ativo contra a volatilidade cíclica do mercado imobiliário.",
-      "implicacao": "Em um cenário de mercado imobiliário fraco, o setor de varejo de melhorias domésticas (home improvement) tende a se tornar mais defensivo, já que a demanda por manutenção e reparos é menos sensível ao ciclo de novas construções do que a demanda por materiais de construção pesada.",
-      "risco": "Uma recessão mais profunda nos EUA poderia reduzir o poder de compra dos consumidores de forma generalizada, impactando até mesmo as vendas de manutenção e reparos, invalidando a tese de resiliência da empresa.",
-      "proximo_evento": "Divulgação dos resultados trimestrais da Home Depot e atualizações sobre o sentimento do consumidor nos EUA (Consumer Sentiment) e vendas de casas existentes.",
+      "resumo": "Luiz Barsi, acionista histórico do Banco do Brasil, publicou um vídeo defendendo que a instituição não entrará em colapso e que há potencial para recuperação futura, contrariando o pessimismo generalizado do mercado.",
+      "mecanismo": "A declaração de um acionista relevante busca ancorar a confiança do mercado em meio a temores de insolvência, sugerindo que a solidez patrimonial do banco ainda permite a reversão do ciclo negativo, o que pode mitigar o prêmio de risco embutido no preço das ações e evitar um descolamento total da realidade fundamental.",
+      "implicacao": "Com a redução do pânico em relação à solvência de um dos maiores bancos públicos, o setor bancário tende a ver uma estabilização dos múltiplos de valuation, já que a percepção de risco sistêmico diminui e o fluxo de capital pode retornar a ativos de maior liquidez e relevância sistêmica.",
+      "risco": "A tese de recuperação pode ser invalidada se os próximos balanços confirmarem deterioração acelerada da carteira de crédito ou se houver intervenção regulatória mais severa que comprometa a autonomia de gestão do banco.",
+      "proximo_evento": "Divulgação dos resultados trimestrais do Banco do Brasil e a próxima reunião do Conselho de Administração para análise da saúde financeira e provisionamentos.",
       "key_numbers": [
         "Selic (fim do ano): 13.75%",
         "IPCA (fim do ano): 5.2028%",
-        "Câmbio R$/US$ (fim do ano): 5.68",
-        "PIB (crescimento no ano): 1.6949%"
+        "PIB (crescimento no ano): 1.6949%",
+        "Câmbio R$/US$ (fim do ano): 5.68%"
       ],
-      "sentiment": "neutral"
+      "sentiment": "up"
     },
     {
-      "title": "Santa Claus Rally As 2026 Comes To A Close",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close?source=feed_all_articles",
+      "title": "Ibovespa quebra sequência negativa de dezembro e sobe 1% na semana do Natal; Vamos (VAMO3) e Assaí (ASAI3) são destaques",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-52-lils/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O S&P 500 registrou seu maior ganho em sete dias desde 1928, encerrando dezembro com alta de 8,55% no ano, após uma recuperação forte que seguiu a venda massiva dos primeiros meses devido ao conflito no Oriente Médio.",
-      "mecanismo": "O mercado reage positivamente ao fluxo de benefícios econômicos da 'One Big Beautiful Bill Act' e à expectativa de que o ciclo de alta de juros iniciado pelo Fed em setembro (última queda em dez/2025) não será agressivo o suficiente para reverter o momentum, apesar do risco geopolítico inicial ter sido superado.",
-      "implicacao": "Com a recuperação dos índices e a sinalização de que o Fed está em ciclo de alta (não de corte), ativos de crescimento (growth) e setores sensíveis a juros podem enfrentar pressão, enquanto defesas e dividendos podem atrair capital em busca de proteção contra a incerteza macroeconômica e a inflação persistente.",
-      "risco": "A escalada do conflito entre EUA/Israel e Irã pode retornar, ou o Fed pode elevar os juros mais do que o esperado para combater a inflação, invalidando a tese de recuperação sustentável e provocando nova correção.",
-      "proximo_evento": "Próxima reunião do Federal Reserve (FOMC) para definição da taxa de juros e comunicação sobre a continuidade do ciclo de alta iniciado em setembro de 2026.",
+      "resumo": "O Ibovespa encerrou a semana do Natal com alta de 1,17%, revertendo a sequência de quedas que marcou o mês de dezembro, impulsionado por ganhos em varejo e consumo.",
+      "mecanismo": "A recuperação do índice ocorre em um ambiente de liquidez reduzida, mas sinaliza uma rotação de capital para setores cíclicos sensíveis ao crescimento econômico, como o varejo, que tende a se beneficiar da expectativa de estabilização da atividade econômica projetada em 1,69% pelo PIB no Focus, mesmo com a Selic elevada em 13,75%.",
+      "implicacao": "Com a quebra da sequência negativa e a força em ações de consumo, o setor de varejo e bens de consumo tende a manter atenção dos investidores, já que a melhora no sentimento de mercado pode antecipar a recuperação da demanda interna antes da confirmação dos dados macroeconômicos.",
+      "risco": "A liquidez reduzida por feriados pode ter amplificado artificialmente os movimentos de preço, e a manutenção da Selic em patamares elevados (13,75%) pode limitar a sustentabilidade da alta se os dados de inflação de dezembro vierem acima da mediana de 5,20%.",
+      "proximo_evento": "Divulgação dos dados de inflação (IPCA) de dezembro e início do fluxo de balanços corporativos do 4º trimestre em janeiro.",
       "key_numbers": [
-        "S&P 500 (2026): 8.55%",
-        "Ganho em 7 dias: 7.80%",
-        "Alta do Fed (set/2026): 0.25%",
-        "Selic (fim 2026): 13.75%"
+        "Ibovespa (variação semanal): 1,17%",
+        "Selic (fim do ano): 13,75%",
+        "PIB (crescimento no ano): 1,69%",
+        "IPCA (fim do ano): 5,20%"
       ],
       "sentiment": "up"
     },
     {
-      "title": "NNN REIT: Pick Up This High-Yielding REIT Deal",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980342-nnn-reit-pick-up-this-high-yielding-reit-deal?source=feed_all_articles",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "imobiliario"
+        "cripto"
       ],
-      "resumo": "O NNN REIT é destacado por possuir uma das sequências de crescimento de dividendos mais longas do setor, com a tese de que as ações estão subvalorizadas em relação ao valor justo estimado.",
-      "mecanismo": "A tese de valorização baseia-se em escalonadores de aluguel embutidos nos contratos e em um pipeline robusto de venda-aluguel (sale-leaseback), que garantem crescimento previsível de receita e capacidade de financiamento interno, sustentando a expansão dos dividendos mesmo em um ambiente de juros elevados.",
-      "implicacao": "Em um cenário onde a Selic permanece elevada (mediana de 13,75% no Focus), REITs de aluguel líquido com forte histórico de crescimento de dividendos tendem a atrair capital em busca de renda, pois oferecem proteção contra a estagnação de preços e fluxo de caixa previsível, diferentemente de ativos mais sensíveis a ciclos econômicos.",
-      "risco": "A tese pode ser invalidada se a taxa de juros real permanecer alta por mais tempo, reduzindo o apelo do yield atual, ou se houver deterioração na qualidade do crédito dos inquilinos, impactando a capacidade de pagamento dos aluguéis.",
-      "proximo_evento": "Próxima divulgação de resultados trimestrais da empresa ou atualização da classificação de crédito pela S&P.",
+      "resumo": "Os reguladores dos EUA avançaram na regulamentação de stablecoins e custódia cripto em 2026, mas a aprovação de uma lei mais ampla de mercado falhou no Senado, criando incerteza para o setor.",
+      "mecanismo": "A implementação das regras do GENIUS Act para stablecoins (reservas 1:1 e resgate em 2 dias) está em curso, mas a derrota do CLARITY Act no Senado (49-50) removeu a clareza regulatória sobre a classificação de ativos como valores mobiliários ou commodities, o que, somado à queda de 48% do Bitcoin no ano, sugere que a falta de um marco legal unificado está pesando sobre a demanda e a liquidez do mercado cripto.",
+      "implicacao": "Com a regulação de stablecoins se tornando mais rígida e a incerteza sobre a classificação de outros ativos persistindo, o setor de infraestrutura cripto e emissores de stablecoins regulados tendem a ganhar relevância, enquanto ativos mais especulativos podem continuar sofrendo com a falta de clareza jurídica e a aversão ao risco institucional.",
+      "risco": "A mudança de controle do Congresso para os democratas em janeiro pode levar a uma abordagem regulatória mais restritiva ou a novos impasses legislativos, invalidando a expectativa de uma integração suave do setor cripto no sistema financeiro tradicional.",
+      "proximo_evento": "Entrada em vigor das regras do GENIUS Act para stablecoins em 18 de janeiro de 2027 e a posse dos novos membros do Congresso dos EUA em janeiro, que pode alterar a prioridade legislativa para criptoativos.",
       "key_numbers": [
-        "Desconto ao valor justo: 19%",
-        "Retorno total projetado: 11%+",
-        "Classificação de crédito: BBB+ (S&P)",
-        "Selic (fim do ano): 13.75%"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "PCN: Positioned For Rate Hikes, But Returns Will Likely Still Disappoint",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980338-pcn-positioned-for-rate-hikes-but-returns-will-likely-still-disappoint?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "A análise da PCN indica que, embora a empresa esteja estruturada para se beneficiar de um cenário de alta de juros, o retorno financeiro para os acionistas deve permanecer abaixo das expectativas do mercado.",
-      "mecanismo": "O posicionamento da empresa para taxas de juros mais altas (alinhado à mediana de 13,75% da Selic projetada pelo Focus para o fim de 2026) deveria, em tese, melhorar a margem de intermediação, mas a análise sugere que fatores operacionais ou de demanda estão limitando a conversão dessa vantagem em lucro líquido suficiente para superar as projeções de consenso.",
-      "implicacao": "Para o setor de serviços financeiros e crédito, a tese de que 'juros altos garantem retornos elevados' pode ser questionada, sugerindo que investidores devem focar na qualidade do portfólio e na eficiência operacional, não apenas no nível da taxa Selic, para identificar alavancagem real.",
-      "risco": "O cenário se inverte se a inflação (IPCA projetado em 5,20%) acelerar além do esperado, forçando o Copom a elevar a Selic acima de 13,75%, o que poderia aumentar a inadimplência e corroer as margens mesmo com taxas maiores.",
-      "proximo_evento": "Próxima divulgação de resultados trimestrais da empresa ou atualização do Boletim Focus que possa alterar a mediana de juros ou inflação.",
-      "key_numbers": [
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.2028%",
-        "PIB (crescimento 2026): 1.6949%",
-        "Câmbio R$/US$ (fim de 2026): 5.68"
+        "Queda do Bitcoin em 2026: 48%",
+        "Queda da capitalização de mercado cripto: 43%",
+        "Votação do CLARITY Act no Senado: 49-50",
+        "Reserva mínima para stablecoins: $1 por $1"
       ],
       "sentiment": "down"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O registro oficial de criptoativos da União Europeia (MiCA) apresenta falhas técnicas significativas, como links quebrados e registros duplicados, comprometendo a confiabilidade da ferramenta de verificação para investidores e exchanges.",
+      "mecanismo": "A existência de erros no registro oficial da ESMA cria uma assimetria de informação e aumenta o custo de compliance para exchanges e investidores, que dependem dessa base de dados para validar a autorização dos provedores de serviços de ativos criptográficos (CASPs); essa incerteza operacional tende a desestimular a entrada de capital institucional na região europeia, pois a infraestrutura regulatória não está entregando a segurança jurídica prometida pela MiCA.",
+      "implicacao": "Devido à fragilidade da infraestrutura regulatória europeia, o setor de exchanges e custódia de criptoativos tende a enfrentar maior resistência à adoção institucional na UE, já que a falta de um registro confiável eleva o risco operacional e a complexidade de due diligence para grandes players.",
+      "risco": "A ESMA pode implementar correções rápidas ou ferramentas de verificação alternativas antes do novo sistema, minimizando o impacto negativo na confiança do mercado e na atividade de trading na Europa.",
+      "proximo_evento": "Lançamento do novo sistema de registro da ESMA, previsto para meados de 2027, que deve substituir o registro interino atual.",
+      "key_numbers": [
+        "Entradas com falha: 100 de 1.051",
+        "Links quebrados: 85",
+        "Documentos incorretos: 15",
+        "Entradas de bancos cooperativos na Alemanha: 50+"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "China securities group urges coordinated support to stabilize stock market: report",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "Um grupo de valores chinês recomendou a implementação de medidas coordenadas para estabilizar o mercado de ações local, buscando conter a volatilidade e sustentar a confiança dos investidores.",
+      "mecanismo": "A recomendação de suporte coordenado visa reduzir a incerteza e o pânico no mercado acionário chinês, o que tende a limitar as quedas bruscas e pode atrair capital de volta para ativos de risco locais, mitigando o contágio negativo para outras economias emergentes.",
+      "implicacao": "Com a busca por estabilidade no mercado chinês, ativos de risco globais podem ter um suporte marginal, beneficiando setores exportadores brasileiros que dependem da demanda chinesa, já que a estabilização do mercado local reduz o risco de uma contração abrupta do consumo e importações na China.",
+      "risco": "O risco principal é que as medidas de suporte sejam insuficientes para reverter uma desaceleração estrutural da economia chinesa, o que poderia levar a novas quedas no mercado e a uma redução da demanda global por commodities.",
+      "proximo_evento": "Próximos anúncios de políticas monetárias ou fiscais do governo chinês e a divulgação dos dados de inflação e atividade econômica do país.",
+      "key_numbers": [
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.2028%",
+        "Câmbio R$/US$ (fim do ano): 5.68%",
+        "PIB (crescimento no ano): 1.6949%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Wall Street Week Ahead",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4980457-wall-street-week-ahead?source=feed_all_articles",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "O mercado norte-americano entra na última semana de 2026 buscando um rali de fim de ano após dois anos sem o padrão sazonal, com foco na reconciliação entre as projeções de juros do Fed e o tom moderado do presidente Kevin Warsh.",
+      "mecanismo": "A liquidez reduzida e a colheita de perdas fiscais no fim do ano podem amplificar movimentos em ações de menor capitalização, enquanto o mercado tenta precificar a divergência entre as projeções de juros mais agressivas do Fed e as declarações mais contidas do presidente, o que gera volatilidade em ativos sensíveis a taxas de juros.",
+      "implicacao": "Com a incerteza sobre a trajetória de juros dos EUA, o setor de móveis e melhorias domésticas tende a enfrentar pressão, já que o aumento de tarifas previsto para 1º de janeiro eleva custos operacionais e pode reduzir a margem dessas empresas.",
+      "risco": "A liquidez fina de fim de ano pode levar a movimentos de preço desproporcionais e não fundamentados, invalidando análises técnicas ou de fluxo de caixa usuais.",
+      "proximo_evento": "Divulgação das atas da reunião de dezembro do FOMC na quarta-feira.",
+      "key_numbers": [
+        "Rali histórico S&P 500: 1.3%",
+        "Janela de rali: até 05/01",
+        "Tarifas móveis: 01/01",
+        "Selic (Focus): 13.75%"
+      ],
+      "sentiment": "neutral"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [
-      "O artigo sobre o ETF DGRO discute a busca por renda para aposentadoria de longo prazo, olhando além da rentabilidade de 2%."
-    ],
+    "renda_fixa": [],
     "acoes": [
-      "O artigo apresenta uma perspectiva de upgrade para a economia e o mercado de ações em 2027.",
-      "O texto aborda a relação entre a política e os mercados na data de 26 de dezembro de 2026.",
-      "A análise questiona quanto do crescimento espetacular dos lucros da Broadcom já está embutido no preço da ação.",
-      "O artigo destaca a Arista Networks como uma forma de aproveitar o boom de redes em data centers."
+      "O investidor estrangeiro retirou US$ 666 milhões da Bolsa brasileira na semana encerrada em 18 de dezembro, colocando o Brasil na liderança das vendas entre os mercados emergentes fora da Ásia, segundo levantamento do Goldman Sachs.",
+      "O UBS selecionou as principais ações de biotecnologia de pequena e média capitalização para 2027.",
+      "Um artigo do Seeking Alpha discute a Teck Resources sob a perspectiva de que mais cobre pode não ser suficiente.",
+      "Um artigo do Seeking Alpha afirma que a alta da Altria Group não durará."
     ],
-    "cripto": [],
+    "cripto": [
+      "Coinbase afirma que hackers exploraram um bug para roubar dinheiro corporativo."
+    ],
     "debentures": [],
     "exterior": [
-      "A indústria global de diamantes enfrenta uma compressão devido ao boom de diamantes cultivados em laboratório na China e ao enfraquecimento da demanda.",
-      "Hackers roubaram dados de pagamento em um incidente cibernético na Nexi, conforme informado no blog da empresa.",
-      "O artigo classifica a Loblaw como 'Hold' e rebaixa a Weston para 'Hold', argumentando que os canadenses ainda precisam se alimentar.",
-      "Após uma queda de 36%, o caso normalizado da Neste volta a estar na zona de compra.",
-      "O índice MOEX da Rússia subiu 1,08% no fechamento, refletindo otimismo dos investidores com o desempenho das empresas listadas e a estabilidade macroeconômica local.",
-      "Japan Airlines e ANA cancelaram 117 voos devido a uma nevasca no Japão, indicando uma falha operacional temporária causada por condições climáticas extremas."
+      "Ações russas encerraram o pregão em queda, enquanto o Índice MOEX da Rússia permaneceu inalterado.",
+      "O artigo de 27/12/26 discute a relação entre a política e os mercados.",
+      "A SK Hynix iniciou a produção de chips HBM4E, intensificando a rivalidade com a Samsung.",
+      "O artigo apresenta uma aposta principal na Micron focada na Inteligência Artificial Física até 2030."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "A atenção deve se manter na próxima reunião do Copom e na divulgação dos dados de inflação (IPCA) de dezembro, eventos que podem confirmar ou refutar a tese de que os juros estão no pico, impactando tanto a atratividade de ativos de valor quanto a margem de intermediação de instituições financeiras. Além disso, é relevante monitorar a atualização do Boletim Focus e as divulgações de resultados trimestrais, que podem alterar as medianas de juros ou inflação e a conversão de vantagens operacionais em lucro líquido.",
-    "acoes": "O foco permanece na sustentação do apetite por ativos de crescimento e infraestrutura de IA, impulsionado pela liderança da Big Tech e pela trégua comercial entre EUA e China, enquanto a persistência de expectativas de aperto do Fed limita as máximas do índice. A atenção deve se voltar para a próxima reunião do Federal Reserve (FOMC) e a divulgação dos dados de inflação (CPI/PCE) dos EUA, que definirão a continuidade do ciclo de juros iniciado em setembro de 2026 e o impacto sobre o momentum do mercado.",
-    "cripto": "A atenção deve se concentrar na conclusão da migração dos validadores da Launchnodes para novos operadores, com prazo estimado de 20 dias, e no eventual anúncio sobre a cobertura dos prejuízos causados pela violação de segurança. Paralelamente, é fundamental monitorar os desdobramentos da discussão sobre a implementação de mecanismos de proteção contra ataques quânticos e a eventual participação de grandes emissores de ETFs nas decisões de governança da rede Bitcoin.",
+    "renda_fixa": "",
+    "acoes": "A categoria de renda variável brasileira enfrenta pressão de saída de capital estrangeiro, com US$ 666 milhões retirados na semana de 18 de dezembro, o que contrasta com a recuperação recente do Ibovespa e a expectativa de estabilização econômica. Enquanto o mercado monitora a saúde financeira do Banco do Brasil e os próximos balanços corporativos do 4º trimestre, a liquidez reduzida e a rotação para setores cíclicos como o varejo permanecem como fatores determinantes para a volatilidade das ações.",
+    "cripto": "A segurança operacional das exchanges torna-se um ponto crítico de atenção, especialmente quando incidentes como o roubo de fundos corporativos na Coinbase ocorrem em um cenário onde a infraestrutura regulatória ainda apresenta falhas, como os erros no registro da ESMA na Europa. Enquanto a entrada em vigor das regras do GENIUS Act para stablecoins em janeiro de 2027 e a posse do novo Congresso nos EUA definem o próximo marco legal, a combinação de vulnerabilidades técnicas e incertezas regulatórias pode continuar pressionando a confiança institucional e a liquidez do mercado.",
     "debentures": "",
-    "exterior": "A categoria apresenta um cenário misto entre tensões setoriais específicas, como a pressão sobre a indústria de diamantes pela produção chinesa e os riscos cibernéticos no setor de pagamentos europeu, e movimentos de correção ou estabilidade em mercados regionais, evidenciados pela queda da Neste e pela alta do índice russo. Enquanto o clima extremo no Japão interrompe operações logísticas de curto prazo, o foco permanece na resiliência de setores essenciais, como o varejo alimentar no Canadá, e na reavaliação de ativos que sofreram quedas significativas.",
-    "imobiliario": "O foco permanece na capacidade de geração de caixa e na sustentabilidade de dividendos em um ambiente de juros elevados, seja através de escalonadores de aluguel e operações de sale-leaseback, seja via otimização de custos e foco em manutenção. É essencial monitorar as próximas divulgações de resultados trimestrais e atualizações de classificação de crédito, além de indicadores como o sentimento do consumidor e as vendas de casas existentes, para avaliar a resiliência dos ativos frente à volatilidade cíclica do setor."
+    "exterior": "O mercado global enfrenta a volatilidade gerada pela divergência entre as projeções agressivas de juros do Fed e as declarações contidas do presidente, com as atas do FOMC de dezembro servindo como próximo catalisador. Paralelamente, a recomendação de suporte coordenado para o mercado acionário chinês busca mitigar o contágio negativo para outras economias emergentes, enquanto a intensificação da rivalidade entre SK Hynix e Samsung na produção de chips HBM4E e as apostas em IA física na Micron sinalizam a continuidade da forte demanda por semicondutores avançados.",
+    "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 26/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+4,24% na média) · que mais caiu: Retail Trade (-2,54%)\n• Ações líquidas da B3: média de +0,38% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +1,04%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +18,68% (R$ 17,22)\n• JALL3 (JALLES MACHADO S.A.) +5,97% (R$ 2,13)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) +5,77% (R$ 12,09)\n• RAIZ44 (RAIZEN S.A.) +5,39% (R$ 0,18)\n• CASH3 (MÉLIUZ S.A.) +4,93% (R$ 3,62)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +4,88% (R$ 0,43)\n• SIMH3 (SIMPAR S.A.) +4,40% (R$ 5,69)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +4,26% (R$ 4,89)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +4,11% (R$ 0,76)\n• KLBN11 (KLABIN S.A.) +3,84% (R$ 14,06)\n• KLBN4 (KLABIN S.A.) +3,69% (R$ 2,81)\n• EMBJ3 (EMBRAER S.A.) +3,42% (R$ 115,47)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,23% (R$ 8,96)\n• PINE4 (BCO PINE S.A.) +2,95% (R$ 11,50)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +2,88% (R$ 1,07)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +2,67% (R$ 15,37)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +2,61% (R$ 8,27)\n• MYPK3 (IOCHPE MAXION S.A.) +2,58% (R$ 10,32)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +2,44% (R$ 2,94)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) +2,44% (R$ 14,25)\n📉 Maiores baixas — ações (top 20):\n• RAIZ53 (RAIZEN S.A.) -25,12% (R$ 0,11)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) -11,77% (R$ 2,40)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) -11,55% (R$ 5,59)\n• CEAB3 (CEA MODAS S.A.) -11,39% (R$ 7,00)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -4,62% (R$ 57,66)\n• ALPA4 (ALPARGATAS S.A.) -4,39% (R$ 9,79)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -3,73% (R$ 5,16)\n• LIGT3 (LIGHT S.A.) -2,40% (R$ 2,44)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -2,11% (R$ 2,78)\n• LREN3 (LOJAS RENNER S.A.) -2,05% (R$ 8,62)\n• SAPR4 (CIA SANEAMENTO DO PARANA - SAN) -1,94% (R$ 6,56)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,75% (R$ 1,68)\n• BRAV3 (BRAVA ENERGIA S.A.) -1,74% (R$ 10,75)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) -1,73% (R$ 31,72)\n• ALUP11 (ALUPAR INVESTIMENTO S/A) -1,72% (R$ 32,64)\n• AMER3 (AMERICANAS S.A) -1,69% (R$ 3,48)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -1,59% (R$ 0,62)\n• SBFG3 (GRUPO SBF SA) -1,58% (R$ 3,74)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) -1,57% (R$ 58,35)\n• CMIG4 (CIA ENERGETICA DE MINAS GERAIS) -1,54% (R$ 10,87)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VCRI11 (VINCI CREDIT SECURITIES FUNDO ) +4,94% (R$ 6,80)\n• WHGR11 (WHG REAL ESTATE FUNDO DE INVES) +4,69% (R$ 8,03)\n• RECR11 (FUNDO DE INVESTIMENTO IMOBILIÁ — papel) +4,36% (R$ 54,37)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +3,83% (R$ 91,03)\n• SNEL11 (SUNO ENERGIAS LIMPAS FUNDO DE ) +3,75% (R$ 6,64)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) +3,40% (R$ 3,95)\n• HGCR11 (PÁTRIA RECEBÍVEIS IMOBILIÁRIOS — papel) +3,34% (R$ 88,87)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +3,30% (R$ 86,15)\n• PCIP11 (PATRIA CRÉDITO IMOBILIÁRIO ÍND) +3,10% (R$ 68,10)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) +3,03% (R$ 9,85)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• TEPP11 (TELLUS PROPERTIES - FUNDO DE I — tijolo: lajes) -4,33% (R$ 6,40)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) -0,95% (R$ 73,79)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) -0,88% (R$ 6,79)\n• AZPL11 (AZ QUEST PANORAMA LOGÍSTICA FU) -0,66% (R$ 7,55)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -0,57% (R$ 35,00)\n• MIDW11 (MIDWAY MALL FUNDO DE INVESTIME) -0,45% (R$ 11,00)\n• TD5011 (TD5011) -0,42% (R$ 54,33)\n• RIFF11 (RIFF CIC DE CLASSES INCENTIVAD) -0,29% (R$ 6,95)\n• DEBB11 (BTG PACTUAL TEVA DEBÊNTURES DI) -0,06% (R$ 17,57)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,71%\n• Nasdaq (EUA): +0,63%\n• Dow Jones (EUA): +0,86%\n• Euro Stoxx 50 (Europa): +0,25%\n• Nikkei 225 (Japão): -0,61%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -0,93% (US$ 49,391)\n• Ethereum: -0,71% (US$ 1,577)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,9%"
+  "radar": "📊 Radar do Mercado · 27/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+4,24% na média) · que mais caiu: Retail Trade (-2,54%)\n• Ações líquidas da B3: média de +0,38% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +1,04%\n\n📈 Maiores altas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +18,68% (R$ 17,22)\n• JALL3 (JALLES MACHADO S.A.) +5,97% (R$ 2,13)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) +5,77% (R$ 12,09)\n• RAIZ44 (RAIZEN S.A.) +5,39% (R$ 0,18)\n• CASH3 (MÉLIUZ S.A.) +4,93% (R$ 3,62)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +4,88% (R$ 0,43)\n• SIMH3 (SIMPAR S.A.) +4,40% (R$ 5,69)\n• AUAU3 (UNIÃO PET PARTICIPAÇÕES S.A.) +4,26% (R$ 4,89)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +4,11% (R$ 0,76)\n• KLBN11 (KLABIN S.A.) +3,84% (R$ 14,06)\n• KLBN4 (KLABIN S.A.) +3,69% (R$ 2,81)\n• EMBJ3 (EMBRAER S.A.) +3,42% (R$ 115,47)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,23% (R$ 8,96)\n• PINE4 (BCO PINE S.A.) +2,95% (R$ 11,50)\n• LJQQ3 (LOJAS QUERO-QUERO S/A) +2,88% (R$ 1,07)\n• MDIA3 (M.DIAS BRANCO S.A. IND COM DE ) +2,67% (R$ 15,37)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +2,61% (R$ 8,27)\n• MYPK3 (IOCHPE MAXION S.A.) +2,58% (R$ 10,32)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) +2,44% (R$ 2,94)\n• VIVA3 (VIVARA PARTICIPAÇOES S.A) +2,44% (R$ 14,25)\n📉 Maiores baixas — ações (top 20):\n• RAIZ53 (RAIZEN S.A.) -25,12% (R$ 0,11)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) -11,77% (R$ 2,40)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) -11,55% (R$ 5,59)\n• CEAB3 (CEA MODAS S.A.) -11,39% (R$ 7,00)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -4,62% (R$ 57,66)\n• ALPA4 (ALPARGATAS S.A.) -4,39% (R$ 9,79)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -3,73% (R$ 5,16)\n• LIGT3 (LIGHT S.A.) -2,40% (R$ 2,44)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) -2,11% (R$ 2,78)\n• LREN3 (LOJAS RENNER S.A.) -2,05% (R$ 8,62)\n• SAPR4 (CIA SANEAMENTO DO PARANA - SAN) -1,94% (R$ 6,56)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,75% (R$ 1,68)\n• BRAV3 (BRAVA ENERGIA S.A.) -1,74% (R$ 10,75)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) -1,73% (R$ 31,72)\n• ALUP11 (ALUPAR INVESTIMENTO S/A) -1,72% (R$ 32,64)\n• AMER3 (AMERICANAS S.A) -1,69% (R$ 3,48)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -1,59% (R$ 0,62)\n• SBFG3 (GRUPO SBF SA) -1,58% (R$ 3,74)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) -1,57% (R$ 58,35)\n• CMIG4 (CIA ENERGETICA DE MINAS GERAIS) -1,54% (R$ 10,87)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• VCRI11 (VINCI CREDIT SECURITIES FUNDO ) +4,94% (R$ 6,80)\n• WHGR11 (WHG REAL ESTATE FUNDO DE INVES) +4,69% (R$ 8,03)\n• RECR11 (FUNDO DE INVESTIMENTO IMOBILIÁ — papel) +4,36% (R$ 54,37)\n• XPML11 (XP MALLS FUNDO DE INVESTIMENTO — tijolo: shoppings) +3,83% (R$ 91,03)\n• SNEL11 (SUNO ENERGIAS LIMPAS FUNDO DE ) +3,75% (R$ 6,64)\n• VGHF11 (VALORA HEDGE FUND FUNDO DE INV) +3,40% (R$ 3,95)\n• HGCR11 (PÁTRIA RECEBÍVEIS IMOBILIÁRIOS — papel) +3,34% (R$ 88,87)\n• XPLG11 (XP LOG FUNDO DE INVESTIMENTO I — tijolo: logística) +3,30% (R$ 86,15)\n• PCIP11 (PATRIA CRÉDITO IMOBILIÁRIO ÍND) +3,10% (R$ 68,10)\n• ALZR11 (ALIANZA TRUST RENDA IMOBILIÁRI) +3,03% (R$ 9,85)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• TEPP11 (TELLUS PROPERTIES - FUNDO DE I — tijolo: lajes) -4,33% (R$ 6,40)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n• HIGH11 (NU IBOV SMART HIGH BETA B3 CLA) -0,95% (R$ 73,79)\n• OIAG11 (OURINVEST INNOVATION FIAGRO IM) -0,88% (R$ 6,79)\n• AZPL11 (AZ QUEST PANORAMA LOGÍSTICA FU) -0,66% (R$ 7,55)\n• HASH11 (HASHDEX NASDAQ CME CRYPTO INDE) -0,57% (R$ 35,00)\n• MIDW11 (MIDWAY MALL FUNDO DE INVESTIME) -0,45% (R$ 11,00)\n• TD5011 (TD5011) -0,42% (R$ 54,33)\n• RIFF11 (RIFF CIC DE CLASSES INCENTIVAD) -0,29% (R$ 6,95)\n• DEBB11 (BTG PACTUAL TEVA DEBÊNTURES DI) -0,06% (R$ 17,57)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): +0,71%\n• Nasdaq (EUA): +0,63%\n• Dow Jones (EUA): +0,86%\n• Euro Stoxx 50 (Europa): +0,25%\n• Nikkei 225 (Japão): -0,61%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,14% (US$ 49,862)\n• Ethereum: +1,09% (US$ 1,595)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,9%"
 }
