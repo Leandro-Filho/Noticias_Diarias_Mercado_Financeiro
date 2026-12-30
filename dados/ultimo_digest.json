@@ -1,225 +1,237 @@
 {
-  "gerado_em": "2026-12-29T18:57:41.658959+00:00",
+  "gerado_em": "2026-12-30T11:22:14.837063+00:00",
   "itens": [
     {
-      "title": "Bolsas da Europa fecham de lado, de olho em conflitos geopolíticos e com liquidez reduzida",
+      "title": "Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30)",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-de-lado-de-olho-em-conflitos-geopoliticos-e-com-liquidez-reduzida-jcav/",
+      "link": "https://www.moneytimes.com.br/caged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens/",
       "categorias": [
-        "exterior"
-      ],
-      "resumo": "Os mercados europeus encerraram o pregão com variações mínimas e sem direção clara, refletindo a cautela dos investidores diante de tensões geopolíticas intensificadas e a baixa liquidez típica do período entre o Natal e o Ano Novo.",
-      "mecanismo": "A combinação de conflitos ativos (EUA-Cuba, Rússia-Ucrânia, Oriente Médio) e a expectativa de manutenção de juros elevados nos EUA, evidenciada pelo avanço dos rendimentos dos Treasuries, inibe a entrada de capital em ativos de risco; simultaneamente, a escassez de volume de negócios na semana pré-férias amplifica a volatilidade e impede a formação de tendências fortes, mantendo o mercado em observação.",
-      "implicacao": "Diante da incerteza macroeconômica e da pressão sobre os juros globais, o setor de energia tende a se beneficiar como ativo defensivo e de hedge contra choques geopolíticos, já que a interrupção de rotas marítimas e a tensão no Estreito de Ormuz sustentam a premiação de risco no preço do petróleo, enquanto o setor de tecnologia opera de forma mista, dependendo da resiliência da demanda por infraestrutura de IA frente às barreiras comerciais EUA-China.",
-      "risco": "Uma resolução diplomática rápida dos conflitos no Oriente Médio ou em Cuba, ou uma sinalização de flexibilização monetária mais agressiva pelo Fed na ata, poderia reverter a cautela e provocar uma correção nas cotações de energia e uma rotação para ativos de crescimento.",
-      "proximo_evento": "Divulgação da ata da mais recente reunião de política monetária do Federal Reserve (Fed), agendada para o dia seguinte à publicação da notícia.",
-      "key_numbers": [
-        "FTSE 100: 10945,47 pontos",
-        "DAX: 26513,73 pontos",
-        "CAC 40: 8396,09 pontos",
-        "PSI 20: 9818,87 pontos"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Wall Street oscila de olho na ata do Fed e na crise entre EUA e Cuba",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/wall-street-oscila-de-olho-na-ata-do-fed-e-na-crise-entre-eua-e-cuba-davs/",
-      "categorias": [
-        "exterior"
-      ],
-      "resumo": "Os mercados americanos iniciaram a sessão em tom misto, refletindo a cautela investidores diante da escalada militar entre EUA e Cuba e da iminência de novas barreiras comerciais contra a China.",
-      "mecanismo": "A combinação de tensão geopolítica direta (ataque a Cuba) e a aprovação de leis restritivas à exportação de chips para a China aumenta a percepção de risco sistêmico, o que, somado ao aumento dos yields dos Treasuries, reduz o apetite por ativos de risco e pressiona os índices acionários, enquanto o mercado aguarda a ata do Fed para calibrar expectativas sobre a trajetória dos juros, que estão atualmente na faixa de 4% a 4,25%.",
-      "implicacao": "Com o aumento da aversão ao risco e a pressão sobre os yields, o setor de tecnologia tende a enfrentar volatilidade e possível desvalorização, já que é o mais exposto tanto às restrições de exportação de chips quanto à sensibilidade a taxas de juros mais altas, enquanto setores defensivos podem ganhar tração como refúgio.",
-      "risco": "A tese de cautela pode ser invalidada se a ata do Fed indicar uma postura mais dovish do que o esperado ou se a crise geopolítica com Cuba for rapidamente contida, revertendo o fluxo de capital para ativos de risco.",
-      "proximo_evento": "Divulgação da ata da reunião do Federal Reserve (Fed) nesta quarta-feira, que detalhará o raciocínio por trás do último aumento de juros.",
-      "key_numbers": [
-        "S&P 500: 7.417,60 pontos",
-        "Nasdaq: 25.102,555 pontos",
-        "Juros Fed: 4% a 4,25% a.a.",
-        "Dow Jones: 50.476,75 pontos"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/fora-do-radar-do-ibovespa-32-ativos-mais-que-dobram-volume-de-negociacao-na-b3-em-2026-jcav/",
-      "categorias": [
+        "renda_fixa",
         "acoes"
       ],
-      "resumo": "Um levantamento indica que 32 ações negociadas na B3 mais que dobraram seu volume financeiro médio diário em 2026, com destaque para papéis fora do Ibovespa e setores bancário e imobiliário.",
-      "mecanismo": "O aumento consistente do volume financeiro, confirmado mesmo após a exclusão de pregões atípicos, sugere uma expansão estrutural da liquidez e do interesse institucional ou de varejo nesses ativos, o que tende a reduzir a volatilidade de preço e facilitar a entrada e saída de posições, independentemente da direção do preço.",
-      "implicacao": "Com a liquidez se expandindo para fora do núcleo do Ibovespa, o setor de small caps e mid caps, especialmente bancos regionais e incorporadoras, tende a ganhar relevância na alocação de carteiras, já que a maior profundidade de mercado reduz o custo de transação e atrai gestores que buscam alfa fora dos grandes índices.",
-      "risco": "O aumento do volume financeiro não garante valorização, pois pode refletir apenas maior rotação de posições ou vendas, e a liquidez pode evaporar rapidamente se o apetite por risco recuar ou se os fundamentos das empresas não sustentarem o interesse.",
-      "proximo_evento": "Publicação dos balanços trimestrais (4T26) das empresas listadas no levantamento, que podem confirmar ou desmentir a tese de crescimento que atraiu o volume adicional.",
+      "resumo": "O Ibovespa encerrou o penúltimo pregão de 2026 em alta, recuperando os 168 mil pontos, enquanto o mercado aguarda os dados de emprego (Caged) e a ata do Federal Reserve com liquidez reduzida.",
+      "mecanismo": "A recuperação do Ibovespa ocorre em um ambiente de liquidez escassa, o que amplifica a sensibilidade a novos fluxos de informação; a expectativa de geração de 27.500 vagas no Caged e a leitura da ata do Fed determinam a direção dos juros globais e locais, impactando diretamente o custo de capital e a apetite por risco em ativos brasileiros.",
+      "implicacao": "Com a Selic projetada em 13,75% e o PIB em 1,67%, o setor de consumo e empresas sensíveis a juros tende a reagir positivamente a sinais de estabilidade no emprego e ausência de surpresa hawkish do Fed, já que a manutenção do crescimento econômico sustenta a demanda interna mesmo com juros elevados.",
+      "risco": "A baixa liquidez do pregão pode gerar volatilidade excessiva e movimentos erráticos caso os dados do Caged fiquem abaixo da mediana de 27.500 vagas ou a ata do Fed sinalize uma postura mais restritiva do que o esperado.",
+      "proximo_evento": "Divulgação da ata da última reunião do Federal Reserve (16h) e dos dados do Caged de novembro (10h30) no dia 30 de dezembro de 2026.",
       "key_numbers": [
-        "Crescimento do volume diário: 155,5%",
-        "Volume diário total: R$ 3,03 bilhões",
-        "Ativos fora do Ibovespa: 75%",
-        "Selic (fim do ano): 13.75%"
+        "Ibovespa: 168.224,93 pontos",
+        "Dólar: R$ 5,6778",
+        "Selic (Focus): 13,75%",
+        "Caged (Expectativa): 27.500 vagas"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)",
+      "title": "Bolsas da Ásia fecham mistas, com alta no Japão e queda na Coreia do Sul",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-sobe-de-olho-de-olho-na-inflacao-do-aluguel-e-dados-do-mercado-de-trabalho-5-coisas-para-saber-antes-de-investir-hoje-29-davs/",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-com-alta-no-japao-e-queda-na-coreia-do-sul-fets/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "Os mercados asiáticos encerraram o pregão de 30 de dezembro com resultados divergentes, impulsionados por uma correção nas ações de tecnologia em Wall Street que penalizou os índices coreanos, enquanto o Japão e a China continental registraram altas modestas.",
+      "mecanismo": "A queda nas grandes empresas de tecnologia nos EUA gerou um efeito de contágio negativo nos mercados asiáticos com forte exposição ao setor de semicondutores, como a Coreia do Sul, onde a SK Hynix e a Samsung recuaram, enquanto o Japão manteve resiliência com alta no Nikkei, refletindo a rotação de capital e a sensibilidade setorial específica de cada bolsa à volatilidade global de tech.",
+      "implicacao": "Diante da volatilidade nas ações de tecnologia e semicondutores, a classe de ativos de defensivos e setores menos correlacionados ao ciclo de IA tende a ganhar atratividade como refúgio, já que a incerteza sobre a sustentabilidade das altas recentes nos índices de tech aumenta a aversão ao risco global.",
+      "risco": "O cenário de alta mista pode ser invalidado se a correção em Wall Street se aprofundar em 2027, transformando a volatilidade atual em uma tendência de baixa mais ampla que derrube os índices asiáticos, que já acumulam ganhos superiores a 21% em 2026.",
+      "proximo_evento": "Reabertura das bolsas do Japão e da Coreia do Sul em 4 de janeiro de 2027, momento em que os investidores reagirão aos movimentos de fechamento de 2026 e às novas direções do mercado global de tecnologia.",
+      "key_numbers": [
+        "Nikkei 225: 61.060,46 pontos",
+        "Kospi: 5.177,80 pontos",
+        "Hang Seng: 22.723,81 pontos",
+        "Xangai Composto: 3.583,57 pontos"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Tempo real: Ibovespa reage ao Caged no último pregão de 2026",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-30-12-26-davs/",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O Ibovespa opera em alta nesta terça-feira, impulsionado por dados de inflação e emprego que sugerem estabilidade econômica, apesar de tensões geopolíticas internacionais.",
-      "mecanismo": "A desaceleração do IGP-M e o recorde de baixa no desemprego reforçam a tese de que a atividade econômica brasileira mantém tração, o que sustenta a recuperação do índice mesmo com o dólar operando estável em R$ 5,67, alinhado à mediana do Focus de R$ 5,675 para o fim do ano.",
-      "implicacao": "Com o desemprego no menor patamar histórico e inflação de aluguel pressionando, o setor de varejo e bens de consumo tende a se beneficiar, já que a renda disponível da população está mais firme, sustentando a demanda interna.",
-      "risco": "A escalada das tensões no Estreito de Ormuz ou novos choques geopolíticos podem elevar o prêmio de risco e pressionar os ativos de risco, invalidando a recuperação local.",
-      "proximo_evento": "Último pregão de 2026, nesta quarta-feira (30), quando o mercado definirá o fechamento anual do Ibovespa e do câmbio.",
+      "resumo": "No último pregão de 2026, o Ibovespa reage aos dados do Caged de novembro, que apontam a criação de 27.500 vagas, enquanto o mercado digere a queda de 1% no petróleo e a volatilidade das criptomoedas.",
+      "mecanismo": "A geração de 27.500 empregos formais no Caged, somada à expectativa de IPCA em 5,21% e Selic em 13,75% no fim do ano, sugere uma economia com atividade moderada e inflação ainda elevada, o que mantém o custo de crédito alto e limita a expansão do crédito, impactando diretamente a demanda por bens duráveis e o consumo das classes de menor renda.",
+      "implicacao": "Com a Selic projetada em 13,75% e o PIB crescendo apenas 1,67%, o setor de consumo básico e varejo tende a enfrentar margens pressionadas, já que o custo de capital elevado e o crescimento econômico modesto limitam a capacidade de endividamento e a expansão da base de consumidores.",
+      "risco": "A leitura de que o mercado de trabalho está mais forte do que o esperado pode levar a uma revisão para cima das expectativas de inflação, forçando o Banco Central a manter a Selic em patamares mais altos por mais tempo do que o projetado.",
+      "proximo_evento": "Divulgação da ata do Federal Reserve e os dados de fluxo cambial semanal no Brasil, que podem influenciar a taxa de câmbio e o apetite por risco global.",
       "key_numbers": [
+        "Caged (novembro): 27.500 vagas",
+        "Selic (fim 2026): 13.75%",
+        "IPCA (fim 2026): 5.2133%",
+        "PIB (2026): 1.6725%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Bolsas de Nova York fecham no vermelho com pressão do setor de tecnologia",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-vermelho-com-pressao-do-setor-de-tecnologia-davs/",
+      "categorias": [
+        "exterior"
+      ],
+      "resumo": "Os principais índices de Nova York encerraram a sessão em queda, impulsionados por temores sobre a sustentabilidade do setor de inteligência artificial e pelo aumento dos rendimentos dos títulos do Tesouro americano.",
+      "mecanismo": "A elevação do yield dos títulos de 10 anos para 5,105% aumenta o custo de capital e a exigência de retorno dos investidores, o que pressiona as valuations de empresas de tecnologia que dependem de financiamento por dívida para expandir sua infraestrutura de IA, gerando uma rotação de ativos para classes mais defensivas ou sensíveis a juros.",
+      "implicacao": "Com o aumento dos juros de referência nos EUA e a pressão sobre as valuations de tecnologia, o setor de IA tende a enfrentar maior volatilidade e correções, enquanto classes de ativos sensíveis a juros, como títulos de renda fixa de curto prazo, podem se tornar mais atrativas em comparação com ações de crescimento.",
+      "risco": "A tese de queda pode ser invalidada se o Federal Reserve sinalizar uma pausa ou reversão no ciclo de alta de juros, ou se as empresas de tecnologia demonstrarem lucratividade suficiente para sustentar seus múltiplos mesmo com custos de capital mais elevados.",
+      "proximo_evento": "A divulgação dos próximos relatórios trimestrais das grandes empresas de tecnologia e as próximas reuniões do Federal Reserve, que definirão o caminho das taxas de juros americanas.",
+      "key_numbers": [
+        "Yield Tesouro 10 anos: 5,105%",
+        "S&P 500: 7.393,40 pontos",
+        "Nasdaq: 24.936,33 pontos",
+        "Dow Jones: 50.455,94 pontos"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/",
+      "categorias": [
+        "acoes"
+      ],
+      "resumo": "O Ibovespa encerrou o penúltimo pregão de 2026 em alta, impulsionado por dados de emprego recorde e a troca de comando no Banco do Brasil, enquanto o dólar se manteve estável apesar da força externa.",
+      "mecanismo": "A combinação do desemprego em 5% (menor da série) e a desaceleração do IGP-M para 0,43% reforça a tese de que a inflação está sob controle, o que sustenta a expectativa de manutenção da Selic em 13,75% (mediana do Focus) e favorece a alocação em ações de valor e bancos, que se beneficiam de um ambiente de crédito mais previsível e demanda doméstica forte.",
+      "implicacao": "Com a inflação desacelerando e o emprego em máxima histórica, o setor bancário tende a se beneficiar, já que a estabilidade macroeconômica reduz o risco de crédito e sustenta a margem de lucro, enquanto a manutenção da Selic em patamar elevado (13,75%) preserva a atratividade dos rendimentos fixos para captação de recursos.",
+      "risco": "Um tom mais duro do Fed nos EUA pode reacender temores de juros altos globais, pressionando o câmbio e o apetite por risco em emergentes, além do risco político associado às novas nomeações ministeriais.",
+      "proximo_evento": "Divulgação da ata da reunião do Federal Reserve (Fed) e a posse dos novos ministros nomeados para 2027, que podem alterar a dinâmica fiscal e regulatória.",
+      "key_numbers": [
+        "Ibovespa: 168.224,93 pontos",
+        "Desemprego: 5%",
         "IGP-M (dez): 0,43%",
-        "Desemprego (nov): 5%",
-        "Dólar (R$/US$): 5,6766",
-        "Ibovespa: 167.587,72"
+        "Dólar: R$ 5,6778"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Fundo imobiliário tem valorização em imóveis e patrimônio sobe mais de 21%; Ifix recua",
+      "title": "Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/fundo-imobiliario-tem-valorizacao-em-imoveis-e-patrimonio-sobe-2152-ifix-recua-jcav/",
+      "link": "https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/",
+      "categorias": [
+        "renda_fixa",
+        "acoes"
+      ],
+      "resumo": "O dólar fechou em leve queda frente ao real, beneficiado pela resistência da moeda brasileira mesmo com o DXY em alta global, enquanto o mercado digere dados domésticos fortes e aguarda a ata do Fed.",
+      "mecanismo": "A combinação de um mercado global mais firme para o dólar (DXY em alta) com a ausência de novos gatilhos geopolíticos (EUA-Cuba) e a liquidez reduzida de fim de ano limitou a pressão sobre o câmbio; simultaneamente, a desaceleração do IGP-M e a queda do desemprego reforçam a resiliência do real, que se mantém próximo da mediana do Focus para o fim do ano (R$ 5,675), sugerindo que o mercado precifica estabilidade cambial apesar do cenário externo.",
+      "implicacao": "Com o câmbio estável e a inflação de preços administrados (IGP-M) desacelerando, ativos sensíveis a custos de insumos e margens, como o setor de varejo e construção civil, tendem a ver melhorias na perspectiva de rentabilidade, já que a estabilidade do real reduz a pressão de repasse cambial para os preços finais.",
+      "risco": "Um tom mais duro na comunicação do Fed pode reacender a pressão sobre o câmbio, invalidando a tese de estabilidade do real e forçando uma reprecificação de ativos locais.",
+      "proximo_evento": "Divulgação da ata da última reunião do Federal Reserve (Fed), prevista para esta quarta-feira (30 de dezembro).",
+      "key_numbers": [
+        "Dólar (fechamento): R$ 5,6778",
+        "DXY: 106.8050",
+        "IGP-M (dezembro): 0,43%",
+        "Desemprego (trimestre): 5%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "A análise de liquidez on-chain indica que o Bitcoin possui suporte comprador robusto próximo a US$ 40.800, mas enfrenta resistência vendedora significativa entre US$ 50.000 e US$ 52.000, limitando a alta no curto prazo.",
+      "mecanismo": "A quebra da barreira dos US$ 50.000 depende da absorção das ordens de venda repousantes concentradas na Binance, pois a liquidez de compra na faixa de US$ 40.800 é superior à oferta imediata acima do preço atual, criando um desequilíbrio que favorece os compradores caso a demanda spot se intensifique.",
+      "implicacao": "Com a liquidez de venda acima do preço sendo mais fina que a de compra abaixo, a classe de ativos criptoativos tende a apresentar resiliência em quedas profundas, já que o suporte estrutural em US$ 40.800 atua como limite inferior para o range de negociação atual.",
+      "risco": "A liquidez reduzida do período de festas pode amplificar movimentos de preço em ambas as direções, aumentando a probabilidade de rompimentos falsos (fakeouts) que invalidariam a leitura de suporte técnico.",
+      "proximo_evento": "O retorno consistente dos fluxos diários para os ETFs de Bitcoin e a estabilização da liquidez spot na Coinbase após o período de baixa atividade de fim de ano.",
+      "key_numbers": [
+        "Suporte comprador: US$ 40.800",
+        "Resistência vendedora: US$ 50.000 - US$ 52.000",
+        "Queda mensal atual: 18,1%",
+        "Preço atual: US$ 48.700"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "A Coinbase confirmou uma perda de US$ 87,5 milhões após um exploit na rede Solana que permitiu depósitos fraudulentos, incidente que a empresa detectou em oito minutos e mitigou com a suspensão automática do processamento.",
+      "mecanismo": "O ataque explorou uma falha na verificação de depósitos da Solana, permitindo que o invasor creditasse fundos inexistentes e saqueasse ativos legítimos; a resposta rápida da Coinbase evitou perdas adicionais de US$ 16,2 milhões e recuperou US$ 11 milhões, mas o incidente expõe vulnerabilidades sistêmicas na infraestrutura de custódia de criptoativos que podem elevar os custos de segurança e a desconfiança institucional no setor.",
+      "implicacao": "Com a exposição de falhas críticas em exchanges centralizadas, a classe de ativos de segurança cibernética e infraestrutura de blockchain tende a ganhar relevância, já que investidores buscam proteção contra riscos operacionais e de custódia que ameaçam a adoção institucional de criptomoedas.",
+      "risco": "O impacto pode ser limitado se a Coinbase demonstrar que o incidente foi isolado e se a recuperação dos fundos for integral, minimizando o efeito negativo sobre a confiança do mercado e os custos de seguro cibernético.",
+      "proximo_evento": "A divulgação do relatório completo de auditoria de segurança da Coinbase e possíveis ações regulatórias ou judiciais contra a empresa por falhas de controle interno.",
+      "key_numbers": [
+        "Perda confirmada: US$ 87,5 milhões",
+        "Depósitos fraudulentos tentados: 298",
+        "Perdas evitadas: US$ 16,2 milhões",
+        "Fundos recuperados: US$ 11 milhões"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "NexPoint Real Estate: Diversified Platform To Watch For, But Not A Buy Yet",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981035-nexpoint-real-estate-diversified-platform-to-watch-for-but-not-a-buy-yet?source=feed_all_articles",
       "categorias": [
         "imobiliario"
       ],
-      "resumo": "O fundo BBRC11 registrou um salto de 21,52% em seu patrimônio líquido após a conclusão de um laudo de reavaliação de seus ativos imobiliários, enquanto o índice IFIX fechou em queda de 0,52% na véspera.",
-      "mecanismo": "A reavaliação contábil dos imóveis elevou o valor patrimonial do fundo em R$ 35,8 milhões, o que dilui o preço da cota em relação ao patrimônio (reduzindo o P/VP) e pode atrair investidores focados em valor, embora não gere caixa imediato; esse movimento individual ocorre em um contexto de mercado de FIIs com leve recuo no IFIX, sugerindo rotação de capital para ativos com notícias positivas específicas ou melhor relação risco-retorno pontual.",
-      "implicacao": "Com a Selic projetada em patamares elevados (13,75%), FIIs de tijolo com forte componente de valorização patrimonial e dividendos consistentes tendem a se destacar como refúgio de renda, já que a reavaliação dos ativos melhora a atratividade do P/VP e a percepção de segurança do patrimônio, mesmo em um ambiente de juros altos que pressiona a liquidez do setor.",
-      "risco": "A valorização é puramente contábil e não representa entrada de caixa, de modo que, se a liquidez do mercado de FIIs continuar fraca ou se os juros reais subirem além do esperado, a cota pode não sustentar o novo patamar de preço, revertendo a alta.",
-      "proximo_evento": "A divulgação do relatório gerencial mensal do fundo, que confirmará a distribuição de proventos e a liquidez real dos ativos, além da próxima reunião do Copom em janeiro de 2027, que definirá a trajetória da Selic (mediana Focus de 13,75% para o fim de 2026).",
+      "resumo": "O analista Albert Anthony classifica a NexPoint Real Estate como uma plataforma diversificada de REITs que merece monitoramento, mas conclui que o momento atual não é favorável para a compra.",
+      "mecanismo": "A avaliação negativa imediata decorre da percepção de que, apesar da diversificação da plataforma, os fundamentos ou a valuação atual não oferecem uma margem de segurança ou catalisador imediato suficiente para justificar a entrada no ativo neste momento específico do ciclo de mercado.",
+      "implicacao": "Para o setor de REITs diversificados, a cautela de analistas independentes sugere que o mercado pode estar precificando otimisticamente a resiliência dessas plataformas, o que tende a limitar o upside de curto prazo até que novos catalisadores de crescimento ou melhorias na eficiência operacional sejam comprovados.",
+      "risco": "O raciocínio de 'não comprar' pode ser invalidado se a empresa anunciar uma reestruturação de portfólio agressiva ou se houver uma queda acentuada nos juros que aumente drasticamente a atratividade dos dividendos e do valor intrínseco dos ativos imobiliários.",
+      "proximo_evento": "Próxima divulgação de resultados trimestrais da NexPoint Real Estate ou novos relatórios de análise que possam alterar a visão sobre a atratividade da plataforma.",
       "key_numbers": [
-        "Valorização patrimonial: 21,52%",
-        "IFIX (28/12): 3.607,95",
-        "Selic (fim 2026): 13,75%",
-        "IPCA (fim 2026): 5,21%"
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.2133%",
+        "Câmbio R$/US$ (fim do ano): 5.675",
+        "PIB (crescimento no ano): 1.6725%"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Starwood Property Trust Cuts The Dividend (Rating Upgrade)",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981031-starwood-property-trust-cuts-the-dividend-rating-upgrade?source=feed_all_articles",
+      "categorias": [
+        "imobiliario"
+      ],
+      "resumo": "A Starwood Property Trust anunciou a redução de seu dividendo, mas a análise associada resultou em uma elevação da recomendação de compra para o papel.",
+      "mecanismo": "A decisão de cortar o dividendo sugere uma realocação estratégica de capital, possivelmente para reforçar o balanço ou investir em oportunidades de crescimento, o que, somado à avaliação de que o preço atual subestima o valor intrínseco da empresa, justifica a melhora na classificação de rating.",
+      "implicacao": "Para o setor de REITs (Trusts de Imóveis), o movimento indica que investidores devem priorizar a qualidade do balanço e o potencial de valorização do patrimônio sobre o rendimento imediato, já que cortes de dividendos podem ser precedentes de reestruturações que geram valor no médio prazo.",
+      "risco": "O corte de dividendos pode ser interpretado pelo mercado como um sinal de estresse financeiro ou queda nas receitas operacionais, o que poderia pressionar o preço das ações se a tese de valorização não se concretizar.",
+      "proximo_evento": "Divulgação dos resultados trimestrais da empresa ou a próxima reunião de conselho para detalhar a nova política de distribuição de lucros.",
+      "key_numbers": [
+        "Selic (fim do ano): 13.75%",
+        "IPCA (fim do ano): 5.2133%",
+        "Câmbio R$/US$ (fim do ano): 5.675",
+        "PIB (crescimento no ano): 1.6725%"
       ],
       "sentiment": "up"
-    },
-    {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "A corretora brasileira Brasil Bitcoin suspendeu suas operações após um suposto hack que drenou cerca de US$ 6,7 milhões em ativos digitais de suas carteiras. O incidente ocorre em um momento de fragilidade regulatória, logo após a empresa ser obrigada judicialmente a publicar um relatório de reservas.",
-      "mecanismo": "A violação de segurança expôs uma falha crítica na custódia de ativos, com saques suspeitos em 15 blockchains (destaque para Tron, Bitcoin e Ethereum) que consumiram parcela significativa das reservas divulgadas recentemente. Isso gera uma crise de confiança imediata, pois a capacidade da corretora de honrar saques futuros é questionada, especialmente considerando o passivo pré-existente de R$ 9,6 milhões admitido em disputa societária, o que pode levar a uma corrida de saques e iliquidez na plataforma.",
-      "implicacao": "O incidente tende a aumentar a aversão ao risco em relação a exchanges descentralizadas ou de menor porte no Brasil, beneficiando indiretamente plataformas maiores com provas de reservas auditadas e mais transparentes, já que investidores buscam segurança patrimonial em um cenário de alta volatilidade e ataques recorrentes ao setor.",
-      "risco": "A tese de migração para plataformas maiores pode ser invalidada se a Brasil Bitcoin conseguir recompor as reservas rapidamente com apoio de parceiros ou seguradoras, ou se o mercado interpretar o evento como isolado sem impacto sistêmico na confiança geral do setor cripto no Brasil.",
-      "proximo_evento": "Comunicação oficial da Brasil Bitcoin confirmando o montante exato das perdas e o plano de recomposição das reservas, além de possíveis novas ordens judiciais da Justiça de São Paulo para garantir a devolução dos ativos aos clientes.",
-      "key_numbers": [
-        "Perda estimada: US$ 6,7 milhões",
-        "Reserva de BTC drenada: 43%",
-        "Passivo prévio admitido: R$ 9,6 milhões",
-        "Blockchains afetadas: 15"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "renda_fixa",
-        "cripto"
-      ],
-      "resumo": "O Bitcoin opera em queda, testando a resistência dos $50.000, impulsionado pelo aumento dos rendimentos dos títulos do Tesouro dos EUA e pela incerteza geopolítica gerada por conflitos recentes.",
-      "mecanismo": "O aumento dos rendimentos dos títulos de longo prazo nos EUA (10 anos atingindo 5,103%) torna os ativos de risco, como criptomoedas, menos atrativos em comparação com a renda fixa, enquanto a liquidez reduzida de fim de ano amplifica a volatilidade e a pressão vendedora sobre o BTC.",
-      "implicacao": "Com o aumento dos juros reais e a aversão ao risco global, a classe de ativos de criptomoedas tende a sofrer pressão vendedora, pois o custo de oportunidade de manter posições em ativos de alta volatilidade aumenta frente à segurança de títulos soberanos.",
-      "risco": "A tese de queda pode ser invalidada se as atas do FOMC sinalizarem uma pausa ou flexibilização na política monetária, ou se a resolução rápida dos conflitos geopolíticos reduzir a aversão ao risco e atrair fluxo de volta para ativos de risco.",
-      "proximo_evento": "Divulgação das atas da reunião de dezembro do FOMC (Federal Open Market Committee) dos EUA, prevista para quarta-feira, que podem trazer sinais sobre a postura futura da política monetária americana.",
-      "key_numbers": [
-        "BTC Spot: $48.000",
-        "Yield US 10 anos: 5,103%",
-        "Suporte técnico: $45.000",
-        "VWAP 30 dias: $48.470"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "FHFA House Price Index Retreats From Record High In October",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980920-fhfa-house-price-index-retreats-from-record-high-october?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "O índice de preços de imóveis da FHFA registrou uma queda em outubro, afastando-se do recorde histórico atingido anteriormente.",
-      "mecanismo": "A desaceleração nos preços residenciais indica um esfriamento da demanda ou uma correção no mercado imobiliário dos EUA, o que pode reduzir a pressão inflacionária sobre o componente de habitação e, consequentemente, influenciar a trajetória de juros futuros, embora o impacto direto no Brasil seja limitado pela autonomia da política monetária local, onde a Selic está projetada em 13,75% para o fim de 2026.",
-      "implicacao": "Com sinais de arrefecimento no mercado imobiliário americano, o setor de construção civil e bens de consumo duráveis nos EUA tende a enfrentar menor demanda, o que pode afetar negativamente as exportações brasileiras de commodities e insumos industriais destinados a esse mercado, impactando positivamente a competitividade de ativos locais menos expostos ao ciclo externo.",
-      "risco": "A queda nos preços pode ser temporária ou isolada, e se a economia americana mantiver resiliência, a correção pode não se traduzir em uma mudança estrutural na demanda por imóveis, invalidando a tese de enfraquecimento do setor.",
-      "proximo_evento": "Divulgação do índice de preços de imóveis da FHFA referente a novembro, prevista para janeiro de 2027.",
-      "key_numbers": [
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.2133%",
-        "Câmbio R$/US$ (fim de 2026): 5.675",
-        "PIB (crescimento em 2026): 1.6725%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4980898-the-stock-market-faces-a-steep-decline-in-2027-as-the-fed-fights-inflation?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa",
-        "exterior"
-      ],
-      "resumo": "Analistas projetam que a necessidade de a Fed manter condições financeiras restritivas para combater a inflação persistente pode levar à inversão da curva de juros em 2027, o que historicamente antecede quedas acentuadas no mercado de ações.",
-      "mecanismo": "A inflação, embora menor, permanece entranhada, forçando o Fed a manter ou elevar taxas de juros para atingir a meta; essa política de aperto monetário tende a inverter a curva de juros (curto prazo mais caro que longo prazo), um sinal clássico de estresse financeiro que, segundo padrões históricos, precede recessões e corrige o excesso de valuation nas bolsas.",
-      "implicacao": "Com a perspectiva de juros altos por mais tempo e risco de recessão, a classe de ativos de renda variável (ações) tende a enfrentar pressão de baixa, enquanto ativos de proteção como títulos de curto prazo ou caixa podem se tornar mais atrativos para preservação de capital.",
-      "risco": "A inversão da curva de juros é um indicador de probabilidade, não de certeza; a economia pode evitar a recessão se a inflação ceder mais rápido do que o esperado, permitindo que o Fed flexibilize a política antes de um choque severo no mercado acionário.",
-      "proximo_evento": "Monitoramento contínuo do Índice de Condições Financeiras da Chicago Fed, spreads de crédito de alto rendimento e volatilidade implícita em ações ao longo de 2027 para confirmar o aperto financeiro.",
-      "key_numbers": [
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.2133%",
-        "PIB (crescimento 2026): 1.6725%",
-        "Câmbio R$/US$ (fim de 2026): 5.675"
-      ],
-      "sentiment": "down"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [
-      "O artigo de perspectiva de mercado para 2027 sugere que aumentos de juros, uma bolha de IA e conflitos bélicos podem levar a uma estagnação do índice S&P 500.",
-      "O relatório de manufaturas do Dallas Fed indica que a atividade industrial está acelerando, apesar do enfraquecimento das condições de negócios."
-    ],
+    "renda_fixa": [],
     "acoes": [
-      "Ações da Magazine Luiza (MGLU3) operam em forte queda na manhã desta terça-feira (29), chegando a entrar em leilão após a abertura da sessão e devolvendo parte dos ganhos da sessão de ontem após a empresa negar as notícias de que a JD, uma das principais companhias do comércio eletrônico chinês, teria um acordo com a companhia.",
-      "A Wall Street caiu com as tensões envolvendo o roubo de código de IA do Google e as tensões com Cuba pesando sobre as ações.",
-      "A ação da Evolus subiu após a FDA aprovar o preenchimento Evolysse Sculpt, com comentários de BTIG e Stifel.",
-      "A ação da Cboe Global Markets está subindo hoje."
+      "Petrobras: Lula Panic Has Run Its Course",
+      "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients 'crazies'"
     ],
     "cripto": [
-      "Os fluxos de capital do Bitcoin atingiram um ritmo recorde de saída, com a capitalização realizada caindo 6,6%.",
-      "A Cointelegraph publicou uma análise sobre os maiores vencedores e perdedores do mercado de criptomoedas em 2026.",
-      "O ministro do Cazaquistão anunciou que o país adicionou Bitcoin minerado à sua reserva de criptomoedas.",
-      "A FTC da Coreia do Sul apoiou um plano que permite que as exchanges de criptomoedas contratem market makers."
+      "Strategy adicionou 2.500 BTC, mas as holdings de Bitcoin por ação caíram 5%.",
+      "A 21Shares vai encerrar 9 ETFs de criptomoedas nos EUA em janeiro.",
+      "O emprestador de Solana Save vai encerrar suas operações após um exploit, citando riscos de segurança de IA.",
+      "O Ethereum vai pausar o slashing de atestadores em meio a preocupações com segurança de IA."
     ],
     "debentures": [],
     "exterior": [
-      "Wall Street caiu pressionada pelo roubo de código de IA do Google e pelas tensões com Cuba.",
-      "O panorama de mercado para 2027 prevê que aumentos de juros, bolha de IA e guerra podem achatar o S&P 500.",
-      "Linhas aéreas suspenderam voos para Cuba após ataques militares dos EUA.",
-      "O mecanismo de pressão sobre os mercados é a combinação de tensões geopolíticas diretas, como os ataques a Cuba e a restrição de chips à China, com a manutenção de juros elevados nos EUA, o que reduz o apetite por risco e amplifica a volatilidade em um cenário de liquidez reduzida pré-férias.",
-      "O próximo evento a ser monitorado é a divulgação da ata da reunião do Federal Reserve, que detalhará o raciocínio por trás da política de juros, enquanto o mercado observa sinais de aperto financeiro e a possibilidade de uma correção mais acentuada em 2027."
+      "Os preços do petróleo caíram mais de 1% nesta quarta-feira (30), enquanto operadores minimizaram os ataques dos houthis na Arábia Saudita e o ataque dos Estados Unidos a Cuba, além de dados indicarem um aumento recente nos estoques de petróleo bruto norte-americanos.",
+      "O índice Nifty 50 da Índia fechou o pregão em queda de 0,51%.",
+      "O Índice Composto IDX da Indonésia fechou o pregão em alta de 0,60%.",
+      "Existe uma questão sobre se a 'Santa Claus rally' (alta de fim de ano) ocorrerá na Wall Street neste ano."
     ],
-    "imobiliario": [
-      "Um artigo do Seeking Alpha destaca a dificuldade de imaginar uma carteira de aposentadoria sem a inclusão de dois REITs específicos."
-    ]
+    "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "Com o cenário global apontando para a manutenção de juros elevados e riscos de estagnação no S&P 500, a atenção deve se voltar para a sustentabilidade do crescimento industrial nos EUA, conforme sinalizado pela aceleração da atividade no Dallas Fed. Esse dado é crucial para avaliar se a economia americana consegue suportar o aperto monetário sem entrar em recessão, o que impacta diretamente a atratividade relativa da renda fixa brasileira frente aos ativos de risco e à curva de juros americana.",
-    "acoes": "O mercado brasileiro se prepara para o último pregão de 2026, quando o Ibovespa definirá seu fechamento anual sustentado pela desaceleração do IGP-M e pelo recorde de baixa no desemprego, enquanto o dólar opera estável em R$ 5,67. No cenário corporativo, a Magazine Luiza enfrenta volatilidade após negar um acordo com a JD, e o aumento estrutural de volume em 32 ativos fora do radar do índice sugere maior liquidez, com os balanços do 4T26 como próximo catalisador para confirmar a tese de crescimento.",
-    "cripto": "O cenário atual combina pressão vendedora estrutural, evidenciada pelos fluxos de capital recorde e pela queda de 6,6% na capitalização realizada, com riscos de liquidez amplificados pelo aumento dos rendimentos dos títulos do Tesouro dos EUA. Enquanto isso, movimentos regulatórios e institucionais, como a inclusão de Bitcoin na reserva do Cazaquistão e a liberação de market makers na Coreia do Sul, contrastam com a crise de confiança gerada pela falha de segurança da Brasil Bitcoin, exigindo atenção às próximas comunicações oficiais sobre a recomposição de reservas e às atas do FOMC.",
+    "renda_fixa": "O mercado de renda fixa opera em um ambiente de liquidez escassa de fim de ano, onde a sensibilidade a novos fluxos de informação é amplificada, impactando diretamente o custo de capital e o apetite por risco. A combinação da leitura da ata do Federal Reserve e dos dados do Caged determina a direção dos juros globais e locais, enquanto a estabilidade cambial, com o dólar próximo da mediana do Focus e a desaceleração do IGP-M, reforça a resiliência do real e a precificação de estabilidade no câmbio.",
+    "acoes": "O mercado brasileiro opera com liquidez escassa de fim de ano, onde a combinação do Caged positivo e a expectativa de Selic em 13,75% sustentam a tese de inflação sob controle, favorecendo bancos e ações de valor. A atenção deve se manter na divulgação da ata do Federal Reserve e na posse dos novos ministros nomeados para 2027, eventos que podem alterar a dinâmica fiscal e regulatória local, enquanto no exterior a volatilidade em grandes conglomerados como a Kering e a narrativa política em torno da Petrobras adicionam ruído ao apetite por risco global.",
+    "cripto": "O cenário da categoria é marcado por uma tensão entre a consolidação institucional, evidenciada pela compra contínua da Strategy e a reestruturação de produtos pela 21Shares, e uma crescente vulnerabilidade sistêmica impulsionada por riscos de segurança relacionados à IA. Enquanto o mercado observa a quebra da barreira dos US$ 50.000 e a liquidez dos ETFs, a pausa no slashing do Ethereum e o fechamento do Save após um exploit sinalizam que as falhas de infraestrutura e a ameaça de IA estão se tornando fatores críticos de risco operacional e regulatório para o setor.",
     "debentures": "",
-    "exterior": "O mercado global opera sob a pressão combinada de conflitos geopolíticos ativos, como os ataques militares dos EUA a Cuba e as tensões com a China, e da expectativa de manutenção de juros elevados nos EUA, o que inibe a entrada de capital em ativos de risco. Com a liquidez reduzida na semana pré-férias, a volatilidade tende a ser amplificada, impedindo a formação de tendências fortes enquanto os investidores aguardam a ata do Federal Reserve para calibrar as expectativas sobre a trajetória dos juros. O cenário para 2027 sugere que a persistência da inflação e o aperto financeiro podem levar a uma correção mais acentuada, potencialmente achatando o S&P 500, o que exige monitoramento contínuo dos spreads de crédito e da volatilidade implícita.",
-    "imobiliario": "O cenário atual combina a valorização patrimonial de fundos imobiliários brasileiros, impulsionada por reavaliações contábeis que reduzem o P/VP, com sinais de esfriamento nos preços residenciais dos EUA. Enquanto o IFIX apresenta leve recuo, sugerindo rotação de capital para ativos com notícias positivas específicas, a atenção deve se manter na confirmação da liquidez real dos ativos e na trajetória da Selic, projetada em 13,75% para o fim de 2026, que definirá o custo de capital para o setor."
+    "exterior": "O mercado global enfrenta uma dinâmica de divergência setorial, onde a pressão sobre o setor de tecnologia nos EUA, impulsionada pela elevação do yield dos títulos de 10 anos para 5,105%, contrasta com a resiliência de mercados asiáticos como o Japão e a Indonésia, que fecharam em alta. Enquanto isso, o petróleo recua mais de 1% devido ao aumento dos estoques nos EUA e à minimização de riscos geopolíticos, como os ataques na Arábia Saudita e em Cuba, sugerindo que a aversão ao risco está se concentrando em ativos sensíveis a juros e valuations de tech, em vez de commodities energéticas.",
+    "imobiliario": "O mercado imobiliário apresenta movimentos estratégicos distintos, como o corte de dividendos da Starwood Property Trust para realocação de capital e a cautela em relação à NexPoint Real Estate devido à falta de margem de segurança imediata. Os próximos passos a monitorar incluem as divulgações de resultados trimestrais e as reuniões de conselho da Starwood, bem como novos relatórios de análise que possam alterar a visão sobre a atratividade da NexPoint."
   },
-  "radar": "📊 Radar do Mercado · 29/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Health Services (+2,72% na média) · que mais caiu: Industrial Services (-10,43%)\n• Ações líquidas da B3: média de +0,54% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,13%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ44 (RAIZEN S.A.) +11,99% (R$ 0,20)\n• ONCO11 (ONCOCLINICAS DO BRASIL SERVICO) +10,00% (R$ 0,11)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +6,10% (R$ 5,22)\n• GFSA3 (GAFISA S.A.) +5,00% (R$ 0,21)\n• CSNA3 (CIA SIDERURGICA NACIONAL) +4,78% (R$ 3,29)\n• CSAN3 (COSAN S.A.) +4,17% (R$ 3,25)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +3,45% (R$ 10,20)\n• CMIN3 (CSN MINERAÇÃO S.A.) +3,14% (R$ 4,93)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) +3,09% (R$ 1,67)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +3,07% (R$ 4,36)\n• PGMN3 (EMPREENDIMENTOS PAGUE MENOS S.) +3,02% (R$ 2,39)\n• BRAV3 (BRAVA ENERGIA S.A.) +3,02% (R$ 11,26)\n• SMFT3 (SMARTFIT ESCOLA DE GINÁSTICA E) +2,93% (R$ 20,37)\n• JSLG3 (JSL S.A.) +2,81% (R$ 5,85)\n• VULC3 (VULCABRAS S.A.) +2,76% (R$ 8,55)\n• SMTO3 (SAO MARTINHO S.A.) +2,75% (R$ 16,79)\n• MRVE3 (MRV ENGENHARIA E PARTICIPACOES) +2,64% (R$ 4,66)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +2,60% (R$ 32,77)\n• SIMH3 (SIMPAR S.A.) +2,58% (R$ 5,57)\n• AZZA3 (AZZAS 2154 S.A.) +2,54% (R$ 14,15)\n📉 Maiores baixas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) -24,93% (R$ 10,36)\n• MGLU3 (MAGAZINE LUIZA S.A.) -14,00% (R$ 8,66)\n• BRKM5 (BRASKEM S.A.) -8,79% (R$ 1,66)\n• PMAM3 (PARANAPANEMA S.A.) -8,33% (R$ 0,11)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -7,35% (R$ 0,63)\n• DIRR3 (DIRECIONAL ENGENHARIA S.A.) -4,94% (R$ 8,86)\n• RAIZ55 (RAIZEN S.A.) -4,92% (R$ 0,12)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -3,58% (R$ 3,77)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) -3,52% (R$ 2,74)\n• BBDC4 (BCO BRADESCO S.A.) -2,37% (R$ 14,00)\n• LIGT3 (LIGHT S.A.) -2,04% (R$ 2,40)\n• BBDC3 (BCO BRADESCO S.A.) -1,98% (R$ 12,90)\n• FESA4 (CIA FERRO LIGAS DA BAHIA - FER) -1,74% (R$ 4,52)\n• BEEF3 (MINERVA S.A.) -1,08% (R$ 3,68)\n• SHUL4 (SCHULZ S.A.) -1,02% (R$ 3,87)\n• MULT3 (MULTIPLAN - EMPREEND IMOBILIAR) -0,86% (R$ 27,81)\n• VALE3 (VALE S.A.) -0,71% (R$ 54,83)\n• CSMG3 (CIA SANEAMENTO DE MINAS GERAIS) -0,68% (R$ 56,76)\n• SAUD3 (BRADSAUDE S.A.) -0,63% (R$ 14,26)\n• BRAP4 (BRADESPAR S.A.) -0,54% (R$ 14,84)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• SNME11 (FII SNME) +5,97% (R$ 8,87)\n• VGRI11 (FII VGRI) +2,73% (R$ 4,52)\n• VINO11 (FII VINCI OF — tijolo: lajes) +2,07% (R$ 3,95)\n• TGAR11 (FII TG ATIVO) +1,96% (R$ 29,67)\n• VGIR11 (FII VALREIII — papel (CDI)) +1,91% (R$ 8,02)\n• WHGR11 (FII WHG REAL) +1,48% (R$ 8,22)\n• XPML11 (FII XP MALLS — tijolo: shoppings) +1,46% (R$ 91,52)\n• HGBS11 (FII HEDGEBS — tijolo: shoppings) +1,36% (R$ 17,91)\n• KNIP11 (FII KINEA IP — papel (IPCA)) +1,29% (R$ 89,62)\n• XPLG11 (FII XP LOG — tijolo: logística) +1,20% (R$ 85,79)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -5,00% (R$ 0,00)\n• TRXB11 (FII TRX R II) -2,17% (R$ 193,70)\n• RBFM11 (FII RIOB MT) -2,13% (R$ 8,72)\n• QBTC11 (QR BITCOIN) -2,13% (R$ 16,54)\n• BITH11 (BITCOIN HASH) -2,03% (R$ 61,21)\n• AAZQ11 (AZ QUEST SOLE FIAGRO - IMOBILI — Fiagro (CRA)) -1,85% (R$ 5,30)\n• RIFF11 (FI INFRA RIF) -1,28% (R$ 6,95)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n• GOLD11 (TREND OURO) -1,18% (R$ 20,91)\n• CHIP11 (INVESTO CHIP) -1,05% (R$ 31,19)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,54%\n• Nasdaq (EUA): -0,71%\n• Dow Jones (EUA): -0,24%\n• Euro Stoxx 50 (Europa): +0,10%\n• Nikkei 225 (Japão): -0,49%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -2,42% (US$ 47,778)\n• Ethereum: -2,75% (US$ 1,530)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
+  "radar": "📊 Radar do Mercado · 30/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Transportation (+1,99% na média) · que mais caiu: Industrial Services (-12,09%)\n• Ações líquidas da B3: média de +0,35% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,32%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ44 (RAIZEN S.A.) +13,93% (R$ 0,21)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +6,71% (R$ 5,25)\n• GFSA3 (GAFISA S.A.) +5,00% (R$ 0,21)\n• JSLG3 (JSL S.A.) +4,75% (R$ 5,96)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +4,26% (R$ 10,28)\n• VBBR3 (VIBRA ENERGIA S.A.) +3,95% (R$ 33,68)\n• CSAN3 (COSAN S.A.) +3,85% (R$ 3,24)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +3,85% (R$ 33,17)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +3,55% (R$ 1,46)\n• SIMH3 (SIMPAR S.A.) +3,13% (R$ 5,60)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) +3,09% (R$ 1,67)\n• KEPL3 (KEPLER WEBER S.A.) +3,02% (R$ 7,16)\n• USIM5 (USINAS SID DE MINAS GERAIS S.A) +2,90% (R$ 4,62)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +2,88% (R$ 10,01)\n• SMTO3 (SAO MARTINHO S.A.) +2,88% (R$ 16,81)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +2,84% (R$ 4,35)\n• VULC3 (VULCABRAS S.A.) +2,76% (R$ 8,55)\n• GOAU4 (METALURGICA GERDAU S.A.) +2,75% (R$ 11,59)\n• CMIN3 (CSN MINERAÇÃO S.A.) +2,72% (R$ 4,91)\n• TTEN3 (TRÊS TENTOS AGROINDUSTRIAL S/A) +2,68% (R$ 11,50)\n📉 Maiores baixas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) -27,17% (R$ 10,05)\n• MGLU3 (MAGAZINE LUIZA S.A.) -19,76% (R$ 8,08)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -10,29% (R$ 0,61)\n• BRKM5 (BRASKEM S.A.) -9,89% (R$ 1,64)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) -8,47% (R$ 0,54)\n• PMAM3 (PARANAPANEMA S.A.) -8,33% (R$ 0,11)\n• RAIZ55 (RAIZEN S.A.) -6,97% (R$ 0,11)\n• DIRR3 (DIRECIONAL ENGENHARIA S.A.) -5,36% (R$ 8,82)\n• LIGT3 (LIGHT S.A.) -4,49% (R$ 2,34)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) -3,17% (R$ 2,75)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -2,81% (R$ 3,80)\n• BEEF3 (MINERVA S.A.) -2,69% (R$ 3,62)\n• BBDC4 (BCO BRADESCO S.A.) -2,23% (R$ 14,02)\n• FESA4 (CIA FERRO LIGAS DA BAHIA - FER) -2,17% (R$ 4,50)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -2,17% (R$ 0,45)\n• VVEO3 (CM HOSPITALAR S.A.) -2,08% (R$ 0,47)\n• AMER3 (AMERICANAS S.A) -2,06% (R$ 3,32)\n• BBDC3 (BCO BRADESCO S.A.) -1,98% (R$ 12,90)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -1,59% (R$ 0,62)\n• SHUL4 (SCHULZ S.A.) -1,53% (R$ 3,85)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• EMET11 (FII EMET) +9,89% (R$ 10,33)\n• VGRI11 (FII VGRI) +2,95% (R$ 4,53)\n• VGIR11 (FII VALREIII — papel (CDI)) +2,67% (R$ 8,08)\n• XPML11 (FII XP MALLS — tijolo: shoppings) +2,38% (R$ 92,35)\n• VINO11 (FII VINCI OF — tijolo: lajes) +2,33% (R$ 3,96)\n• KNSC11 (FII KINEA SC — papel) +1,89% (R$ 8,63)\n• RECR11 (FII REC RECE — papel) +1,89% (R$ 53,90)\n• HGBS11 (FII HEDGEBS — tijolo: shoppings) +1,87% (R$ 18,00)\n• AAZQ11 (AZ QUEST SOLE FIAGRO - IMOBILI — Fiagro (CRA)) +1,85% (R$ 5,50)\n• SNME11 (FII SNME) +1,79% (R$ 8,52)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -5,00% (R$ 0,00)\n• QBTC11 (QR BITCOIN) -2,60% (R$ 16,46)\n• WHGR11 (FII WHG REAL) -2,35% (R$ 7,91)\n• BITH11 (BITCOIN HASH) -2,11% (R$ 61,16)\n• RIFF11 (FI INFRA RIF) -1,99% (R$ 6,90)\n• CHIP11 (INVESTO CHIP) -1,68% (R$ 30,99)\n• GOLD11 (TREND OURO) -1,65% (R$ 20,81)\n• SNAG11 (SUNO AGRO - FIAGRO - IMOBILIAR) -1,28% (R$ 9,27)\n• HASH11 (HASHDEX NCI) -1,28% (R$ 35,59)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,34%\n• Nasdaq (EUA): -0,61%\n• Dow Jones (EUA): -0,05%\n• Euro Stoxx 50 (Europa): +0,22%\n• Nikkei 225 (Japão): +0,50%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,53% (US$ 48,769)\n• Ethereum: +2,70% (US$ 1,578)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
 }
