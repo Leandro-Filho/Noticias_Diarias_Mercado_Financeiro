@@ -1,237 +1,177 @@
 {
-  "gerado_em": "2026-12-30T11:22:14.837063+00:00",
+  "gerado_em": "2026-12-30T18:36:44.861963+00:00",
   "itens": [
     {
-      "title": "Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30)",
+      "title": "Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/caged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens/",
+      "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/",
       "categorias": [
-        "renda_fixa",
-        "acoes"
+        "acoes",
+        "exterior"
       ],
-      "resumo": "O Ibovespa encerrou o penúltimo pregão de 2026 em alta, recuperando os 168 mil pontos, enquanto o mercado aguarda os dados de emprego (Caged) e a ata do Federal Reserve com liquidez reduzida.",
-      "mecanismo": "A recuperação do Ibovespa ocorre em um ambiente de liquidez escassa, o que amplifica a sensibilidade a novos fluxos de informação; a expectativa de geração de 27.500 vagas no Caged e a leitura da ata do Fed determinam a direção dos juros globais e locais, impactando diretamente o custo de capital e a apetite por risco em ativos brasileiros.",
-      "implicacao": "Com a Selic projetada em 13,75% e o PIB em 1,67%, o setor de consumo e empresas sensíveis a juros tende a reagir positivamente a sinais de estabilidade no emprego e ausência de surpresa hawkish do Fed, já que a manutenção do crescimento econômico sustenta a demanda interna mesmo com juros elevados.",
-      "risco": "A baixa liquidez do pregão pode gerar volatilidade excessiva e movimentos erráticos caso os dados do Caged fiquem abaixo da mediana de 27.500 vagas ou a ata do Fed sinalize uma postura mais restritiva do que o esperado.",
-      "proximo_evento": "Divulgação da ata da última reunião do Federal Reserve (16h) e dos dados do Caged de novembro (10h30) no dia 30 de dezembro de 2026.",
+      "resumo": "Os principais índices europeus encerraram o pregão com ganhos modestos, impulsionados pelo setor de tecnologia e pela redução nos preços do petróleo, em um ambiente de baixa liquidez típico do fim de ano.",
+      "mecanismo": "A queda nos preços do petróleo reduz o custo de insumos para setores intensivos em energia, enquanto o avanço das ações de tecnologia sustenta o índice; simultaneamente, o salto nos empréstimos bancários à zona do euro (de 17 para 31 bilhões de euros) indica que o crédito segue fluindo apesar do encarecimento, o que mantém a atividade econômica resiliente mesmo com a cautela pré-Fed.",
+      "implicacao": "Com a queda do petróleo e a manutenção do fluxo de crédito corporativo, o setor de energia e as empresas industriais tendem a ver sua margem bruta preservada, já que a redução no custo de insumos compensa parcialmente a pressão inflacionária sobre os custos operacionais.",
+      "risco": "Uma surpresa hawkish (dura) na ata do Fed ou uma escalada nas tensões geopolíticas no Oriente Médio pode reverter a cautela atual, provocando uma correção nos ativos de risco e pressionando o petróleo para cima.",
+      "proximo_evento": "Divulgação da ata da reunião de política monetária do Federal Reserve (Fed).",
       "key_numbers": [
-        "Ibovespa: 168.224,93 pontos",
-        "Dólar: R$ 5,6778",
+        "DAX: 26585,06",
+        "FTSE 100: 10948,63",
+        "Empréstimos BCE (nov): 31 bilhões de euros",
+        "Empréstimos BCE (out): 17 bilhões de euros"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Wall Street opera sem direção única de olho na ata do Fed",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/wall-street-caminha-sem-direcao-unica-de-olho-na-ata-do-fed-davs/",
+      "categorias": [
+        "acoes",
+        "exterior"
+      ],
+      "resumo": "As bolsas americanas fecham o ano com movimentos mistos e sem tendência clara, enquanto o mercado digere a decisão do Fed de elevar os juros e as novas tensões geopolíticas e comerciais entre EUA e China.",
+      "mecanismo": "O Fed manteve o ciclo de aperto monetário ao subir a taxa para 4,25%, o que aumenta o custo do capital e pressiona a avaliação de ativos de risco; simultaneamente, a aprovação de novas restrições à exportação de chips para a China e o conflito no Caribe criam incerteza regulatória e geopolítica, levando os investidores a adotarem uma postura defensiva e cautelosa no último pregão do ano.",
+      "implicacao": "Com a manutenção de juros elevados nos EUA e o aumento das barreiras comerciais, o setor de tecnologia tende a enfrentar pressão de múltiplos, já que a restrição ao fluxo de chips para a China limita o crescimento de receita das grandes empresas do setor e o custo de capital mais alto desestimula investimentos em expansão.",
+      "risco": "A recuperação das ações aéreas e a estabilidade relativa dos índices sugerem que o mercado pode estar subestimando o impacto sistêmico do conflito no Caribe ou de uma escalada mais agressiva na guerra comercial, o que poderia levar a uma correção mais acentuada em 2027.",
+      "proximo_evento": "Entrada em vigor das novas leis de controle de exportação de chips avançados para a China em 1º de janeiro de 2027.",
+      "key_numbers": [
+        "Juros Fed: 4,25%",
+        "Dow Jones: 50.441,16",
+        "S&P 500: 7.396,53",
+        "Nasdaq: 24.963,861"
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Ibovespa sobe no último pregão do ano com ata do Fed no radar; 5 coisas para saber antes de investir hoje (30)",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/ibovespa-sobe-no-ultimo-pregao-do-ano-com-ata-do-fed-no-radar-5-coisas-para-saber-antes-de-investir-hoje-30-davs/",
+      "categorias": [
+        "acoes",
+        "exterior"
+      ],
+      "resumo": "O Ibovespa opera em alta no último pregão do ano, impulsionado pela queda do dólar e pela expectativa de manutenção da política monetária atual, apesar do fraco saldo de empregos em novembro.",
+      "mecanismo": "A combinação de um dólar mais fraco (R$ 5,69) e a manutenção da Selic em patamares elevados (mediana Focus de 13,75%) sustentam o apetite por risco local, enquanto a surpresa negativa no Caged (12.751 vagas vs. 27.500 esperadas) é mitigada pela baixa liquidez de fim de ano e pela ausência de novos choques inflacionários imediatos.",
+      "implicacao": "Com a Selic projetada em 13,75% e o câmbio estável, ativos de renda fixa pós-fixados e setores sensíveis ao custo de capital, como varejo e construção civil, tendem a manter atratividade, já que a estabilidade cambial reduz a pressão sobre importações e margens.",
+      "risco": "Uma sinalização hawkish (juros altos por mais tempo) na ata do Fed pode reverter o fluxo de capitais, pressionando o real e o Ibovespa, invalidando a tese de continuidade do rali local.",
+      "proximo_evento": "Divulgação da ata da última reunião do Federal Reserve (Fed) às 16h de Brasília, que pode alterar as expectativas de juros globais e impactar o fluxo de capitais para emergentes.",
+      "key_numbers": [
+        "Ibovespa: 168.579,50 pontos",
+        "Dólar: R$ 5,6918",
         "Selic (Focus): 13,75%",
-        "Caged (Expectativa): 27.500 vagas"
+        "Caged (Nov): 12.751 vagas"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Bolsas da Ásia fecham mistas, com alta no Japão e queda na Coreia do Sul",
+      "title": "FII anuncia compra de galpão logístico por R$ 190 milhões e prevê impacto na cota; Ifix avança",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-com-alta-no-japao-e-queda-na-coreia-do-sul-fets/",
+      "link": "https://www.moneytimes.com.br/fii-anuncia-compra-de-galpao-logistico-por-r-190-milhoes-e-preve-impacto-na-cota-ifix-avanca-jcav/",
       "categorias": [
-        "exterior"
+        "imobiliario"
       ],
-      "resumo": "Os mercados asiáticos encerraram o pregão de 30 de dezembro com resultados divergentes, impulsionados por uma correção nas ações de tecnologia em Wall Street que penalizou os índices coreanos, enquanto o Japão e a China continental registraram altas modestas.",
-      "mecanismo": "A queda nas grandes empresas de tecnologia nos EUA gerou um efeito de contágio negativo nos mercados asiáticos com forte exposição ao setor de semicondutores, como a Coreia do Sul, onde a SK Hynix e a Samsung recuaram, enquanto o Japão manteve resiliência com alta no Nikkei, refletindo a rotação de capital e a sensibilidade setorial específica de cada bolsa à volatilidade global de tech.",
-      "implicacao": "Diante da volatilidade nas ações de tecnologia e semicondutores, a classe de ativos de defensivos e setores menos correlacionados ao ciclo de IA tende a ganhar atratividade como refúgio, já que a incerteza sobre a sustentabilidade das altas recentes nos índices de tech aumenta a aversão ao risco global.",
-      "risco": "O cenário de alta mista pode ser invalidado se a correção em Wall Street se aprofundar em 2027, transformando a volatilidade atual em uma tendência de baixa mais ampla que derrube os índices asiáticos, que já acumulam ganhos superiores a 21% em 2026.",
-      "proximo_evento": "Reabertura das bolsas do Japão e da Coreia do Sul em 4 de janeiro de 2027, momento em que os investidores reagirão aos movimentos de fechamento de 2026 e às novas direções do mercado global de tecnologia.",
+      "resumo": "O fundo Mauá Capital Propriedades Logísticas fechou acordo para adquirir um galpão em Itapeva (MG) por R$ 190,14 milhões, financiado parcialmente via securitização, o que deve elevar a receita mensal por cota em cerca de R$ 0,14 no primeiro ano.",
+      "mecanismo": "A aquisição de um ativo já locado adiciona fluxo de caixa imediato ao portfólio, enquanto a estrutura de dívida com correção pelo IPCA e juros de 9,5% a.a. protege o fundo contra a inflação projetada de 5,21% no Focus, garantindo que o custo do capital permaneça abaixo da taxa de retorno real esperada do imóvel, o que dilui o impacto negativo na cota e gera valorização.",
+      "implicacao": "Com a Selic projetada em 13,75% no Focus, FIIs logísticos com alavancagem protegida por IPCA tendem a se destacar, pois a inflação alta corrige a receita dos contratos de locação, enquanto o custo fixo da dívida real se mantém competitivo, atraindo capital para a classe de ativos de renda imobiliária.",
+      "risco": "A operação pode ser invalidada se os atuais locatários exercerem o direito de preferência ou se houver irregularidades na regularização de ônus do imóvel, adiando o impacto positivo na cota.",
+      "proximo_evento": "Conclusão da escritura definitiva e da operação de securitização, condicionadas ao cumprimento das exigências contratuais e ao direito de preferência dos locatários.",
       "key_numbers": [
-        "Nikkei 225: 61.060,46 pontos",
-        "Kospi: 5.177,80 pontos",
-        "Hang Seng: 22.723,81 pontos",
-        "Xangai Composto: 3.583,57 pontos"
+        "Preço da aquisição: R$ 190,14 milhões",
+        "Juros da securitização: 9,5% a.a.",
+        "IPCA projetado (Focus): 5,21%",
+        "IFIX: 3.639,01 pontos"
       ],
-      "sentiment": "neutral"
+      "sentiment": "up"
     },
     {
-      "title": "Tempo real: Ibovespa reage ao Caged no último pregão de 2026",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-30-12-26-davs/",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "acoes"
+        "cripto"
       ],
-      "resumo": "No último pregão de 2026, o Ibovespa reage aos dados do Caged de novembro, que apontam a criação de 27.500 vagas, enquanto o mercado digere a queda de 1% no petróleo e a volatilidade das criptomoedas.",
-      "mecanismo": "A geração de 27.500 empregos formais no Caged, somada à expectativa de IPCA em 5,21% e Selic em 13,75% no fim do ano, sugere uma economia com atividade moderada e inflação ainda elevada, o que mantém o custo de crédito alto e limita a expansão do crédito, impactando diretamente a demanda por bens duráveis e o consumo das classes de menor renda.",
-      "implicacao": "Com a Selic projetada em 13,75% e o PIB crescendo apenas 1,67%, o setor de consumo básico e varejo tende a enfrentar margens pressionadas, já que o custo de capital elevado e o crescimento econômico modesto limitam a capacidade de endividamento e a expansão da base de consumidores.",
-      "risco": "A leitura de que o mercado de trabalho está mais forte do que o esperado pode levar a uma revisão para cima das expectativas de inflação, forçando o Banco Central a manter a Selic em patamares mais altos por mais tempo do que o projetado.",
-      "proximo_evento": "Divulgação da ata do Federal Reserve e os dados de fluxo cambial semanal no Brasil, que podem influenciar a taxa de câmbio e o apetite por risco global.",
+      "resumo": "O Bitcoin avança para a resistência de US$ 50.000 enquanto o mercado aguarda a divulgação das atas da reunião de dezembro do Federal Reserve, que confirmou o aumento dos juros para a faixa de 4% a 4,25%.",
+      "mecanismo": "A expectativa de novos aumentos de juros nos EUA em 2027, impulsionada pela convicção do Fed de que a inflação cairá para 2,4% no próximo ano, mantém o custo de oportunidade do capital elevado, o que tende a pressionar ativos de risco como criptomoedas, apesar do suporte técnico atual.",
+      "implicacao": "Com a perspectiva de juros mais altos por mais tempo nos EUA, a classe de ativos de criptomoedas tende a enfrentar volatilidade e resistência à alta, já que o aumento do custo de capital global desestimula a alocação em ativos sem rendimento fixo.",
+      "risco": "Uma reação mais forte do que o esperado do mercado à escalada geopolítica envolvendo a ação militar dos EUA contra Cuba poderia gerar um fluxo de capitais para ativos refúgio, invalidando a tese de impacto limitado no curto prazo.",
+      "proximo_evento": "Divulgação das atas da reunião de dezembro do FOMC (agendada para 19h UTC) e a próxima reunião do Fed em 27 de janeiro de 2027.",
       "key_numbers": [
-        "Caged (novembro): 27.500 vagas",
-        "Selic (fim 2026): 13.75%",
-        "IPCA (fim 2026): 5.2133%",
-        "PIB (2026): 1.6725%"
+        "Bitcoin: US$ 49.000",
+        "Juros Fed: 4-4,25%",
+        "Resistência BTC: US$ 50.000",
+        "Alta diária BTC: 1,5%"
       ],
-      "sentiment": "neutral"
+      "sentiment": "up"
     },
     {
-      "title": "Bolsas de Nova York fecham no vermelho com pressão do setor de tecnologia",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-vermelho-com-pressao-do-setor-de-tecnologia-davs/",
+      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
-        "exterior"
+        "cripto"
       ],
-      "resumo": "Os principais índices de Nova York encerraram a sessão em queda, impulsionados por temores sobre a sustentabilidade do setor de inteligência artificial e pelo aumento dos rendimentos dos títulos do Tesouro americano.",
-      "mecanismo": "A elevação do yield dos títulos de 10 anos para 5,105% aumenta o custo de capital e a exigência de retorno dos investidores, o que pressiona as valuations de empresas de tecnologia que dependem de financiamento por dívida para expandir sua infraestrutura de IA, gerando uma rotação de ativos para classes mais defensivas ou sensíveis a juros.",
-      "implicacao": "Com o aumento dos juros de referência nos EUA e a pressão sobre as valuations de tecnologia, o setor de IA tende a enfrentar maior volatilidade e correções, enquanto classes de ativos sensíveis a juros, como títulos de renda fixa de curto prazo, podem se tornar mais atrativas em comparação com ações de crescimento.",
-      "risco": "A tese de queda pode ser invalidada se o Federal Reserve sinalizar uma pausa ou reversão no ciclo de alta de juros, ou se as empresas de tecnologia demonstrarem lucratividade suficiente para sustentar seus múltiplos mesmo com custos de capital mais elevados.",
-      "proximo_evento": "A divulgação dos próximos relatórios trimestrais das grandes empresas de tecnologia e as próximas reuniões do Federal Reserve, que definirão o caminho das taxas de juros americanas.",
+      "resumo": "Uma juíza federal dos EUA suspendeu temporariamente a autorização da CFTC para a negociação de contratos perpétuos de ações individuais em plataformas como Coinbase e Kalshi. A decisão argumenta que esses instrumentos devem ser regulados exclusivamente pela SEC, não pela agência de commodities.",
+      "mecanismo": "A suspensão ocorre porque a juíza classificou os perpétuos de ações como 'security-based swaps' devido à ausência de data de liquidação fixa, o que transfere a jurisdição exclusiva para a SEC. Como as plataformas afetadas não possuem registro completo na SEC, a operação é bloqueada até que a CFTC recorra ou a questão seja resolvida, criando uma incerteza regulatória imediata para o mercado de derivativos de varejo nos EUA.",
+      "implicacao": "Com a restrição à alavancagem em derivativos de ações individuais, o fluxo de capital especulativo tende a migrar para instrumentos tradicionais ou para criptoativos com estrutura regulatória mais clara, já que a barreira de entrada para alavancagem em ações via perpétuos foi elevada temporariamente.",
+      "risco": "A CFTC pode obter uma liminar de suspensão do recurso no tribunal de apelação, revertendo a decisão rapidamente e normalizando o mercado antes que haja impacto estrutural significativo.",
+      "proximo_evento": "O prazo de 5 de janeiro de 2027, quando a CFTC deve cumprir a ordem judicial, e o subsequente recurso da agência no Tribunal de Apelações do Segundo Circuito.",
       "key_numbers": [
-        "Yield Tesouro 10 anos: 5,105%",
-        "S&P 500: 7.393,40 pontos",
-        "Nasdaq: 24.936,33 pontos",
-        "Dow Jones: 50.455,94 pontos"
+        "Prazo de cumprimento: 5 de janeiro de 2027",
+        "Volume nocional Kalshi (nov): US$ 10,75 bilhões",
+        "Margem mínima proposta: 15% a 15,5%",
+        "Requisito Reg T (Fed): 50%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/",
+      "title": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "categorias": [
-        "acoes"
+        "acoes",
+        "exterior"
       ],
-      "resumo": "O Ibovespa encerrou o penúltimo pregão de 2026 em alta, impulsionado por dados de emprego recorde e a troca de comando no Banco do Brasil, enquanto o dólar se manteve estável apesar da força externa.",
-      "mecanismo": "A combinação do desemprego em 5% (menor da série) e a desaceleração do IGP-M para 0,43% reforça a tese de que a inflação está sob controle, o que sustenta a expectativa de manutenção da Selic em 13,75% (mediana do Focus) e favorece a alocação em ações de valor e bancos, que se beneficiam de um ambiente de crédito mais previsível e demanda doméstica forte.",
-      "implicacao": "Com a inflação desacelerando e o emprego em máxima histórica, o setor bancário tende a se beneficiar, já que a estabilidade macroeconômica reduz o risco de crédito e sustenta a margem de lucro, enquanto a manutenção da Selic em patamar elevado (13,75%) preserva a atratividade dos rendimentos fixos para captação de recursos.",
-      "risco": "Um tom mais duro do Fed nos EUA pode reacender temores de juros altos globais, pressionando o câmbio e o apetite por risco em emergentes, além do risco político associado às novas nomeações ministeriais.",
-      "proximo_evento": "Divulgação da ata da reunião do Federal Reserve (Fed) e a posse dos novos ministros nomeados para 2027, que podem alterar a dinâmica fiscal e regulatória.",
+      "resumo": "Os principais índices de Wall Street registraram quedas, comprometendo a expectativa de um rali de fim de ano, enquanto o mercado aguarda a divulgação das atas da última reunião do Federal Reserve.",
+      "mecanismo": "A queda nas bolsas americanas reflete a cautela dos investidores diante da incerteza sobre a trajetória futura da política monetária dos EUA, uma vez que as atas do Fed podem revelar nuances sobre a disposição do banco central em manter os juros elevados por mais tempo, o que tende a pressionar múltiplos de ações e aumentar a aversão a risco global.",
+      "implicacao": "Com a aversão a risco em alta e a ameaça ao rali de Natal, ativos de crescimento e tecnologia tendem a sofrer mais pressão, enquanto classes de ativos defensivos e títulos do Tesouro americano podem ganhar tração como refúgio, já que a incerteza sobre os juros futuros nos EUA eleva a demanda por segurança.",
+      "risco": "As atas do Fed podem surpreender o mercado com um tom mais dovista (desejoso de cortes) do que o esperado, o que reverteria a queda nas bolsas e invalidaria a tese de aversão a risco prolongada.",
+      "proximo_evento": "Divulgação das atas da última reunião do Federal Reserve (FOMC).",
       "key_numbers": [
-        "Ibovespa: 168.224,93 pontos",
-        "Desemprego: 5%",
-        "IGP-M (dez): 0,43%",
-        "Dólar: R$ 5,6778"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/",
-      "categorias": [
-        "renda_fixa",
-        "acoes"
-      ],
-      "resumo": "O dólar fechou em leve queda frente ao real, beneficiado pela resistência da moeda brasileira mesmo com o DXY em alta global, enquanto o mercado digere dados domésticos fortes e aguarda a ata do Fed.",
-      "mecanismo": "A combinação de um mercado global mais firme para o dólar (DXY em alta) com a ausência de novos gatilhos geopolíticos (EUA-Cuba) e a liquidez reduzida de fim de ano limitou a pressão sobre o câmbio; simultaneamente, a desaceleração do IGP-M e a queda do desemprego reforçam a resiliência do real, que se mantém próximo da mediana do Focus para o fim do ano (R$ 5,675), sugerindo que o mercado precifica estabilidade cambial apesar do cenário externo.",
-      "implicacao": "Com o câmbio estável e a inflação de preços administrados (IGP-M) desacelerando, ativos sensíveis a custos de insumos e margens, como o setor de varejo e construção civil, tendem a ver melhorias na perspectiva de rentabilidade, já que a estabilidade do real reduz a pressão de repasse cambial para os preços finais.",
-      "risco": "Um tom mais duro na comunicação do Fed pode reacender a pressão sobre o câmbio, invalidando a tese de estabilidade do real e forçando uma reprecificação de ativos locais.",
-      "proximo_evento": "Divulgação da ata da última reunião do Federal Reserve (Fed), prevista para esta quarta-feira (30 de dezembro).",
-      "key_numbers": [
-        "Dólar (fechamento): R$ 5,6778",
-        "DXY: 106.8050",
-        "IGP-M (dezembro): 0,43%",
-        "Desemprego (trimestre): 5%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "A análise de liquidez on-chain indica que o Bitcoin possui suporte comprador robusto próximo a US$ 40.800, mas enfrenta resistência vendedora significativa entre US$ 50.000 e US$ 52.000, limitando a alta no curto prazo.",
-      "mecanismo": "A quebra da barreira dos US$ 50.000 depende da absorção das ordens de venda repousantes concentradas na Binance, pois a liquidez de compra na faixa de US$ 40.800 é superior à oferta imediata acima do preço atual, criando um desequilíbrio que favorece os compradores caso a demanda spot se intensifique.",
-      "implicacao": "Com a liquidez de venda acima do preço sendo mais fina que a de compra abaixo, a classe de ativos criptoativos tende a apresentar resiliência em quedas profundas, já que o suporte estrutural em US$ 40.800 atua como limite inferior para o range de negociação atual.",
-      "risco": "A liquidez reduzida do período de festas pode amplificar movimentos de preço em ambas as direções, aumentando a probabilidade de rompimentos falsos (fakeouts) que invalidariam a leitura de suporte técnico.",
-      "proximo_evento": "O retorno consistente dos fluxos diários para os ETFs de Bitcoin e a estabilização da liquidez spot na Coinbase após o período de baixa atividade de fim de ano.",
-      "key_numbers": [
-        "Suporte comprador: US$ 40.800",
-        "Resistência vendedora: US$ 50.000 - US$ 52.000",
-        "Queda mensal atual: 18,1%",
-        "Preço atual: US$ 48.700"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "A Coinbase confirmou uma perda de US$ 87,5 milhões após um exploit na rede Solana que permitiu depósitos fraudulentos, incidente que a empresa detectou em oito minutos e mitigou com a suspensão automática do processamento.",
-      "mecanismo": "O ataque explorou uma falha na verificação de depósitos da Solana, permitindo que o invasor creditasse fundos inexistentes e saqueasse ativos legítimos; a resposta rápida da Coinbase evitou perdas adicionais de US$ 16,2 milhões e recuperou US$ 11 milhões, mas o incidente expõe vulnerabilidades sistêmicas na infraestrutura de custódia de criptoativos que podem elevar os custos de segurança e a desconfiança institucional no setor.",
-      "implicacao": "Com a exposição de falhas críticas em exchanges centralizadas, a classe de ativos de segurança cibernética e infraestrutura de blockchain tende a ganhar relevância, já que investidores buscam proteção contra riscos operacionais e de custódia que ameaçam a adoção institucional de criptomoedas.",
-      "risco": "O impacto pode ser limitado se a Coinbase demonstrar que o incidente foi isolado e se a recuperação dos fundos for integral, minimizando o efeito negativo sobre a confiança do mercado e os custos de seguro cibernético.",
-      "proximo_evento": "A divulgação do relatório completo de auditoria de segurança da Coinbase e possíveis ações regulatórias ou judiciais contra a empresa por falhas de controle interno.",
-      "key_numbers": [
-        "Perda confirmada: US$ 87,5 milhões",
-        "Depósitos fraudulentos tentados: 298",
-        "Perdas evitadas: US$ 16,2 milhões",
-        "Fundos recuperados: US$ 11 milhões"
+        "Selic (fim de 2026): 13.75%",
+        "IPCA (fim de 2026): 5.2133%",
+        "Câmbio R$/US$ (fim de 2026): 5.675",
+        "PIB (crescimento em 2026): 1.6725%"
       ],
       "sentiment": "down"
-    },
-    {
-      "title": "NexPoint Real Estate: Diversified Platform To Watch For, But Not A Buy Yet",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981035-nexpoint-real-estate-diversified-platform-to-watch-for-but-not-a-buy-yet?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "O analista Albert Anthony classifica a NexPoint Real Estate como uma plataforma diversificada de REITs que merece monitoramento, mas conclui que o momento atual não é favorável para a compra.",
-      "mecanismo": "A avaliação negativa imediata decorre da percepção de que, apesar da diversificação da plataforma, os fundamentos ou a valuação atual não oferecem uma margem de segurança ou catalisador imediato suficiente para justificar a entrada no ativo neste momento específico do ciclo de mercado.",
-      "implicacao": "Para o setor de REITs diversificados, a cautela de analistas independentes sugere que o mercado pode estar precificando otimisticamente a resiliência dessas plataformas, o que tende a limitar o upside de curto prazo até que novos catalisadores de crescimento ou melhorias na eficiência operacional sejam comprovados.",
-      "risco": "O raciocínio de 'não comprar' pode ser invalidado se a empresa anunciar uma reestruturação de portfólio agressiva ou se houver uma queda acentuada nos juros que aumente drasticamente a atratividade dos dividendos e do valor intrínseco dos ativos imobiliários.",
-      "proximo_evento": "Próxima divulgação de resultados trimestrais da NexPoint Real Estate ou novos relatórios de análise que possam alterar a visão sobre a atratividade da plataforma.",
-      "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.2133%",
-        "Câmbio R$/US$ (fim do ano): 5.675",
-        "PIB (crescimento no ano): 1.6725%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Starwood Property Trust Cuts The Dividend (Rating Upgrade)",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981031-starwood-property-trust-cuts-the-dividend-rating-upgrade?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "A Starwood Property Trust anunciou a redução de seu dividendo, mas a análise associada resultou em uma elevação da recomendação de compra para o papel.",
-      "mecanismo": "A decisão de cortar o dividendo sugere uma realocação estratégica de capital, possivelmente para reforçar o balanço ou investir em oportunidades de crescimento, o que, somado à avaliação de que o preço atual subestima o valor intrínseco da empresa, justifica a melhora na classificação de rating.",
-      "implicacao": "Para o setor de REITs (Trusts de Imóveis), o movimento indica que investidores devem priorizar a qualidade do balanço e o potencial de valorização do patrimônio sobre o rendimento imediato, já que cortes de dividendos podem ser precedentes de reestruturações que geram valor no médio prazo.",
-      "risco": "O corte de dividendos pode ser interpretado pelo mercado como um sinal de estresse financeiro ou queda nas receitas operacionais, o que poderia pressionar o preço das ações se a tese de valorização não se concretizar.",
-      "proximo_evento": "Divulgação dos resultados trimestrais da empresa ou a próxima reunião de conselho para detalhar a nova política de distribuição de lucros.",
-      "key_numbers": [
-        "Selic (fim do ano): 13.75%",
-        "IPCA (fim do ano): 5.2133%",
-        "Câmbio R$/US$ (fim do ano): 5.675",
-        "PIB (crescimento no ano): 1.6725%"
-      ],
-      "sentiment": "up"
     }
   ],
   "outras_noticias_por_categoria": {
     "renda_fixa": [],
     "acoes": [
-      "Petrobras: Lula Panic Has Run Its Course",
-      "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients 'crazies'"
+      "A ação da PBT Land and Minerals está em alta no mercado.",
+      "A ação da PBT Land and Minerals sobe após o anúncio de um plano de recompra de ações no valor de US$ 250 milhões."
     ],
     "cripto": [
-      "Strategy adicionou 2.500 BTC, mas as holdings de Bitcoin por ação caíram 5%.",
-      "A 21Shares vai encerrar 9 ETFs de criptomoedas nos EUA em janeiro.",
-      "O emprestador de Solana Save vai encerrar suas operações após um exploit, citando riscos de segurança de IA.",
-      "O Ethereum vai pausar o slashing de atestadores em meio a preocupações com segurança de IA."
+      "A Coreia do Sul bloqueou a oferta da Naver Financial pela Dunamu, operadora da Upbit.",
+      "A Coreia do Sul bloqueou a aquisição de 11 bilhões de dólares da operadora de uma corretora de criptomoedas pela Naver.",
+      "A Cointelegraph listou três maneiras pelas quais as criptomoedas podem aprofundar seus laços com a Wall Street em 2027.",
+      "O co-CEO da Kraken afirmou que as stablecoins estão mudando a forma de pensar da Wall Street sobre blockchains."
     ],
     "debentures": [],
     "exterior": [
-      "Os preços do petróleo caíram mais de 1% nesta quarta-feira (30), enquanto operadores minimizaram os ataques dos houthis na Arábia Saudita e o ataque dos Estados Unidos a Cuba, além de dados indicarem um aumento recente nos estoques de petróleo bruto norte-americanos.",
-      "O índice Nifty 50 da Índia fechou o pregão em queda de 0,51%.",
-      "O Índice Composto IDX da Indonésia fechou o pregão em alta de 0,60%.",
-      "Existe uma questão sobre se a 'Santa Claus rally' (alta de fim de ano) ocorrerá na Wall Street neste ano."
+      "O banco suíço Julius Baer chegou a um acordo para resolver uma disputa legal relacionada a Madoff.",
+      "A Snap concordou em pagar até 500 milhões de dólares e reformular sua plataforma nos EUA como parte de um acordo sobre danos à segurança de adolescentes."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O mercado de renda fixa opera em um ambiente de liquidez escassa de fim de ano, onde a sensibilidade a novos fluxos de informação é amplificada, impactando diretamente o custo de capital e o apetite por risco. A combinação da leitura da ata do Federal Reserve e dos dados do Caged determina a direção dos juros globais e locais, enquanto a estabilidade cambial, com o dólar próximo da mediana do Focus e a desaceleração do IGP-M, reforça a resiliência do real e a precificação de estabilidade no câmbio.",
-    "acoes": "O mercado brasileiro opera com liquidez escassa de fim de ano, onde a combinação do Caged positivo e a expectativa de Selic em 13,75% sustentam a tese de inflação sob controle, favorecendo bancos e ações de valor. A atenção deve se manter na divulgação da ata do Federal Reserve e na posse dos novos ministros nomeados para 2027, eventos que podem alterar a dinâmica fiscal e regulatória local, enquanto no exterior a volatilidade em grandes conglomerados como a Kering e a narrativa política em torno da Petrobras adicionam ruído ao apetite por risco global.",
-    "cripto": "O cenário da categoria é marcado por uma tensão entre a consolidação institucional, evidenciada pela compra contínua da Strategy e a reestruturação de produtos pela 21Shares, e uma crescente vulnerabilidade sistêmica impulsionada por riscos de segurança relacionados à IA. Enquanto o mercado observa a quebra da barreira dos US$ 50.000 e a liquidez dos ETFs, a pausa no slashing do Ethereum e o fechamento do Save após um exploit sinalizam que as falhas de infraestrutura e a ameaça de IA estão se tornando fatores críticos de risco operacional e regulatório para o setor.",
+    "renda_fixa": "",
+    "acoes": "O mercado brasileiro opera com cautela diante da divulgação da ata do Federal Reserve, que pode alterar as expectativas de juros globais e impactar o fluxo de capitais para emergentes, enquanto a combinação de dólar mais fraco e Selic elevada sustenta o apetite por risco local. Nesse cenário, movimentos específicos como o plano de recompra de US$ 250 milhões da PBT Land and Minerals ganham destaque como catalisadores setoriais, contrastando com a aversão a risco global observada em Wall Street e na Europa.",
+    "cripto": "O cenário regulatório nos EUA permanece tenso, com a CFTC enfrentando o prazo de 5 de janeiro de 2027 para cumprir a ordem judicial que suspende os perpétuos de ações na Coinbase e Kalshi, enquanto o mercado aguarda as atas do FOMC e a reunião de 27 de janeiro de 2027 para definir o rumo dos juros. Paralelamente, a Coreia do Sul impôs barreiras à consolidação do setor ao bloquear a aquisição da Dunamu pela Naver, contrastando com as expectativas de maior integração entre cripto e Wall Street em 2027, impulsionada pelo papel das stablecoins na infraestrutura financeira tradicional.",
     "debentures": "",
-    "exterior": "O mercado global enfrenta uma dinâmica de divergência setorial, onde a pressão sobre o setor de tecnologia nos EUA, impulsionada pela elevação do yield dos títulos de 10 anos para 5,105%, contrasta com a resiliência de mercados asiáticos como o Japão e a Indonésia, que fecharam em alta. Enquanto isso, o petróleo recua mais de 1% devido ao aumento dos estoques nos EUA e à minimização de riscos geopolíticos, como os ataques na Arábia Saudita e em Cuba, sugerindo que a aversão ao risco está se concentrando em ativos sensíveis a juros e valuations de tech, em vez de commodities energéticas.",
-    "imobiliario": "O mercado imobiliário apresenta movimentos estratégicos distintos, como o corte de dividendos da Starwood Property Trust para realocação de capital e a cautela em relação à NexPoint Real Estate devido à falta de margem de segurança imediata. Os próximos passos a monitorar incluem as divulgações de resultados trimestrais e as reuniões de conselho da Starwood, bem como novos relatórios de análise que possam alterar a visão sobre a atratividade da NexPoint."
+    "exterior": "O mercado global permanece em modo de espera pela divulgação da ata da última reunião do Federal Reserve, que é o principal catalisador para definir a trajetória dos juros e o apetite por risco nos próximos pregões. Enquanto isso, o cenário corporativo é marcado por eventos regulatórios e judiciais específicos, como o acordo da Snap sobre segurança de menores e a resolução de disputas legais por bancos suíços, que adicionam camadas de incerteza setorial independentes da política monetária.",
+    "imobiliario": "O mercado de FIIs segue com foco na execução de operações de aquisição de ativos logísticos, onde a estruturação de dívida indexada ao IPCA com juros de 9,5% a.a. é vista como mecanismo de proteção contra a inflação projetada de 5,21% no Focus. O próximo marco relevante para o setor é a conclusão da escritura definitiva e da securitização, processos que dependem do cumprimento de exigências contratuais e do direito de preferência dos locatários."
   },
-  "radar": "📊 Radar do Mercado · 30/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Transportation (+1,99% na média) · que mais caiu: Industrial Services (-12,09%)\n• Ações líquidas da B3: média de +0,35% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,32%\n\n📈 Maiores altas — ações (top 20):\n• RAIZ44 (RAIZEN S.A.) +13,93% (R$ 0,21)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) +6,71% (R$ 5,25)\n• GFSA3 (GAFISA S.A.) +5,00% (R$ 0,21)\n• JSLG3 (JSL S.A.) +4,75% (R$ 5,96)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +4,26% (R$ 10,28)\n• VBBR3 (VIBRA ENERGIA S.A.) +3,95% (R$ 33,68)\n• CSAN3 (COSAN S.A.) +3,85% (R$ 3,24)\n• UGPA3 (ULTRAPAR PARTICIPACOES S.A.) +3,85% (R$ 33,17)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +3,55% (R$ 1,46)\n• SIMH3 (SIMPAR S.A.) +3,13% (R$ 5,60)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) +3,09% (R$ 1,67)\n• KEPL3 (KEPLER WEBER S.A.) +3,02% (R$ 7,16)\n• USIM5 (USINAS SID DE MINAS GERAIS S.A) +2,90% (R$ 4,62)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) +2,88% (R$ 10,01)\n• SMTO3 (SAO MARTINHO S.A.) +2,88% (R$ 16,81)\n• PLPL3 (PLANO &amp; PLANO DESENVOLVIMENTO ) +2,84% (R$ 4,35)\n• VULC3 (VULCABRAS S.A.) +2,76% (R$ 8,55)\n• GOAU4 (METALURGICA GERDAU S.A.) +2,75% (R$ 11,59)\n• CMIN3 (CSN MINERAÇÃO S.A.) +2,72% (R$ 4,91)\n• TTEN3 (TRÊS TENTOS AGROINDUSTRIAL S/A) +2,68% (R$ 11,50)\n📉 Maiores baixas — ações (top 20):\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) -27,17% (R$ 10,05)\n• MGLU3 (MAGAZINE LUIZA S.A.) -19,76% (R$ 8,08)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) -10,29% (R$ 0,61)\n• BRKM5 (BRASKEM S.A.) -9,89% (R$ 1,64)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) -8,47% (R$ 0,54)\n• PMAM3 (PARANAPANEMA S.A.) -8,33% (R$ 0,11)\n• RAIZ55 (RAIZEN S.A.) -6,97% (R$ 0,11)\n• DIRR3 (DIRECIONAL ENGENHARIA S.A.) -5,36% (R$ 8,82)\n• LIGT3 (LIGHT S.A.) -4,49% (R$ 2,34)\n• VAMO3 (VAMOS LOCAÇÃO DE CAMINHÕES. MÁ) -3,17% (R$ 2,75)\n• OBTC3 (ORANJEBTC S.A. - EDUCAÇÃO E IN) -2,81% (R$ 3,80)\n• BEEF3 (MINERVA S.A.) -2,69% (R$ 3,62)\n• BBDC4 (BCO BRADESCO S.A.) -2,23% (R$ 14,02)\n• FESA4 (CIA FERRO LIGAS DA BAHIA - FER) -2,17% (R$ 4,50)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) -2,17% (R$ 0,45)\n• VVEO3 (CM HOSPITALAR S.A.) -2,08% (R$ 0,47)\n• AMER3 (AMERICANAS S.A) -2,06% (R$ 3,32)\n• BBDC3 (BCO BRADESCO S.A.) -1,98% (R$ 12,90)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) -1,59% (R$ 0,62)\n• SHUL4 (SCHULZ S.A.) -1,53% (R$ 3,85)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• EMET11 (FII EMET) +9,89% (R$ 10,33)\n• VGRI11 (FII VGRI) +2,95% (R$ 4,53)\n• VGIR11 (FII VALREIII — papel (CDI)) +2,67% (R$ 8,08)\n• XPML11 (FII XP MALLS — tijolo: shoppings) +2,38% (R$ 92,35)\n• VINO11 (FII VINCI OF — tijolo: lajes) +2,33% (R$ 3,96)\n• KNSC11 (FII KINEA SC — papel) +1,89% (R$ 8,63)\n• RECR11 (FII REC RECE — papel) +1,89% (R$ 53,90)\n• HGBS11 (FII HEDGEBS — tijolo: shoppings) +1,87% (R$ 18,00)\n• AAZQ11 (AZ QUEST SOLE FIAGRO - IMOBILI — Fiagro (CRA)) +1,85% (R$ 5,50)\n• SNME11 (FII SNME) +1,79% (R$ 8,52)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -5,00% (R$ 0,00)\n• QBTC11 (QR BITCOIN) -2,60% (R$ 16,46)\n• WHGR11 (FII WHG REAL) -2,35% (R$ 7,91)\n• BITH11 (BITCOIN HASH) -2,11% (R$ 61,16)\n• RIFF11 (FI INFRA RIF) -1,99% (R$ 6,90)\n• CHIP11 (INVESTO CHIP) -1,68% (R$ 30,99)\n• GOLD11 (TREND OURO) -1,65% (R$ 20,81)\n• SNAG11 (SUNO AGRO - FIAGRO - IMOBILIAR) -1,28% (R$ 9,27)\n• HASH11 (HASHDEX NCI) -1,28% (R$ 35,59)\n• FNAM11 (FNAM11) -1,22% (R$ 0,00)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,34%\n• Nasdaq (EUA): -0,61%\n• Dow Jones (EUA): -0,05%\n• Euro Stoxx 50 (Europa): +0,22%\n• Nikkei 225 (Japão): +0,50%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,53% (US$ 48,769)\n• Ethereum: +2,70% (US$ 1,578)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
+  "radar": "📊 Radar do Mercado · 30/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Industrial Services (+4,08% na média) · que mais caiu: Transportation (-0,98%)\n• Ações líquidas da B3: média de +0,14% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de -0,63%\n\n📈 Maiores altas — ações (top 20):\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +8,20% (R$ 0,66)\n• AZEV3 (AZEVEDO E TRAVASSOS S.A.) +7,76% (R$ 10,83)\n• BHIA3 (GRUPO CASAS BAHIA S.A.) +7,41% (R$ 0,58)\n• MBRF3 (MARFRIG GLOBAL FOODS S.A.) +6,85% (R$ 19,81)\n• BEEF3 (MINERVA S.A.) +4,42% (R$ 3,78)\n• HBOR3 (HELBOR EMPREENDIMENTOS S.A.) +3,48% (R$ 1,19)\n• MGLU3 (MAGAZINE LUIZA S.A.) +3,09% (R$ 8,33)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +2,61% (R$ 7,85)\n• CASH3 (MÉLIUZ S.A.) +2,55% (R$ 3,62)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) +2,51% (R$ 2,86)\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +2,22% (R$ 0,46)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +2,05% (R$ 1,49)\n• AZZA3 (AZZAS 2154 S.A.) +1,91% (R$ 14,37)\n• RAPT4 (RANDONCORP S.A.) +1,88% (R$ 3,79)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) +1,74% (R$ 5,84)\n• ASAI3 (SENDAS DISTRIBUIDORA S.A.) +1,65% (R$ 10,45)\n• SBFG3 (GRUPO SBF SA) +1,62% (R$ 3,77)\n• CVCB3 (CVC BRASIL OPERADORA E AGÊNCIA) +1,61% (R$ 0,63)\n• KEPL3 (KEPLER WEBER S.A.) +1,54% (R$ 7,27)\n• OPCT3 (OCEANPACT SERVICOS MARITIMOS S) +1,44% (R$ 8,47)\n📉 Maiores baixas — ações (top 20):\n• PMAM3 (PARANAPANEMA S.A.) -9,09% (R$ 0,10)\n• ABCB4 (BCO ABC BRASIL S.A.) -5,81% (R$ 22,15)\n• GFSA3 (GAFISA S.A.) -4,76% (R$ 0,20)\n• JSLG3 (JSL S.A.) -4,03% (R$ 5,72)\n• LIGT3 (LIGHT S.A.) -3,42% (R$ 2,26)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -3,40% (R$ 11,65)\n• BRAV3 (BRAVA ENERGIA S.A.) -2,68% (R$ 10,90)\n• SIMH3 (SIMPAR S.A.) -2,68% (R$ 5,45)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -2,59% (R$ 2,63)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -1,95% (R$ 10,56)\n• CSNA3 (CIA SIDERURGICA NACIONAL) -1,56% (R$ 3,15)\n• RENT3 (LOCALIZA RENT A CAR S.A.) -1,24% (R$ 27,92)\n• BRKM5 (BRASKEM S.A.) -1,22% (R$ 1,62)\n• DXCO3 (DEXCO S.A.) -1,19% (R$ 4,15)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -1,19% (R$ 4,15)\n• MOVI3 (MOVIDA PARTICIPACOES SA) -1,09% (R$ 5,44)\n• TIMS3 (TIM S.A.) -1,05% (R$ 21,69)\n• CEAB3 (CEA MODAS S.A.) -1,01% (R$ 6,87)\n• YDUQ3 (YDUQS PARTICIPACOES S.A.) -1,00% (R$ 9,91)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -0,95% (R$ 5,20)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• ARTE11 (FII ARTE) +4,06% (R$ 5,64)\n• ETHE11 (ETHER HASH) +2,44% (R$ 25,62)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) +2,01% (R$ 6,60)\n• HASH11 (HASHDEX NCI) +1,69% (R$ 36,19)\n• BITH11 (BITCOIN HASH) +1,52% (R$ 62,09)\n• AURB11 (FII ALI URB) +1,26% (R$ 88,10)\n• HIGH11 (NUIBOVHIGHBT) +1,09% (R$ 74,43)\n• IBOV11 (IBOV11) +1,08% (R$ 168.471,00)\n• XINA11 (XPETFCHINA) +0,86% (R$ 7,01)\n• VSLH11 (FII VERS CRI) +0,83% (R$ 1,22)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -13,16% (R$ 0,00)\n• TRXF11 (FII TRX REAL — renda urbana) -11,30% (R$ 41,85)\n• TRXB11 (FII TRX R II) -4,56% (R$ 184,86)\n• SNME11 (FII SNME) -3,05% (R$ 8,26)\n• ARGE11 (INVESTOARGE) -3,01% (R$ 11,59)\n• ADSH11 (FII ADSH) -2,87% (R$ 10,49)\n• MANA11 (FII MANATI) -2,59% (R$ 8,28)\n• MCRE11 (FII MAUA RE) -2,56% (R$ 6,48)\n• XPML11 (FII XP MALLS — tijolo: shoppings) -2,36% (R$ 90,17)\n• AZPL11 (FII AZPL) -1,95% (R$ 7,55)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,88%\n• Nasdaq (EUA): -1,01%\n• Dow Jones (EUA): -0,88%\n• Euro Stoxx 50 (Europa): +0,23%\n• Nikkei 225 (Japão): +1,35%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +0,68% (US$ 48,358)\n• Ethereum: +1,35% (US$ 1,557)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,9%"
 }
