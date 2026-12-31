@@ -1,240 +1,181 @@
 {
-  "gerado_em": "2026-12-31T11:20:01.929055+00:00",
+  "gerado_em": "2026-12-31T18:48:45.254300+00:00",
   "itens": [
     {
-      "title": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
+      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
       "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
+      "link": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
       "categorias": [
-        "acoes"
+        "exterior"
       ],
-      "resumo": "O Ibovespa encerra 2026 com desempenho positivo, mas marcado por forte dispersão setorial, com Petrobras liderando as altas e CSN e Hapvida registrando as maiores quedas.",
-      "mecanismo": "A divergência de resultados reflete a sensibilidade de cada setor ao cenário macroeconômico de 2026, onde a Selic projetada em 13,75% e a inflação de 5,21% criaram um ambiente de custo de capital elevado que penalizou setores de capital intensivo e saúde, enquanto o setor de energia se beneficiou de fluxos de caixa robustos e dividendos, atraindo capital defensivo.",
-      "implicacao": "Com a Selic mantida em patamar elevado (13,75%), o setor de energia e commodities tende a manter atratividade para investidores de curto prazo, já que a geração de caixa forte e a política de remuneração ao acionista funcionam como proteção contra o custo de oportunidade elevado de ativos de crescimento.",
-      "risco": "Uma reversão abrupta na trajetória de queda da inflação ou uma mudança de tom do Copom para cortes mais agressivos poderia reduzir o apelo dos dividendos e realocar capital para setores de crescimento que foram penalizados em 2026.",
-      "proximo_evento": "Divulgação dos balanços do 4º trimestre de 2026 e a definição da política de dividendos das empresas líderes para o exercício de 2027.",
+      "resumo": "Os Estados Unidos anunciaram a aplicação de uma tarifa de 15% sobre a importação de cobre refinado, com vigência a partir de 1º de janeiro de 2027, visando fortalecer a capacidade de refino doméstica e reduzir a dependência externa.",
+      "mecanismo": "A imposição da tarifa cria uma barreira comercial que encarece o cobre importado, o que tende a elevar o preço global do metal e incentivar a realocação de fluxos comerciais para outros mercados, como o Brasil, que pode se beneficiar como exportador alternativo, embora o impacto no câmbio local (projetado em R$ 5,6750 no Focus) dependa da reação dos fluxos de capital e da demanda interna.",
+      "implicacao": "O setor de mineração e metais básicos tende a se beneficiar, pois a restrição à oferta nos EUA pode elevar os preços internacionais do cobre, aumentando a receita das mineradoras exportadoras, enquanto a indústria de transformação local pode enfrentar custos de insumos mais elevados.",
+      "risco": "A tese pode ser invalidada se a demanda global por cobre cair significativamente devido a uma recessão econômica, anulando o efeito de alta de preços gerado pela tarifa, ou se outros países impuserem tarifas de retaliação que bloqueiem o acesso do Brasil a novos mercados.",
+      "proximo_evento": "Publicação dos dados de produção e exportação de cobre dos EUA e do Brasil em janeiro de 2027, além de possíveis anúncios de retaliação comercial por países exportadores.",
+      "key_numbers": [
+        "Tarifa de cobre: 15%",
+        "Câmbio (Focus): R$ 5,6750",
+        "IPCA (Focus): 5.2133%",
+        "Selic (Focus): 13.75%"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O Bitcoin oscila na faixa de US$ 50.000 na última sessão de negociação de 2026, enquanto o mercado acionário dos EUA recua após a divulgação das atas do Fed e tensões geopolíticas elevam o preço do petróleo.",
+      "mecanismo": "A manutenção de um ciclo de aperto monetário nos EUA, evidenciada pelo aumento de 0,25% nos juros na reunião de dezembro, aumenta o custo de capital e a aversão ao risco, o que pressiona ativos de alta volatilidade como criptomoedas e ações de tecnologia, enquanto a ameaça de conflito militar com o Irã atua como catalisador para a fuga para ativos refúgio como o petróleo.",
+      "implicacao": "Com a persistência de juros altos nos EUA e a incerteza geopolítica, a classe de ativos de risco (cripto e tech) tende a enfrentar pressão de venda, enquanto commodities energéticas podem se beneficiar do prêmio de risco, já que a oferta global de petróleo pode ser comprometida por conflitos no Oriente Médio.",
+      "risco": "A tese de pressão sobre ativos de risco pode ser invalidada se o Fed sinalizar uma pausa imediata no ciclo de alta de juros ou se as tensões com o Irã se resolverem rapidamente, removendo o prêmio de risco do petróleo e devolvendo o apetite por risco ao mercado.",
+      "proximo_evento": "Publicação dos dados de inflação (CPI) dos EUA em janeiro de 2027 e possíveis anúncios oficiais sobre ações militares contra o Irã.",
+      "key_numbers": [
+        "BTC/USD: US$ 50.000",
+        "Perda YTD do BTC: 42%",
+        "Petróleo WTI: US$ 81,64/barril",
+        "Alta do WTI no dia: 6,6%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O número de endereços ativos da rede Bitcoin atingiu seu menor nível desde 2019, caindo 10,8% na semana de Natal, enquanto o volume de transações diárias subiu 37,3%.",
+      "mecanismo": "A queda no número de endereços ativos combinada com a redução de 12,5% nas taxas de transação indica que a recuperação do preço acima de US$ 50.000 está sendo impulsionada por compras agressivas em bolsas de valores (spot e futuros) e não por um aumento na demanda orgânica pela rede, o que sugere uma divergência entre o preço de mercado e a atividade on-chain real.",
+      "implicacao": "Para a classe de ativos criptoativos, a dependência do preço em volume de negociação em exchanges, sem suporte de atividade de rede, tende a aumentar a volatilidade e a sensibilidade a fluxos de capital especulativos, já que a base de usuários ativos está em contração histórica.",
+      "risco": "O cenário de baixa atividade on-chain pode ser temporário devido ao feriado de Natal, e uma recuperação rápida dos endereços ativos pós-férias invalidaria a tese de exodo estrutural da rede.",
+      "proximo_evento": "A recuperação dos dados de atividade on-chain e saques de exchanges nas próximas semanas, para verificar se o movimento de preço se sustenta com maior participação de novos usuários ou se é apenas especulação de curto prazo.",
+      "key_numbers": [
+        "Endereços ativos: 573.500",
+        "Queda semanal: 10,8%",
+        "Transações diárias: 729.700",
+        "Taxas de transação: US$ 109.400"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Wall Street slides on final day of 2026 as oil prices, yields surge",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+      "categorias": [
+        "renda_fixa",
+        "acoes",
+        "exterior"
+      ],
+      "resumo": "O mercado acionário dos Estados Unidos encerrou o ano de 2026 em queda, pressionado pelo aumento simultâneo nos preços do petróleo e nos rendimentos dos títulos do Tesouro.",
+      "mecanismo": "A alta nos rendimentos dos títulos do Tesouro eleva a taxa de desconto aplicada aos fluxos de caixa futuros das empresas, o que reduz o valor presente das ações e pressiona os índices para baixo; simultaneamente, a escalada nos preços do petróleo aumenta os custos operacionais e a pressão inflacionária, reforçando a percepção de que o ciclo de juros altos pode se estender, o que desestimula a alocação em ativos de risco.",
+      "implicacao": "Com a elevação dos juros reais e a pressão inflacionária via petróleo, o setor de energia tende a se beneficiar pela valorização das commodities, enquanto setores sensíveis a juros, como tecnologia e crescimento, enfrentam pressão de desvalorização devido ao aumento no custo de capital e à redução da múltiplos de avaliação.",
+      "risco": "A tese de queda nos mercados pode ser invalidada se o aumento nos preços do petróleo for interpretado como sinal de forte demanda global, o que poderia levar a uma revisão de alta nas expectativas de crescimento do PIB e atrair capital de volta para ações de crescimento.",
+      "proximo_evento": "Divulgação dos dados de inflação (CPI) e do relatório de emprego (Payroll) dos EUA em janeiro de 2027, que definirão a trajetória futura da política monetária do Fed.",
       "key_numbers": [
         "Selic (fim de 2026): 13.75%",
         "IPCA (fim de 2026): 5.2133%",
         "PIB (crescimento 2026): 1.6725%",
         "Câmbio R$/US$ (fim de 2026): 5.675"
       ],
-      "sentiment": "neutral"
+      "sentiment": "down"
     },
     {
-      "title": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/",
+      "title": "Securitized Assets: High Yield, Higher Quality",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981332-securitized-assets-high-yield-higher-quality?source=feed_all_articles",
       "categorias": [
-        "renda_fixa"
+        "renda_fixa",
+        "debentures"
       ],
-      "resumo": "O Tesouro Selic 2031 liderou o ranking de rentabilidade em 2026, superando o Ibovespa, fundos imobiliários e ouro com um ganho de 14,09%. Esse desempenho reflete o ambiente de juros elevados mantido ao longo do ano para combater a inflação.",
-      "mecanismo": "A manutenção da taxa Selic em patamares altos (mediana de 13,75% para o fim de 2026) garantiu retornos nominais robustos para títulos atrelados à taxa básica, enquanto a inflação projetada de 5,21% limitou o ganho real de ativos de risco e commodities, fazendo com que a renda fixa pós-fixada se destacasse como a classe de ativo mais eficiente no ano.",
-      "implicacao": "Com a Selic projetada em 13,75% e a inflação em 5,21%, a renda fixa pós-fixada tende a manter sua atratividade frente a ações e commodities, já que o spread entre a taxa de juros e a inflação oferece uma proteção real consistente para o investidor de curto prazo.",
-      "risco": "Uma desaceleração inflacionária mais rápida do que o esperado poderia levar a cortes antecipados na Selic, reduzindo a rentabilidade dos títulos pós-fixados e potencialmente favorecendo ativos de risco como o Ibovespa.",
-      "proximo_evento": "A divulgação do IPCA de dezembro de 2026 e a decisão do Copom sobre a taxa Selic para o início de 2027, que definirão a trajetória dos juros e o retorno real dos títulos públicos.",
+      "resumo": "O mercado de ativos securitizados está apresentando uma combinação de retornos elevados e qualidade de crédito superior ao esperado, sugerindo uma melhora na fundamentação dos papéis.",
+      "mecanismo": "A percepção de maior qualidade nos ativos securitizados reduz o prêmio de risco exigido pelos investidores, o que tende a sustentar ou ampliar os fluxos para a classe, especialmente em um cenário onde a Selic projetada para o fim de 2026 é de 13,75%, mantendo o custo de capital elevado e atraindo demanda por renda fixa estruturada com spreads atrativos.",
+      "implicacao": "Com a Selic em patamar elevado (13,75% projetado), a classe de ativos securitizados tende a se beneficiar de spreads mais largos, já que a qualidade percebida maior permite que os emissores mantenham margens robustas mesmo com o custo de captação alto, atraindo investidores de curto e médio prazo em busca de yield.",
+      "risco": "O risco principal é a deterioração súbita da qualidade do crédito subjacente (inadimplência) que invalidaria a tese de 'alta qualidade', levando a uma correção nos preços e aumento dos spreads de risco.",
+      "proximo_evento": "Próximos relatórios de inadimplência e perdas (losses) dos fundos de investimento em participações (FIPs) e fundos de investimento em direitos creditórios (FIDCs) que compõem a base desses ativos.",
       "key_numbers": [
-        "Tesouro Selic 2031: 14,09%",
-        "CDI: 13,93%",
-        "Selic (fim 2026): 13,75%",
-        "IPCA (fim 2026): 5,21%"
+        "Selic (fim de 2026): 13.75%",
+        "IPCA (fim de 2026): 5.2133%",
+        "PIB (crescimento 2026): 1.6725%",
+        "Câmbio R$/US$ (fim de 2026): 5.675"
       ],
       "sentiment": "up"
     },
     {
-      "title": "Bolsas de Nova York recuam após ata do Fed, mas caminham para fechar 2026 no azul",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-recuam-apos-ata-do-fed-mas-fecham-2026-no-azul-davs/",
+      "title": "BKLN: Rising Credit Risk Challenges The Floating-Rate Income Premium In 2027",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981342-bkln-rising-credit-risk-challenges-the-floating-rate-income-premium-in-2027?source=feed_all_articles",
       "categorias": [
-        "exterior"
+        "renda_fixa",
+        "debentures"
       ],
-      "resumo": "Os mercados acionários de Nova York registraram uma terceira queda consecutiva nesta quarta-feira, impulsionados pela ata do Fed que reforçou a perspectiva de novos aumentos nas taxas de juros americanas, apesar do desempenho positivo do ano.",
-      "mecanismo": "A manutenção das expectativas de alta de juros pelo Fed aumenta o custo do capital e a atratividade de ativos de renda fixa, o que exerce pressão sobre as avaliações de empresas de tecnologia, que dependem de fluxos de caixa futuros descontados a taxas mais baixas, resultando em realização de lucros e recuo nos índices.",
-      "implicacao": "Com a perspectiva de juros mais altos nos EUA, o fluxo de capitais tende a se manter voltado para o mercado americano, o que pode limitar a entrada de recursos estrangeiros em mercados emergentes e pressionar a valorização de ações de crescimento (growth) em relação a setores defensivos ou de valor.",
-      "risco": "Uma desaceleração econômica mais rápida do que o esperado nos EUA poderia forçar o Fed a adotar um tom mais dovish (de corte de juros) nas próximas reuniões, invalidando a tese de aperto monetário prolongado e provocando uma reversão brusca de alta nas bolsas.",
-      "proximo_evento": "Próxima reunião do Federal Open Market Committee (FOMC) para definição da taxa de juros dos EUA e divulgação do relatório de emprego (Payroll) dos Estados Unidos.",
+      "resumo": "O aumento do risco de crédito nos EUA está erodindo a vantagem de rendimento dos títulos de taxa flutuante (floating-rate) para 2027, tornando-os menos atrativos em comparação com outras classes de ativos.",
+      "mecanismo": "A deterioração da qualidade de crédito dos emissores eleva a prêmio de risco exigido pelos investidores, o que corrói a margem de segurança e o prêmio de rendimento que historicamente compensava a exposição a taxas de juros variáveis, reduzindo o apelo desses instrumentos frente a alternativas de crédito mais sólido ou renda fixa tradicional.",
+      "implicacao": "Com o prêmio de rendimento comprometido pelo risco de crédito, a classe de ativos de títulos de taxa flutuante tende a perder apelo relativo, podendo levar a uma rotação de capital para ativos de crédito de alta qualidade ou para outras classes de renda fixa com melhor relação risco-retorno.",
+      "risco": "O cenário se inverteria se a economia dos EUA mostrasse resiliência forte, reduzindo a inadimplência e permitindo que os prêmios de risco normalizem, restaurando a atratividade dos títulos flutuantes.",
+      "proximo_evento": "Próximos relatórios de crédito corporativo e dados de inadimplência (default rates) nos EUA, além das decisões de política monetária do Fed que impactam a taxa de referência dos títulos flutuantes.",
       "key_numbers": [
         "Selic (fim de 2026): 13.75%",
         "IPCA (fim de 2026): 5.2133%",
         "Câmbio R$/US$ (fim de 2026): 5.675",
-        "PIB (crescimento em 2026): 1.6725%"
+        "PIB (crescimento 2026): 1.6725%"
       ],
       "sentiment": "down"
     },
     {
-      "title": "Ibovespa fecha em queda de 0,07% com cautela após ata do Fed, mas acumula alta de 4,33% em 2026",
-      "source": "Mercados – Últimas notícias",
-      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/",
+      "title": "Petrobras: High Dividend Potential Despite State Ownership",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981239-petrobras-high-dividend-potential-despite-state-ownership?source=feed_all_articles",
       "categorias": [
         "acoes"
       ],
-      "resumo": "O Ibovespa encerrou o pregão de 30 de dezembro de 2026 com uma leve queda de 0,07%, aos 168.104,04 pontos, refletindo a baixa liquidez típica do fim de ano e a cautela do mercado após a divulgação da ata do Fed, apesar de o índice acumular alta de 4,33% no ano.",
-      "mecanismo": "A combinação de baixa liquidez no último pregão do ano e a cautela gerada pela ata do Fed limitou o apetite por risco, resultando em uma pequena correção técnica no índice, mesmo com o cenário macroeconômico brasileiro projetando inflação (IPCA) de 5,2133% e crescimento do PIB de 1,6725% para o fechamento de 2026.",
-      "implicacao": "Com a Selic projetada em 13,75% e o IPCA em 5,2133%, o spread real positivo tende a manter atrativos para renda fixa indexada à inflação, enquanto a cautela com a política monetária dos EUA pode limitar a entrada de capital estrangeiro em ações de setores sensíveis a juros, como varejo e construção civil, no curto prazo.",
-      "risco": "A liquidez extremamente baixa do último pregão pode distorcer os preços e não refletir a verdadeira demanda por ativos, além de a ata do Fed poder conter surpresas que alterem a trajetória do câmbio (projetado em 5,675 R$/US$) e impactem negativamente o fluxo de capitais para a B3 em 2027.",
-      "proximo_evento": "A abertura do mercado em 2027 e a primeira reunião do Copom do novo ano, que definirá a trajetória da Selic (atualmente projetada em 13,75% para o fim de 2026) em resposta à inflação de 5,2133%.",
-      "key_numbers": [
-        "Ibovespa: 168.104,04 pontos",
-        "Variação diária: -0,07%",
-        "Alta acumulada 2026: 4,33%",
-        "IPCA projetado: 5,2133%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "Os ETFs de Bitcoin à vista nos EUA registraram entradas líquidas de US$ 53 milhões na penúltima sessão de 2026, mas o ano encerra com saídas líquidas totais de US$ 7,34 bilhões, marcando o primeiro ano negativo desde a criação dos produtos em 2024.",
-      "mecanismo": "A persistência do rendimento do Treasury de 10 anos acima de 5% eleva o custo de oportunidade de ativos sem rendimento, como Bitcoin e ouro, o que suprime a demanda institucional e mantém o fluxo de capital negativo apesar da desaceleração das saídas em dezembro.",
-      "implicacao": "Com o custo de capital elevado e a saída de capital institucional, a classe de ativos criptoativos tende a permanecer volátil e desvalorizada no curto prazo, já que a falta de fluxo positivo impede a formação de uma tendência de alta sustentada.",
-      "risco": "Uma reversão abrupta na política monetária dos EUA ou uma queda significativa nos rendimentos dos Treasuries poderia reverter o fluxo de capital para os ETFs de Bitcoin, invalidando a tese de pressão vendedora contínua.",
-      "proximo_evento": "O fechamento do último dia de negociação de 2026 e a divulgação dos dados finais de fluxo anual dos ETFs, além da próxima reunião do Fed em janeiro de 2027 para definição da política monetária.",
-      "key_numbers": [
-        "Saídas líquidas 2026: US$ 7,34 bilhões",
-        "Entradas diárias: US$ 53 milhões",
-        "Yield Treasury 10 anos: 5,06%",
-        "Preço Bitcoin: US$ 50.985"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "cripto"
-      ],
-      "resumo": "O Bitcoin registrou alta superior a 7% nesta quinta-feira, tocando brevemente a marca de US$ 51.629, impulsionado por avanços técnicos na segurança criptográfica e pela liquidação de posições vendidas.",
-      "mecanismo": "A convergência entre o acordo técnico no upgrade Waystone e a identificação de riscos em algoritmos criptográficos por agências dos EUA gerou uma corrida de compra que forçou a liquidação de US$ 350 milhões em posições short, criando um efeito cascata de alta de preço apesar das minutas do Fed indicarem viés para novos aumentos de juros.",
-      "implicacao": "Com a redução da incerteza regulatória e técnica sobre a segurança da rede, a classe de ativos criptográficos tende a atrair capital de risco, já que a resolução de vulnerabilidades percebidas aumenta a confiança institucional e reduz o prêmio de risco exigido por investidores.",
-      "risco": "A política monetária restritiva do Fed, com expectativas de novos aumentos de juros, pode limitar o apetite global por ativos de risco e reverter a alta do Bitcoin se o fluxo de capital para cripto não compensar o custo de oportunidade dos juros elevados.",
-      "proximo_evento": "A implementação efetiva do upgrade Waystone na rede Bitcoin e a confirmação oficial de quais algoritmos específicos estão sob risco de quebra por avanços em IA.",
-      "key_numbers": [
-        "Preço máximo BTC: US$ 51.629",
-        "Liquidações de shorts: US$ 350 milhões",
-        "Alta em 24h: 7%",
-        "Posição atual BTC: US$ 50.649"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "categorias": [
-        "exterior"
-      ],
-      "resumo": "As atas da reunião de dezembro do Fed indicam que a maioria dos membros vê o progresso contra a inflação estagnado e considera aumentos mais agressivos de juros, incluindo a possibilidade de uma alta de 50 pontos-base, se a desaceleração não for convincente.",
-      "mecanismo": "Com a inflação PCE em 3,8% e o PIB crescendo a 4,3% ao ano, o Fed sinaliza que as condições financeiras ainda não são restritivas o suficiente, o que eleva a probabilidade de o ciclo de aperto monetário se estender para 2027, mantendo os juros reais elevados e pressionando ativos de risco globalmente.",
-      "implicacao": "A perspectiva de juros mais altos por mais tempo tende a penalizar ativos de crescimento e criptomoedas, como o Bitcoin, pois aumenta o custo de oportunidade de manter ativos sem rendimento e fortalece o dólar, reduzindo a liquidez para mercados emergentes e ativos de risco.",
-      "risco": "O cenário hawkish pode ser invalidado se os próximos dados de inflação mostrarem uma desaceleração abrupta ou se o crescimento econômico dos EUA perder força, forçando o Fed a moderar o ritmo de alta dos juros.",
-      "proximo_evento": "Reunião do FOMC em 27 de janeiro de 2027, que ocorrerá um dia antes da divulgação dos dados de inflação PCE de dezembro.",
-      "key_numbers": [
-        "Inflação PCE (nov/26): 3,8%",
-        "Crescimento PIB EUA (3T26): 4,3% a.a.",
-        "Probabilidade de alta em jan/27: 85%",
-        "Bitcoin (BTC): $48.500"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "National Healthcare Properties Wins End-Of-Year Buy Rating For Its Senior Portfolio",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981266-national-healthcare-properties-reit-wins-end-of-year-buy-rating-for-senior-portfolio?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "A National Healthcare Properties recebeu uma recomendação de compra de fim de ano, destacando-se pela qualidade de seu portfólio de ativos sênior em saúde.",
-      "mecanismo": "A avaliação positiva do portfólio sênior indica uma percepção de maior segurança e previsibilidade de fluxos de caixa, o que tende a atrair capital para o setor de REITs de saúde, especialmente em um ambiente onde a Selic projetada em 13,75% eleva o custo de oportunidade para ativos de risco, fazendo com que apenas ativos com fundamentos robustos e defensivos mantenham apelo.",
-      "implicacao": "Com a Selic em patamar elevado (13,75%), o setor de REITs de saúde tende a se beneficiar de fluxos de capital em busca de proteção e renda, já que a demanda por serviços de saúde é inelástica e os ativos sênior oferecem menor risco de inadimplência em cenários de estresse econômico.",
-      "risco": "O risco principal é a sensibilidade do setor a mudanças regulatórias na saúde ou a uma desaceleração econômica mais profunda que impacte a ocupação dos leitos, invalidando a tese de segurança do portfólio sênior.",
-      "proximo_evento": "Divulgação dos resultados trimestrais da empresa e possíveis ajustes na carteira de ativos no primeiro trimestre de 2027.",
-      "key_numbers": [
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.2133%",
-        "PIB (crescimento 2026): 1.6725%",
-        "Câmbio R$/US$ (fim de 2026): 5.675"
-      ],
-      "sentiment": "up"
-    },
-    {
-      "title": "The 2-Year Yield Nears The Danger Zone",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981235-2-year-yield-nears-danger-zone?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa"
-      ],
-      "resumo": "O rendimento dos títulos do Tesouro dos EUA com vencimento em dois anos subiu para perto de 4,9%, um nível que historicamente precedeu correções de mercado nos últimos meses.",
-      "mecanismo": "O aumento do rendimento de 2 anos reflete a expectativa de que a taxa de juros dos EUA permaneça elevada por mais tempo, o que encarece o custo de capital e tende a pressionar os múltiplos de valuation das ações, especialmente de empresas de crescimento que dependem de fluxos futuros descontados.",
-      "implicacao": "Com a perspectiva de juros altos nos EUA, o fluxo de capital tende a migrar para ativos de renda fixa americana, o que pode pressionar o câmbio (R$/US$) e limitar a entrada de capital estrangeiro em ações brasileiras, impactando negativamente o Ibovespa e setores sensíveis a juros.",
-      "risco": "A correlação histórica entre o rendimento de 2 anos e quedas de mercado pode se romper se a economia americana demonstrar resiliência suficiente para sustentar o crescimento sem uma recessão iminente, invalidando o sinal técnico de alerta.",
-      "proximo_evento": "Próxima reunião do Federal Reserve (FOMC) e divulgação dos dados de inflação (CPI/PCE) dos EUA, que podem confirmar ou refutar a manutenção da política monetária restritiva.",
-      "key_numbers": [
-        "Rendimento T-Note 2 anos: 4,9%",
-        "Selic (fim de 2026): 13.75%",
-        "IPCA (fim de 2026): 5.2133%",
-        "Câmbio R$/US$ (fim de 2026): 5.675"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "IYRI: Monthly Real Estate Income Still Works In 2027",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981234-iyri-monthly-real-estate-income-still-works-in-2027?source=feed_all_articles",
-      "categorias": [
-        "imobiliario"
-      ],
-      "resumo": "O relatório destaca que o ETF IYRI, focado em renda imobiliária, continua gerando retornos consistentes em 2027, sustentado pela demanda por ativos de renda fixa e pela resiliência do setor.",
-      "mecanismo": "A tese de investimento baseia-se na capacidade do setor imobiliário de oferecer fluxos de caixa estáveis e proteção contra a inflação, o que atrai capital para ETFs de renda quando a incerteza macroeconômica persiste, independentemente das flutuações pontuais dos juros.",
-      "implicacao": "Com a Selic projetada em 13,75% no fim de 2026, o custo de capital elevado pode pressionar os múltiplos de avaliação, mas a classe de ativos de renda imobiliária tende a se beneficiar de fluxos de entrada de investidores buscando proteção real, já que os aluguéis tendem a acompanhar a inflação (IPCA projetado em 5,21%).",
-      "risco": "O principal risco é uma desaceleração mais acentuada da economia global ou um aumento inesperado da inadimplência no setor imobiliário, o que poderia comprometer os dividendos e a valorização do ETF.",
-      "proximo_evento": "Próxima divulgação dos relatórios trimestrais das empresas de REITs (Empresas de Propriedade Imobiliária) que compõem o índice do IYRI, prevista para o primeiro trimestre de 2027.",
+      "resumo": "A análise destaca o potencial de dividendos da Petrobras, argumentando que a estrutura de capital e a política de remuneração ao acionista permanecem atrativas apesar da interferência estatal na gestão.",
+      "mecanismo": "A tese de valorização se sustenta na expectativa de que a empresa mantenha um payout elevado, o que gera fluxo de caixa recorrente para os investidores; esse fluxo tende a ser mais robusto quando os preços do petróleo se mantêm em patamares que cobrem os custos operacionais e a alavancagem, criando um 'colchão' de proteção para a ação mesmo em cenários de volatilidade política.",
+      "implicacao": "Em um cenário onde a Selic projetada para o fim de 2026 é de 13,75%, ativos de alta rentabilidade variável, como as ações de energia e commodities, tendem a se tornar mais competitivos frente a renda fixa, atraindo capital de investidores que buscam yield superior ao oferecido pelos títulos públicos nominais.",
+      "risco": "A principal incerteza é a interferência política direta na política de preços de combustíveis ou na alocação de capital, o que pode comprometer a geração de caixa e, consequentemente, a sustentabilidade dos dividendos projetados.",
+      "proximo_evento": "Divulgação dos resultados trimestrais e a definição do calendário de pagamento de proventos (JCP ou dividendos) pela companhia.",
       "key_numbers": [
         "Selic (fim 2026): 13.75%",
         "IPCA (fim 2026): 5.2133%",
-        "PIB (2026): 1.6725%",
-        "Câmbio R$/US$ (fim 2026): 5.675"
+        "Câmbio R$/US$ (fim 2026): 5.675",
+        "PIB (crescimento 2026): 1.6725%"
       ],
       "sentiment": "up"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [
-      "O artigo do Seeking Alpha sugere que o Fed deve realizar uma redução de balanço (RMP) menor do que a conduzida um ano atrás.",
-      "O artigo do Seeking Alpha destaca oito apostas da Barron's que oferecem retornos superiores aos dos T-Bills, listando os 15 'cães de dividendos' mais seguros de dezembro."
-    ],
+    "renda_fixa": [],
     "acoes": [
-      "Os investidores estrangeiros retiraram R$ 533,183 milhões da B3 na sessão de segunda-feira (28), quando o Ibovespa fechou em 166.996,88 pontos e o giro financeiro foi de R$ 12,6 bilhões, com saldo de retirada de R$ 18,59 bilhões no mês de dezembro até o momento.",
-      "As ações europeias estão preparadas para registrar o quarto ganho anual consecutivo.",
-      "As mineradoras de cobre subiram após Trump anunciar tarifas sobre importações de cobre refinado.",
-      "A ação da Rubik está em forte alta hoje."
+      "O S&P 500 encerrou o ano com a formação de um death cross.",
+      "A ação da Bullish está em alta hoje.",
+      "A ação da Hyperliquid Strategies está em alta hoje.",
+      "A Nvidia é descrita como o centro do comércio de IA ao entrar em 2027."
     ],
     "cripto": [
-      "Zcash se aproxima da marca de US$ 1.000, rumo a ganhos anuais consecutivos apesar da queda no mercado cripto.",
-      "Nova York reformula as regras de stablecoins antes da implementação da Lei GENIUS.",
-      "A rede Bittensor parou de produzir blocos devido a uma suspeita de exploração criptográfica.",
-      "O co-fundador da Bittensor prometeu reembolsar os usuários após um hack de US$ 39 milhões, com cerca de US$ 14 milhões em staking envolvidos."
+      "Um pesquisador da Ethereum está pedindo a retirada de fundos de um protocolo de privacidade, alertando que US$ 500 milhões estão em risco.",
+      "A Coinbase pode precisar de uma nova câmara de compensação para seus contratos perpétuos de Bitcoin.",
+      "Usuários de criptomoedas na União Europeia precisam estar cientes de um prazo fiscal que vence em 1º de janeiro.",
+      "Um executivo da Coinbase vincula mais US$ 1 bilhão em Bitcoin a Satoshi Nakamoto."
     ],
     "debentures": [],
     "exterior": [
-      "O dólar à vista encerrou o último pregão de 2026 em alta, acumulando um ganho de 4,39% no ano, em meio à cautela global após a ata do Fed que confirmou a elevação dos juros para a faixa de 4,00% a 4,25%.",
-      "As ações europeias estão preparadas para registrar o quarto ganho anual consecutivo.",
-      "As mineradoras de cobre subiram após o anúncio de tarifas sobre importações de cobre refinado por Trump.",
-      "As ações indianas fecharam em alta, com o índice Nifty 50 subindo 0,72%."
+      "O petróleo registrou queda pelo quinto pregão consecutivo, acumulando ganhos de 40% no ano, pressionado por perspectivas de excesso de oferta e baixa liquidez de fim de ano que superaram as tensões no Caribe e no Oriente Médio.",
+      "O ouro encerrou o dia em queda e o ano com perda de 18%, pressionado pela alta dos rendimentos longos dos Treasuries e pela valorização do dólar.",
+      "O S&P 500 encerrou o ano com a formação de uma death cross.",
+      "As ações de Israel fecharam em queda, com o índice TA 35 recuando 0,80%."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "A atenção deve se concentrar na decisão do Copom sobre a taxa Selic para o início de 2027 e na divulgação do IPCA de dezembro de 2026, que definirão a trajetória dos juros e o retorno real dos títulos públicos no Brasil. Simultaneamente, é crucial monitorar a próxima reunião do Federal Reserve (FOMC) e os dados de inflação dos EUA (CPI/PCE), pois a expectativa de uma política monetária restritiva por mais tempo e uma redução de balanço menor do que no ano anterior podem pressionar os rendimentos de curto prazo e os múltiplos de valuation das ações.",
-    "acoes": "O fluxo de saída de capital estrangeiro, que somou R$ 18,59 bilhões em dezembro, contrasta com o desempenho positivo do Ibovespa em 2026 e a cautela recente após a ata do Fed, sugerindo que a liquidez e o apetite por risco podem ser voláteis na abertura de 2027. Enquanto o mercado global observa ganhos anuais consecutivos na Europa e movimentos setoriais específicos, como a alta das mineradoras de cobre devido a novas tarifas, o foco doméstico permanece na definição da trajetória da Selic pela primeira reunião do Copom do novo ano, em resposta à inflação projetada de 5,2133%.",
-    "cripto": "O cenário cripto de 2026 é marcado pela tensão entre a pressão de juros altos do Fed, que suprime a demanda por ativos sem rendimento como Bitcoin, e eventos regulatórios e de segurança específicos, como a reformulação das regras de stablecoins em Nova York e o hack na Bittensor. Enquanto o Bitcoin enfrenta a resistência do custo de oportunidade elevado, outras moedas como Zcash buscam ganhos anuais consecutivos, e a implementação da Lei GENIUS e a confirmação de riscos em algoritmos criptográficos por agências dos EUA permanecem como catalisadores centrais para a volatilidade e a liquidação de posições.",
-    "debentures": "",
-    "exterior": "A manutenção das expectativas de alta de juros pelo Fed, com a taxa agora em 4,00% a 4,25%, continua pressionando ativos de risco e elevando a atratividade de renda fixa, o que explica o recuo das bolsas de Nova York e o desempenho do dólar. Enquanto isso, a resiliência dos mercados europeus e indianos, somada à reação setorial das mineradoras de cobre às novas tarifas de Trump, indica uma divergência global onde a política comercial e a inflação persistente (PCE em 3,8%) seguem sendo os principais vetores de volatilidade até a próxima reunião do FOMC em 27 de janeiro de 2027.",
-    "imobiliario": "O mercado de fundos imobiliários segue focado na sustentabilidade de fluxos de caixa estáveis e na proteção contra a inflação, especialmente em um cenário onde a Selic projetada em 13,75% eleva o custo de oportunidade para ativos de risco. A atenção deve se concentrar na capacidade de ativos defensivos, como os de saúde, de manter apelo diante da incerteza macroeconômica, com os próximos relatórios trimestrais das empresas de REITs previstos para o primeiro trimestre de 2027 servindo como marco para a reavaliação das carteiras."
+    "renda_fixa": "O cenário de renda fixa permanece pressionado pela elevação dos rendimentos dos títulos do Tesouro e pela escalada nos preços do petróleo, que reforçam a percepção de um ciclo de juros altos prolongado e desestimulam a alocação em ativos de risco. Nesse contexto, a deterioração da qualidade de crédito corporativo corrói o prêmio de rendimento dos títulos flutuantes, enquanto a percepção de maior qualidade em ativos securitizados sustenta a demanda por renda fixa estruturada, especialmente com a Selic projetada para 13,75% no fim de 2026. Os próximos dados de inflação e emprego dos EUA, além dos relatórios de inadimplência e perdas de FIPs e FIDCs, serão determinantes para definir a trajetória da política monetária e a alocação de capital.",
+    "acoes": "O cenário global de fechamento de 2026 é marcado por sinais de cautela, como o death cross no S&P 500 e a queda das bolsas americanas impulsionada pela alta dos rendimentos e do petróleo, o que reforça a pressão sobre ativos de risco. Enquanto isso, o foco no Brasil permanece na sustentação do payout elevado da Petrobras como principal vetor de valorização, mesmo com a volatilidade externa. A atenção deve se voltar para a definição do calendário de proventos da estatal e para os dados macroeconômicos dos EUA em janeiro de 2027, que definirão a trajetória da política monetária do Fed.",
+    "cripto": "A categoria apresenta uma tensão entre a pressão macroeconômica e regulatória, com o Bitcoin lutando para manter os US$ 50 mil sob o aperto monetário e a ameaça de conflito com o Irã, enquanto a atividade on-chain cai para o menor nível desde 2019, sugerindo que a recuperação de preço é impulsionada por especulação em bolsas e não por demanda orgânica. Paralelamente, surgem riscos operacionais e de segurança, como o alerta de US$ 500 milhões em risco em um protocolo de privacidade da Ethereum e a necessidade de infraestrutura de compensação para derivativos na Coinbase, além da iminência do prazo fiscal de 1º de janeiro para usuários na UE.",
+    "debentures": "A atenção deve se concentrar na tensão entre a deterioração da qualidade de crédito dos emissores, que corrói o prêmio de rendimento dos títulos flutuantes, e a percepção de maior qualidade nos ativos securitizados, que sustenta fluxos para a classe. Nesse cenário, os próximos relatórios de crédito corporativo, dados de inadimplência nos EUA e as decisões de política monetária do Fed são fundamentais para avaliar o impacto na taxa de referência, enquanto os relatórios de perdas de FIPs e FIDCs determinarão a resiliência dos spreads atrativos em um ambiente de Selic projetada para 13,75% no fim de 2026.",
+    "exterior": "A combinação da queda do petróleo e do ouro, impulsionada pela alta dos yields e do dólar, reforça a pressão sobre ativos de risco e commodities, alinhando-se com o recuo da Wall Street e a formação de uma death cross no S&P 500. O foco permanece na definição da trajetória da política monetária do Fed, que será influenciada pelos dados de inflação (CPI) e do relatório de emprego (Payroll) dos EUA em janeiro de 2027, além do impacto das tarifas sobre o cobre e possíveis retaliações comerciais.",
+    "imobiliario": ""
   },
-  "radar": "📊 Radar do Mercado · 31/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Health Services (+1,84% na média) · que mais caiu: Energy Minerals (-1,23%)\n• Ações líquidas da B3: média de +0,15% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,34%\n\n📈 Maiores altas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +13,33% (R$ 0,51)\n• MBRF3 (MARFRIG GLOBAL FOODS S.A.) +7,93% (R$ 20,01)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +6,56% (R$ 0,65)\n• BEEF3 (MINERVA S.A.) +4,70% (R$ 3,79)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +3,79% (R$ 7,94)\n• RAIZ44 (RAIZEN S.A.) +3,51% (R$ 0,21)\n• AZZA3 (AZZAS 2154 S.A.) +2,98% (R$ 14,52)\n• CASH3 (MÉLIUZ S.A.) +2,83% (R$ 3,63)\n• MGLU3 (MAGAZINE LUIZA S.A.) +2,60% (R$ 8,29)\n• RAPT4 (RANDONCORP S.A.) +2,42% (R$ 3,81)\n• MLAS3 (GRUPO MULTI S.A.) +2,35% (R$ 2,18)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) +1,92% (R$ 5,85)\n• SBFG3 (GRUPO SBF SA) +1,89% (R$ 3,78)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) +1,79% (R$ 2,84)\n• TFCO4 (TRACK &amp; FIELD CO S.A.) +1,69% (R$ 9,00)\n• RAIL3 (RUMO S.A.) +1,64% (R$ 16,07)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) +1,64% (R$ 58,95)\n• ENEV3 (ENEVA S.A) +1,43% (R$ 27,04)\n• KEPL3 (KEPLER WEBER S.A.) +1,40% (R$ 7,26)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +1,37% (R$ 1,48)\n📉 Maiores baixas — ações (top 20):\n• ABCB4 (BCO ABC BRASIL S.A.) -5,89% (R$ 22,13)\n• RAIZ55 (RAIZEN S.A.) -5,73% (R$ 0,11)\n• GFSA3 (GAFISA S.A.) -4,76% (R$ 0,20)\n• JSLG3 (JSL S.A.) -4,53% (R$ 5,69)\n• BRAV3 (BRAVA ENERGIA S.A.) -4,02% (R$ 10,75)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -3,57% (R$ 11,63)\n• LIGT3 (LIGHT S.A.) -3,42% (R$ 2,26)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -3,33% (R$ 2,61)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -2,79% (R$ 10,47)\n• VVEO3 (CM HOSPITALAR S.A.) -2,13% (R$ 0,46)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -2,10% (R$ 5,14)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,80% (R$ 1,64)\n• BMGB4 (BANCO BMG S.A.) -1,63% (R$ 4,82)\n• SHUL4 (SCHULZ S.A.) -1,56% (R$ 3,79)\n• VALE3 (VALE S.A.) -1,42% (R$ 54,06)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -1,30% (R$ 15,99)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -1,24% (R$ 21,47)\n• BRKM5 (BRASKEM S.A.) -1,22% (R$ 1,62)\n• ITUB3 (ITAU UNIBANCO HOLDING S.A.) -1,19% (R$ 44,00)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -1,19% (R$ 4,15)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• IBBP11 (FII IBBP) +25,65% (R$ 7,79)\n• ARTE11 (FII ARTE) +10,70% (R$ 6,00)\n• FNAM11 (FNAM11) +7,41% (R$ 0,00)\n• ALZC11 (FII ALIANZAC) +4,34% (R$ 6,73)\n• SNME11 (FII SNME) +3,76% (R$ 8,84)\n• VGHF11 (FII VALOR HE) +3,28% (R$ 4,09)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) +3,25% (R$ 6,68)\n• TGAR11 (FII TG ATIVO) +2,92% (R$ 30,31)\n• INHF11 (INTER HOLDING FINANCEIRA S.A.) +2,73% (R$ 9,40)\n• HIGH11 (NUIBOVHIGHBT) +1,93% (R$ 75,05)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -14,47% (R$ 0,00)\n• URPR11 (FII URCA REN — papel (high yield)) -11,32% (R$ 13,00)\n• TRXF11 (FII TRX REAL — renda urbana) -4,68% (R$ 44,97)\n• VINO11 (FII VINCI OF — tijolo: lajes) -3,79% (R$ 3,81)\n• MANA11 (FII MANATI) -3,06% (R$ 8,24)\n• MCRE11 (FII MAUA RE) -3,01% (R$ 6,45)\n• XPML11 (FII XP MALLS — tijolo: shoppings) -1,25% (R$ 91,20)\n• VIUR11 (FII VINCI IU) -1,24% (R$ 2,39)\n• SNEL11 (FII SUNO EL) -1,18% (R$ 6,70)\n• BTHF11 (FII BTHF) -1,14% (R$ 7,79)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,84%\n• Nasdaq (EUA): -0,83%\n• Dow Jones (EUA): -0,98%\n• Euro Stoxx 50 (Europa): +0,00%\n• Nikkei 225 (Japão): +0,50%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +1,78% (US$ 50,829)\n• Ethereum: +2,24% (US$ 1,630)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
+  "radar": "📊 Radar do Mercado · 31/12\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Health Services (+1,84% na média) · que mais caiu: Energy Minerals (-1,23%)\n• Ações líquidas da B3: média de +0,15% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,34%\n\n📈 Maiores altas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +13,33% (R$ 0,51)\n• MBRF3 (MARFRIG GLOBAL FOODS S.A.) +7,93% (R$ 20,01)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +6,56% (R$ 0,65)\n• BEEF3 (MINERVA S.A.) +4,70% (R$ 3,79)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +3,79% (R$ 7,94)\n• RAIZ44 (RAIZEN S.A.) +3,51% (R$ 0,21)\n• AZZA3 (AZZAS 2154 S.A.) +2,98% (R$ 14,52)\n• CASH3 (MÉLIUZ S.A.) +2,83% (R$ 3,63)\n• MGLU3 (MAGAZINE LUIZA S.A.) +2,60% (R$ 8,29)\n• RAPT4 (RANDONCORP S.A.) +2,42% (R$ 3,81)\n• MLAS3 (GRUPO MULTI S.A.) +2,35% (R$ 2,18)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) +1,92% (R$ 5,85)\n• SBFG3 (GRUPO SBF SA) +1,89% (R$ 3,78)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) +1,79% (R$ 2,84)\n• TFCO4 (TRACK &amp; FIELD CO S.A.) +1,69% (R$ 9,00)\n• RAIL3 (RUMO S.A.) +1,64% (R$ 16,07)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) +1,64% (R$ 58,95)\n• ENEV3 (ENEVA S.A) +1,43% (R$ 27,04)\n• KEPL3 (KEPLER WEBER S.A.) +1,40% (R$ 7,26)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +1,37% (R$ 1,48)\n📉 Maiores baixas — ações (top 20):\n• ABCB4 (BCO ABC BRASIL S.A.) -5,89% (R$ 22,13)\n• RAIZ55 (RAIZEN S.A.) -5,73% (R$ 0,11)\n• GFSA3 (GAFISA S.A.) -4,76% (R$ 0,20)\n• JSLG3 (JSL S.A.) -4,53% (R$ 5,69)\n• BRAV3 (BRAVA ENERGIA S.A.) -4,02% (R$ 10,75)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -3,57% (R$ 11,63)\n• LIGT3 (LIGHT S.A.) -3,42% (R$ 2,26)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -3,33% (R$ 2,61)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -2,79% (R$ 10,47)\n• VVEO3 (CM HOSPITALAR S.A.) -2,13% (R$ 0,46)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -2,10% (R$ 5,14)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,80% (R$ 1,64)\n• BMGB4 (BANCO BMG S.A.) -1,63% (R$ 4,82)\n• SHUL4 (SCHULZ S.A.) -1,56% (R$ 3,79)\n• VALE3 (VALE S.A.) -1,42% (R$ 54,06)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -1,30% (R$ 15,99)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -1,24% (R$ 21,47)\n• BRKM5 (BRASKEM S.A.) -1,22% (R$ 1,62)\n• ITUB3 (ITAU UNIBANCO HOLDING S.A.) -1,19% (R$ 44,00)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -1,19% (R$ 4,15)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• IBBP11 (FII IBBP) +25,65% (R$ 7,79)\n• ARTE11 (FII ARTE) +10,70% (R$ 6,00)\n• FNAM11 (FNAM11) +7,41% (R$ 0,00)\n• ALZC11 (FII ALIANZAC) +4,34% (R$ 6,73)\n• SNME11 (FII SNME) +3,76% (R$ 8,84)\n• VGHF11 (FII VALOR HE) +3,28% (R$ 4,09)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) +3,25% (R$ 6,68)\n• TGAR11 (FII TG ATIVO) +2,92% (R$ 30,31)\n• INHF11 (INTER HOLDING FINANCEIRA S.A.) +2,73% (R$ 9,40)\n• HIGH11 (NUIBOVHIGHBT) +1,93% (R$ 75,05)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -14,47% (R$ 0,00)\n• URPR11 (FII URCA REN — papel (high yield)) -11,32% (R$ 13,00)\n• TRXF11 (FII TRX REAL — renda urbana) -4,68% (R$ 44,97)\n• VINO11 (FII VINCI OF — tijolo: lajes) -3,79% (R$ 3,81)\n• MANA11 (FII MANATI) -3,06% (R$ 8,24)\n• MCRE11 (FII MAUA RE) -3,01% (R$ 6,45)\n• XPML11 (FII XP MALLS — tijolo: shoppings) -1,25% (R$ 91,20)\n• VIUR11 (FII VINCI IU) -1,24% (R$ 2,39)\n• SNEL11 (FII SUNO EL) -1,18% (R$ 6,70)\n• BTHF11 (FII BTHF) -1,14% (R$ 7,79)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -1,21%\n• Nasdaq (EUA): -1,40%\n• Dow Jones (EUA): -1,15%\n• Euro Stoxx 50 (Europa): -0,17%\n• Nikkei 225 (Japão): +0,50%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -1,89% (US$ 48,995)\n• Ethereum: -1,04% (US$ 1,578)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
 }
