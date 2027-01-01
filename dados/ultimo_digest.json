@@ -1,216 +1,222 @@
 {
-  "gerado_em": "2027-01-01T11:19:22.651386+00:00",
+  "gerado_em": "2027-01-01T19:02:13.991762+00:00",
   "itens": [
     {
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
+      "source": "Mercados – Últimas notícias",
+      "link": "https://www.moneytimes.com.br/indices-de-acoes-caem-pelo-quarto-dia-em-wall-street-e-encerram-ano-com-menores-ganhos-desde-2022-mazv/",
       "categorias": [
-        "cripto"
+        "acoes",
+        "exterior"
       ],
-      "resumo": "Líderes do setor de criptoativos definem 2027 como o ano da transição para a utilidade real, priorizando a adoção de stablecoins em pagamentos e a integração de ativos tokenizados com a infraestrutura financeira tradicional, em vez de focar apenas na emissão de novos tokens.",
-      "mecanismo": "A demanda por stablecoins como meio de pagamento transfronteiriço cresceu 78% em 2026, mesmo com a queda de 7,4% na capitalização de mercado, indicando que a utilidade prática está se desacoplando da especulação; simultaneamente, a aprovação de alívios regulatórios pela SEC para a conversão entre ativos tradicionais e tokenizados remove barreiras institucionais, permitindo que a liquidez dos mercados tradicionais flua para a infraestrutura blockchain, o que valida o uso de ativos digitais como colateral e meio de liquidação.",
-      "implicacao": "Com a maturação da infraestrutura de pagamentos e a entrada de grandes bolsas de valores no mercado de ativos tokenizados, o setor de infraestrutura blockchain e empresas de custódia digital tendem a se beneficiar, já que a demanda por soluções de liquidação e gestão de ciclo de vida de ativos (RWA) substitui a demanda puramente especulativa por tokens nativos.",
-      "risco": "A adoção pode estagnar se a integração com a infraestrutura financeira tradicional enfrentar atrasos regulatórios ou se a falta de liquidez ativa nos mercados tokenizados impedir que os ativos sejam usados efetivamente como colateral, mantendo-os como 'contas de corretagem com etapas extras'.",
-      "proximo_evento": "Implementação dos planos de negociação de ações tokenizadas pela Nasdaq e NYSE no primeiro semestre de 2027 e novos relatórios trimestrais da Chainalysis sobre fluxos de stablecoins.",
+      "resumo": "Os principais índices de Wall Street encerraram 2026 com seus piores desempenhos anuais desde 2022, pressionados por dúvidas sobre a sustentabilidade do investimento em IA e pelo aumento dos rendimentos dos títulos do Tesouro americano.",
+      "mecanismo": "A incerteza sobre os retornos do boom de IA e a elevação dos juros dos títulos de 10 anos nos EUA aumentaram o custo de capital e o desconto de fluxos futuros, o que penalizou especialmente as ações de tecnologia e forçou uma rotação de portfólio para ativos defensivos ou de valor, resultando em quedas consecutivas no final do ano.",
+      "implicacao": "Com a aversão ao risco elevada nos EUA e a pressão sobre múltiplos de crescimento, o setor de tecnologia global tende a enfrentar volatilidade, enquanto classes de ativos sensíveis a juros, como títulos longos, podem sofrer com a persistência de rendimentos elevados, favorecendo temporariamente setores de valor e defesas.",
+      "risco": "A tese de queda pode ser invalidada se os próximos relatórios de resultados demonstrarem que os investimentos em IA estão gerando lucros reais e escaláveis, o que justificaria a manutenção dos múltiplos elevados e reverteria a tendência de baixa.",
+      "proximo_evento": "A abertura dos mercados em 2 de janeiro de 2027 e a divulgação dos primeiros relatórios trimestrais das grandes empresas de tecnologia, que confirmarão se os gastos com infraestrutura de IA estão gerando os retornos esperados.",
       "key_numbers": [
-        "Fluxos transfronteiriços de stablecoins: +78%",
-        "Capitalização de mercado de stablecoins: -7,4%",
-        "Valor de mercado de ações tokenizadas: US$ 3,66 bilhões",
-        "Crescimento do mercado de ativos tokenizados: 5x"
+        "S&P 500: 7.266,93 pontos",
+        "Nasdaq Composite: 24.499,64 pontos",
+        "Dow Jones: 49.515,09 pontos",
+        "Queda anual Nvidia: -28%"
       ],
-      "sentiment": "up"
+      "sentiment": "down"
     },
     {
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "source": "Cointelegraph.com News",
-      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "categorias": [
         "cripto"
       ],
-      "resumo": "O desenvolvedor Matt Corallo defendeu a manutenção da curva secp256k1 como opção independente no protocolo Waystone, mesmo após um alerta de cinco agências dos EUA, incluindo a NSA, sobre vulnerabilidades em curvas elípticas de campo primo.",
-      "mecanismo": "O alerta governamental reforçou as preocupações de segurança sobre criptografia de 256 bits, mas não alterou a visão técnica de que a eficiência da secp256k1 justifica sua retenção como opção standalone no novo formato de endereço P2MR, permitindo que usuários escolham entre segurança máxima e eficiência, o que reduz a fricção para a adoção do upgrade.",
-      "implicacao": "A resolução técnica em favor de uma abordagem híbrida (eficiência + opção de segurança) tende a beneficiar a classe de ativos de infraestrutura de blockchain e desenvolvedores de carteiras, pois reduz a incerteza regulatória e técnica que travava a adoção de upgrades de segurança pós-quântica.",
-      "risco": "A pressão regulatória dos EUA pode escalar para exigir a remoção total da secp256k1, invalidando a proposta de Corallo e forçando uma migração mais abrupta e custosa para esquemas de assinatura mais pesados.",
-      "proximo_evento": "A decisão final da comunidade Bitcoin sobre a implementação do protocolo Waystone versus a proposta concorrente Hashstone, que oferece maior flexibilidade de assinatura.",
+      "resumo": "Os ETFs de Bitcoin à vista nos EUA registraram saídas líquidas de US$ 7,29 bilhões em 2026, o primeiro ano com saldo negativo desde o lançamento, enquanto o preço da criptomoeda caiu mais de 43% no período.",
+      "mecanismo": "A queda acentuada no preço do Bitcoin (acima de 43% em 2026) desencadeou uma onda de resgates recorde em novembro e dezembro, superando os fluxos de entrada dos primeiros dez meses e indicando que a aversão ao risco e a realização de perdas dominaram a decisão de investimento institucional e varejista, esgotando a liquidez dos fundos.",
+      "implicacao": "Com a saída massiva de capital dos ETFs e a projeção de um topo em 2027 entre US$ 74.000 e US$ 99.000, a classe de ativos cripto tende a permanecer volátil e em tendência de recuperação gradual, já que a demanda institucional só deve se reequilibrar após a confirmação de um fundo de mercado e a clareza sobre o ambiente de juros global.",
+      "risco": "A tese de recuperação pode ser invalidada se o Federal Reserve mantiver juros altos por mais tempo do que o esperado ou se surgirem falhas de segurança significativas na infraestrutura blockchain, prolongando o bear market além de 2028.",
+      "proximo_evento": "Decisões de política monetária do Federal Reserve e avanços técnicos na resistência do Bitcoin a ataques quânticos, fatores que a CryptoQuant aponta como determinantes para o pico de preço em 2027.",
       "key_numbers": [
-        "Agências EUA: 5",
-        "Curva Elíptica: secp256k1",
-        "Bits de Segurança: 256"
+        "Saídas líquidas 2026: US$ 7,29 bilhões",
+        "Queda do BTC em 2026: >43%",
+        "Preço final 2026: US$ 49.320",
+        "Projeção alta 2027: US$ 74.000 - US$ 99.000"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "source": "Cointelegraph.com News",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "categorias": [
+        "cripto"
+      ],
+      "resumo": "O Bitcoin iniciou 2027 abaixo da marca de US$ 50 mil após fechar 2026 com uma queda de 43,6%, refletindo a falha dos compradores em sustentar o ativo acima do nível psicológico de US$ 50 mil nas últimas horas do ano.",
+      "mecanismo": "A liquidação de US$ 182 milhões em posições longas e a resistência de liquidez vendedora acima de US$ 51.750 criaram um teto técnico imediato, enquanto a expectativa de novos aumentos de juros pelo Fed, somada às incertezas geopolíticas e à inflação brasileira projetada em 5,38% (acima do teto da meta), mantêm o custo de capital elevado e desestimulam a alocação em ativos de risco como criptomoedas.",
+      "implicacao": "Com a persistência de juros altos nos EUA e inflação brasileira acima do teto da meta (5,38%), a classe de ativos de criptomoedas tende a permanecer volátil e pressionada, já que o ambiente macroeconômico restritivo reduz a liquidez disponível para ativos especulativos e aumenta o prêmio de risco exigido pelos investidores.",
+      "risco": "Uma surpresa negativa nos dados de inflação ou emprego dos EUA em janeiro poderia forçar o Fed a adotar uma postura mais dovish do que o esperado, o que, combinado com uma resolução rápida das tensões geopolíticas, poderia reverter a pressão vendedora e provocar um rally técnico no Bitcoin.",
+      "proximo_evento": "Divulgação dos dados de emprego, atividade econômica e inflação dos EUA em janeiro, que segundo Mohamed El-Erian serão o primeiro teste macroeconômico decisivo para o mercado em 2027.",
+      "key_numbers": [
+        "Bitcoin (abertura 2027): US$ 49.300",
+        "Queda anual BTC (2026): 43,6%",
+        "Liquidações longas (24h): US$ 182 milhões",
+        "IPCA projetado (2027): 5,38%"
+      ],
+      "sentiment": "down"
+    },
+    {
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "source": "Stock Market News",
+      "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+      "categorias": [
+        "acoes",
+        "exterior"
+      ],
+      "resumo": "A Cisco Systems encerrou o ano de 2026 como a ação de melhor desempenho no índice Dow Jones 30, enquanto a Nike registrou o pior retorno entre os componentes do índice.",
+      "mecanismo": "O desempenho divergente reflete a rotação de capital do mercado em 2026 para setores de infraestrutura de tecnologia e redes, impulsionados pela demanda contínua por transformação digital e segurança cibernética, enquanto o setor de consumo discricionário (esportes/vestuário) enfrentou pressão por margens e demanda mais fraca, resultando em reprecificação negativa dos ativos da Nike.",
+      "implicacao": "Com a Selic projetada em 12,75% e o PIB em 0,6% para 2027, o cenário de juros altos e crescimento modesto tende a beneficiar o setor de tecnologia e infraestrutura, que possui maior previsibilidade de caixa e demanda estrutural, em detrimento do consumo discricionário, que é mais sensível ao poder de compra limitado do consumidor.",
+      "risco": "A tese pode ser invalidada se a Cisco enfrentar uma desaceleração brusca nos investimentos corporativos em TI ou se a Nike recuperar margens e demanda mais rapidamente do que o esperado, revertendo a tendência de rotação setorial.",
+      "proximo_evento": "Divulgação dos relatórios trimestrais (Q1 FY2027) da Cisco e da Nike, previstos para o primeiro trimestre de 2027, que confirmarão se a divergência de resultados operacionais sustenta a tese de rotação setorial.",
+      "key_numbers": [
+        "Selic (fim 2027): 12.75%",
+        "PIB (2027): 0.6%",
+        "IPCA (fim 2027): 5.3818%",
+        "Câmbio R$/US$ (fim 2027): 5.55"
       ],
       "sentiment": "neutral"
     },
     {
-      "title": "China vows countermeasures over US law banning Chinese cars",
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
       "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+      "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
       "categorias": [
+        "acoes",
         "exterior"
       ],
-      "resumo": "A China anunciou que implementará medidas retaliatórias em resposta à legislação dos Estados Unidos que proíbe a importação de veículos chineses.",
-      "mecanismo": "A imposição de barreiras comerciais diretas aos automóveis chineses nos EUA força Pequim a adotar contramedidas, o que tende a elevar a tensão geopolítica e o custo de transação entre as duas maiores economias do mundo, aumentando a aversão ao risco global e pressionando ativos de risco em detrimento de refúgios.",
-      "implicacao": "Com o aumento da incerteza comercial e a potencial escalada de tarifas, o setor de commodities e exportadores brasileiros podem enfrentar volatilidade, enquanto ativos de defesa (como ouro e dólar) tendem a se valorizar, já que o capital busca proteção contra a deterioração do ambiente macroeconômico global.",
-      "risco": "A escalada pode ser contida por negociações diplomáticas rápidas ou se as contramedidas chinesas forem simbólicas e não impactarem significativamente o fluxo de comércio global, minimizando o impacto nos mercados.",
-      "proximo_evento": "Divulgação oficial da lista de produtos e setores chineses que serão alvo das tarifas ou restrições retaliatórias anunciadas por Pequim.",
+      "resumo": "A Moderna consolidou-se como a ação de melhor desempenho no índice S&P 500 ao longo de 2026, enquanto a Fair Isaac liderou as perdas no mesmo período.",
+      "mecanismo": "O desempenho divergente reflete a rotação de capital do mercado em 2026, onde o setor de biotecnologia e vacinas (representado pela Moderna) capturou fluxos de alta convicção, enquanto empresas de software corporativo (como a Fair Isaac) enfrentaram pressão de reprecificação, possivelmente devido a ajustes de múltiplos ou mudanças na demanda por soluções de gestão de risco e crédito.",
+      "implicacao": "Com a biotecnologia demonstrando resiliência e liderança de retorno, o setor tende a atrair mais alocação de carteiras de crescimento, enquanto o setor de software corporativo pode continuar sob pressão de valuation até que haja sinais claros de aceleração de receita ou corte de custos.",
+      "risco": "A liderança da Moderna pode ser revertida se houver rejeição regulatória de novas vacinas ou se o mercado girar para setores de valor e dividendos, penalizando ativos de alta volatilidade e crescimento.",
+      "proximo_evento": "Divulgação dos relatórios trimestrais das empresas líderes do S&P 500 no primeiro trimestre de 2027, que confirmarão se a tese de crescimento da Moderna se sustenta e se a Fair Isaac inicia uma recuperação.",
       "key_numbers": [
-        "Selic (fim do ano): 12.75%",
-        "IPCA (fim do ano): 5.3818%",
-        "Câmbio R$/US$ (fim do ano): 5.55",
-        "PIB (crescimento no ano): 0.6%"
+        "Ranking S&P 500 2026: Moderna 1ª",
+        "Ranking S&P 500 2026: Fair Isaac última"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "The Fed Minutes Buried The Real Warning For High-Yield Investors",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981353-fed-minutes-buried-real-warning-for-high-yield-investors?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa",
+        "debentures"
+      ],
+      "resumo": "Os minutos da última reunião do Fed contêm alertas internos sobre a sustentabilidade da política monetária atual, o que pode impactar negativamente a percepção de risco em ativos de alta rentabilidade.",
+      "mecanismo": "A divulgação de preocupações internas do Fed sobre a eficácia ou os custos da política atual sugere uma possível mudança de tom ou ação futura, o que tende a aumentar a aversão ao risco global e pressionar os spreads de crédito de empresas de alta alavancagem, independentemente da direção imediata dos juros nominais.",
+      "implicacao": "Com a sinalização de cautela ou risco sistêmico vinda do Fed, a classe de ativos de crédito de alta rentabilidade (high-yield) tende a sofrer compressão de preços e alargamento de spreads, já que investidores exigem prêmio de risco maior para manter exposição a devedores mais vulneráveis.",
+      "risco": "O mercado pode interpretar os minutos como 'hawkish' apenas no curto prazo, mas se os dados macroeconômicos subsequentes mostrarem resiliência forte, o impacto negativo nos spreads pode ser temporário e rapidamente revertido.",
+      "proximo_evento": "Próxima reunião do FOMC e a divulgação dos dados de inflação (CPI/PCE) e mercado de trabalho dos EUA.",
+      "key_numbers": [
+        "Selic (fim 2027): 12.75%",
+        "IPCA (fim 2027): 5.3818%",
+        "PIB (2027): 0.6%",
+        "Câmbio R$/US$ (fim 2027): 5.55"
       ],
       "sentiment": "down"
     },
     {
-      "title": "China court declares Evergrande’s main property unit bankrupt",
-      "source": "Stock Market News",
-      "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+      "title": "The High-Yield Bloodbath Is Creating Some Bargains",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981436-high-yield-bloodbath-creating-some-bargains?source=feed_all_articles",
+      "categorias": [
+        "renda_fixa",
+        "debentures"
+      ],
+      "resumo": "O setor de papéis de alta rentabilidade, especialmente REITs hipotecários e BDCs, sofreu fortes quedas de preço em 2026, criando oportunidades de compra com valuations atrativos para investidores de curto e médio prazo.",
+      "mecanismo": "A queda nas cotações dos ativos de alta rentabilidade reduziu as relações preço/valor patrimonial (P/BV), tornando-os mais baratos em termos relativos; simultaneamente, a dinâmica de taxas de juros nos EUA impactou o valor dos ativos subjacentes (MBS) e dos hedge, gerando uma janela de oportunidade onde o desconto de mercado supera o risco de crédito, atraindo capital para busca de rendimento.",
+      "implicacao": "Com a Selic projetada em 12,75% e o IPCA em 5,38% para 2027, o ambiente de juros elevados no Brasil tende a manter a atratividade de ativos de renda fixa local, mas a queda nos preços de ativos de alta rentabilidade nos EUA sugere que investidores globais estão recalibrando seus portfólios para capturar yields mais altos em ativos que foram penalizados excessivamente, beneficiando o setor de crédito privado e REITs hipotecários.",
+      "risco": "A tese de barganha pode ser invalidada se houver um aumento inesperado nos spreads de crédito ou uma deterioração na qualidade dos ativos subjacentes (como inadimplência em hipotecas), o que levaria a novas quedas de preço apesar dos yields elevados.",
+      "proximo_evento": "O reset do cupom das ações preferenciais da Ellington Financial (EFC-B) previsto para 30 de janeiro de 2027, que deve resultar em um aumento substancial na taxa de dividendos.",
+      "key_numbers": [
+        "Selic (fim 2027): 12.75%",
+        "IPCA (fim 2027): 5.38%",
+        "Preço EFC-B: $24.68",
+        "Preço EFC-C: $23.94"
+      ],
+      "sentiment": "up"
+    },
+    {
+      "title": "VICI Properties: I Came; I Saw; I Doubled Down",
+      "source": "All Articles on Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4981416-vici-properties-i-came-i-saw-i-doubled-down?source=feed_all_articles",
       "categorias": [
         "imobiliario"
       ],
-      "resumo": "Um tribunal chinês decretou a falência da principal unidade de imóveis da Evergrande, consolidando o colapso financeiro do grupo e iniciando o processo formal de liquidação ou reestruturação de suas dívidas.",
-      "mecanismo": "A declaração de falência remove a incerteza jurídica sobre o status da empresa, mas sinaliza que a recuperação do setor imobiliário chinês será lenta e dolorosa, pois a liquidação de ativos pode pressionar os preços de imóveis e reduzir a confiança dos consumidores, impactando negativamente o crescimento econômico global e a demanda por commodities, o que pode influenciar a trajetória do PIB projetado em 0.6% no Focus.",
-      "implicacao": "Com o aumento do risco sistêmico no setor imobiliário chinês, ativos de risco global e commodities tendem a sofrer pressão, enquanto o dólar e ativos refúgio podem se beneficiar, já que a incerteza sobre a economia chinesa reduz o apetite por risco nos mercados emergentes.",
-      "risco": "O governo chinês pode intervir com medidas de estímulo agressivas ou garantias de crédito para evitar um contágio sistêmico mais amplo, o que mitigaria o impacto negativo nos mercados globais.",
-      "proximo_evento": "Divulgação do plano de reestruturação ou liquidação detalhado pela administração judicial e possíveis anúncios de novos calotes ou renegociações de dívida por outros desenvolvedores chineses.",
+      "resumo": "Um analista de mercado reforça sua posição em uma grande empresa de REITs de entretenimento, argumentando que a combinação de dividendos elevados e múltiplos descontados oferece uma margem de segurança atrativa, apesar das pressões de rentabilidade enfrentadas por seus principais inquilinos.",
+      "mecanismo": "A tese de valorização baseia-se na discrepância entre o múltiplo atual de preço sobre AFFO (9,5x) e a média histórica (15,3x), sugerindo que o mercado está precificando excessivamente o risco de inadimplência dos inquilinos; contudo, a estrutura de dívida majoritariamente não garantida (83%) e o payout conservador (74%) criam um colchão de proteção que sustenta a tese de que a empresa pode absorver concessões de aluguel sem comprometer a solidez do balanço, o que tende a reprecificar o ativo para cima se a confiança for restaurada.",
+      "implicacao": "Em um cenário de juros elevados e incerteza sobre a demanda de lazer, o setor de REITs de entretenimento tende a ser visto como uma alternativa defensiva de renda, já que a qualidade do balanço e a diversificação de inquilinos podem mitigar o risco de crédito em comparação com ativos mais alavancados ou cíclicos.",
+      "risco": "A tese pode ser invalidada se as operadoras de cassinos enfrentarem uma deterioração severa e prolongada da rentabilidade, forçando concessões de aluguel que superem a capacidade de absorção do balanço da VICI, o que levaria a um corte de dividendos ou a uma reprecificação negativa mais acentuada do múltiplo.",
+      "proximo_evento": "Divulgação dos resultados trimestrais das principais operadoras de cassinos (Caesars e MGM) e da própria VICI Properties, para verificar a materialização das pressões de rentabilidade e a cobertura de aluguéis.",
       "key_numbers": [
-        "PIB (crescimento no ano): 0.6%",
-        "IPCA (fim do ano): 5.3818%",
-        "Selic (fim do ano): 12.75%",
-        "Câmbio, R$/US$ (fim do ano): 5.55%"
+        "Yield: 7.8%",
+        "P/AFFO atual: 9.5x",
+        "P/AFFO histórico: 15.3x",
+        "Dívida não garantida: 83%"
       ],
-      "sentiment": "down"
+      "sentiment": "up"
     },
     {
-      "title": "Treasury Yields Snapshot: December 31, 2026",
+      "title": "Buy Preferreds/Fixed Income Now Or Wait? The Answer: Depends",
       "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981422-treasury-yields-snapshot-december-31-2026?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4980681-buy-preferreds-fixed-income-now-or-wait-the-answer-depends?source=feed_all_articles",
       "categorias": [
         "renda_fixa"
       ],
-      "resumo": "Os rendimentos dos Treasuries de 10 anos encerraram 2026 em 5,21%, o primeiro fechamento anual acima de 5% desde 2001, enquanto a curva de juros permaneceu em um regime de alta histórica.",
-      "mecanismo": "O fechamento do yield de 10 anos em 5,21% e a elevação do papel de 2 anos para seus maiores níveis desde abril de 2024 indicam que o mercado está precificando uma política monetária dos EUA mais restritiva por mais tempo, o que aumenta o custo de capital global e tende a pressionar a valorização de ativos de risco, especialmente em um contexto onde a Selic projetada para o fim de 2027 é de 12,75%.",
-      "implicacao": "Com os juros reais globais elevados e a Selic mantida em patamar alto (12,75%), a classe de ativos de renda fixa de curto prazo tende a se beneficiar da captura de yield, enquanto ações de setores sensíveis a juros, como tecnologia e imobiliário, enfrentam pressão de valuation devido ao aumento do custo de desconto.",
-      "risco": "A tese de juros altos pode ser invalidada se o mercado americano entrar em recessão mais cedo que o esperado, forçando o Fed a cortar juros abruptamente e invertendo a dinâmica de fluxo de capitais para o Brasil.",
-      "proximo_evento": "Próxima divulgação dos dados de inflação (CPI) e reunião do Federal Reserve em janeiro de 2027, que definirão a trajetória futura dos juros americanos.",
+      "resumo": "A análise sugere que a decisão de investir em preferreds ou renda fixa agora ou aguardar depende de variáveis específicas de mercado, não havendo uma resposta única para todos os cenários.",
+      "mecanismo": "Com a Selic projetada em 12,75% e o IPCA em 5,38% para o fim de 2027, o spread entre a taxa nominal e a inflação permanece relevante, mas a decisão de entrada depende da avaliação do custo de oportunidade versus o yield atual dos ativos, já que a curva de juros e a percepção de risco variam conforme o horizonte do investidor.",
+      "implicacao": "Em um cenário de juros altos e inflação persistente, a classe de ativos de renda fixa e preferreds tende a atrair capital em busca de proteção real, desde que o yield oferecido compense o risco de crédito e a liquidez, enquanto a espera pode ser justificada se houver expectativa de queda rápida nos juros que aumente o preço dos títulos.",
+      "risco": "O raciocínio pode ser invalidado se a inflação acelerar além das projeções do Focus, forçando o Banco Central a manter ou elevar a Selic, o que pressionaria os preços dos títulos de renda fixa e reduziria o apelo dos preferreds.",
+      "proximo_evento": "Próxima reunião do Copom e divulgação dos dados de inflação (IPCA) que podem ajustar as expectativas de corte ou manutenção da taxa Selic.",
       "key_numbers": [
-        "Yield 10 anos (EUA): 5,21%",
-        "Yield 2 anos (EUA): 4,98%",
-        "Selic (fim 2027): 12,75%",
-        "IPCA (fim 2027): 5,38%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21% - Makes For A Peculiar Setup For 2027",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981410-long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-percent-10-year-to-5-21-percent-makes-for-peculiar-setup-for-2027?source=feed_all_articles",
-      "categorias": [
-        "renda_fixa",
-        "exterior"
-      ],
-      "resumo": "Os rendimentos dos títulos do Tesouro dos EUA de longo prazo registraram alta significativa, com o papel de 20 anos atingindo 5,62% e o de 10 anos chegando a 5,21%, criando um cenário de juros elevados para o início de 2027.",
-      "mecanismo": "O aumento nos yields de longo prazo indica que o mercado está precificando uma persistência maior da inflação ou uma política monetária mais restritiva nos EUA por mais tempo, o que eleva o custo de capital global e tende a pressionar os fluxos de capital para fora de mercados emergentes, como o Brasil, impactando negativamente o câmbio e os juros locais.",
-      "implicacao": "Com a elevação dos juros globais, a classe de ativos de renda variável brasileira tende a sofrer pressão de saída de capital estrangeiro, enquanto o setor de exportadores pode se beneficiar indiretamente se o dólar se valorizar em relação ao real, embora o custo de financiamento interno permaneça elevado conforme a mediana do Focus de 12,75% para a Selic.",
-      "risco": "A tese de pressão sobre o mercado brasileiro pode ser invalidada se os próximos dados econômicos dos EUA mostrarem uma desaceleração brusca da atividade, forçando o Fed a antecipar cortes de juros e revertendo a alta nos yields.",
-      "proximo_evento": "Próxima divulgação dos dados de inflação (CPI) e emprego (Payroll) dos Estados Unidos, que podem confirmar ou reverter a tendência de alta nos juros de longo prazo.",
-      "key_numbers": [
-        "Yield 20 anos EUA: 5.62%",
-        "Yield 10 anos EUA: 5.21%",
-        "Selic (Focus 2027): 12.75%",
-        "IPCA (Focus 2027): 5.38%"
-      ],
-      "sentiment": "down"
-    },
-    {
-      "title": "The Russell 1,000's Biggest Winners And Losers Of 2026",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981408-russell-1000-biggest-winners-losers-of-2026?source=feed_all_articles",
-      "categorias": [
-        "acoes",
-        "exterior"
-      ],
-      "resumo": "O encerramento de 2026 no mercado americano revelou uma forte divergência setorial, com biotecnologia liderando os ganhos e tecnologia e criptoativos acumulando as maiores perdas no índice Russell 1.000.",
-      "mecanismo": "A rotação de capital saiu de setores de alta volatilidade e dependência de narrativa (como criptoativos e parte da tecnologia) para ativos com catalisadores biotecnológicos concretos, refletindo uma mudança no apetite a risco dos investidores institucionais no fechamento do ano.",
-      "implicacao": "Com a Selic projetada em 12,75% e o PIB em 0,6% no Brasil, o cenário local sugere cautela com ativos de crescimento de alta volatilidade, favorecendo setores defensivos ou com fluxo de caixa robusto, já que o custo de capital elevado penaliza múltiplos esticados.",
-      "risco": "A tese de rotação setorial pode ser invalidada se houver uma reversão abrupta no apetite a risco global ou se os resultados operacionais das biotecnologias não confirmarem a alta de 2026, levando a uma correção nas avaliações.",
-      "proximo_evento": "Divulgação dos relatórios trimestrais do primeiro trimestre de 2027 pelas empresas de tecnologia e biotecnologia, para verificar a sustentabilidade dos resultados operacionais.",
-      "key_numbers": [
-        "Selic (fim de 2027): 12,75%",
-        "PIB (2027): 0,6%",
-        "Ganho líder (MRNA): 781%",
-        "Perda líder (UWM/QS): -75%"
+        "Selic (fim 2027): 12.75%",
+        "IPCA (fim 2027): 5.38%",
+        "PIB (2027): 0.6%",
+        "Câmbio (fim 2027): 5.55 R$/US$"
       ],
       "sentiment": "neutral"
-    },
-    {
-      "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981404-tsmc-the-ai-boom-is-far-from-over-but-the-growth-premium-is-gone?source=feed_all_articles",
-      "categorias": [
-        "acoes",
-        "exterior"
-      ],
-      "resumo": "A TSMC recuou cerca de 30% desde o pico de outubro, negociando a um múltiplo de 15,4x os lucros estimados para 2027, o que sugere que o mercado está descontando o fim do prêmio de crescimento acelerado, embora a demanda por IA continue robusta.",
-      "mecanismo": "A queda no valuation ocorre porque o mercado está reprecificando o risco de concentração geográfica em Taiwan e o impacto dos altos investimentos em capital (capex) para fábricas no exterior, que pressionam as margens de curto prazo, mesmo com a expectativa de crescimento de receita sustentada pela diversificação em nós avançados e empacotamento de chips.",
-      "implicacao": "Com a normalização dos múltiplos de valuation no setor de semicondutores, a classe de ativos de tecnologia tende a ver uma rotação de capital para empresas com maior visibilidade de fluxo de caixa livre e menor exposição a riscos geopolíticos extremos, já que o prêmio de crescimento agressivo está sendo removido do preço.",
-      "risco": "O raciocínio de valorização pode ser invalidado se a demanda por infraestrutura de IA sofrer uma desaceleração brusca ou se as tensões geopolíticas na região do Estreito de Taiwan escalarem para um conflito que interrompa a cadeia de suprimentos, tornando o desconto de risco atual insuficiente.",
-      "proximo_evento": "Divulgação dos resultados financeiros trimestrais da TSMC e a apresentação do outlook para 2027, que devem esclarecer se o crescimento de receita justifica o aumento contínuo dos investimentos em capacidade produtiva.",
-      "key_numbers": [
-        "Preço atual: $341",
-        "Valor justo ajustado: $380",
-        "Múltiplo P/L 2027: 15.4x",
-        "Queda desde o pico: 30%"
-      ],
-      "sentiment": "neutral"
-    },
-    {
-      "title": "2027: Why I'm Doubling Down On REITs",
-      "source": "All Articles on Seeking Alpha",
-      "link": "https://seekingalpha.com/article/4981403-2027-why-im-doubling-down-on-reits?source=feed_all_articles",
-      "categorias": [
-        "acoes",
-        "imobiliario"
-      ],
-      "resumo": "Um investidor destaca a tese de que os REITs (fundos imobiliários) devem se beneficiar do cenário de 2027, justificando o aumento de sua exposição a essa classe de ativos.",
-      "mecanismo": "A tese de 'dobrar a aposta' em REITs geralmente se apoia na expectativa de que a normalização ou queda dos juros reais aumente a atratividade de dividendos e reduza o custo de capital para o setor imobiliário; no contexto brasileiro, com a Selic projetada em 12,75% e IPCA em 5,38%, a taxa real permanece elevada, o que historicamente pressiona os múltiplos, mas a tese do autor sugere que o mercado já precifica esse risco ou que há uma divergência de valorização específica para 2027.",
-      "implicacao": "Se a tese de que REITs estão subvalorizados frente ao fluxo de caixa se confirmar, a classe de ativos imobiliária tende a superar o mercado acionário geral, pois investidores buscam proteção inflacionária e renda fixa variável em um ambiente de juros altos, desde que a atividade econômica (PIB projetado em 0,6%) não entre em recessão profunda que comprometa a ocupação dos imóveis.",
-      "risco": "O principal risco é a persistência de juros reais mais altos do que o esperado ou uma desaceleração econômica mais acentuada que a projeção de 0,6% do PIB, o que poderia reduzir a demanda por imóveis e pressionar os preços dos ativos, invalidando a tese de valorização.",
-      "proximo_evento": "Próxima divulgação do IPCA e decisão de política monetária do Fed (nos EUA, dado o foco global de REITs) ou Copom (se a tese for focada em BRFs), para validar a trajetória dos juros reais.",
-      "key_numbers": [
-        "Selic (fim do ano): 12.75%",
-        "IPCA (fim do ano): 5.3818%",
-        "PIB (crescimento no ano): 0.6%",
-        "Câmbio R$/US$ (fim do ano): 5.55"
-      ],
-      "sentiment": "up"
     }
   ],
   "outras_noticias_por_categoria": {
-    "renda_fixa": [],
+    "renda_fixa": [
+      "Ares Capital apresenta um rendimento de 10,7% e o atual movimento de venda é comparado ao ocorrido em 2022.",
+      "A Fidelity agora oferece um ETF de CLOs com classificação de crédito AAA."
+    ],
     "acoes": [
-      "O artigo descreve a General Motors como uma empresa que fortalece sua nova identidade, sendo caracterizada como uma antiga empresa de metalurgia que se transformou em uma ação de alta tecnologia.",
-      "O texto afirma que a PNC Financial Services Group finalmente cresceu até atingir seu valuation, resultando em um upgrade de recomendação.",
-      "O artigo discute a estratégia de 'Make Year-End Rallies Great Again' (MYERGA) no contexto de ações."
+      "O artigo do Seeking Alpha discute os setores vencedores e perdedores do mercado em 2027.",
+      "O artigo do Seeking Alpha indica que a Microsoft está começando a mostrar o retorno do investimento em IA, resultando em uma atualização de avaliação.",
+      "O artigo do Seeking Alpha apresenta as três principais ações de software para o ano de 2027."
     ],
     "cripto": [
-      "Latvia está atraindo empresas polonesas que buscam licenças de criptomoedas em meio a um impasse regulatório do MiCA.",
-      "As carteiras do atacante do Bittensor estão ligadas a 19 incidentes, levantando a hipótese de se tratar de um hacker serial.",
-      "A NSA nomeou algoritmos criptográficos que estão em risco devido aos avanços na inteligência artificial."
+      "A dificuldade de mineração do Bitcoin registrou a primeira queda anual, enquanto a inteligência artificial remodela a indústria.",
+      "O aumento das taxas de juros contribuiu para que as maiores previsões do setor cripto falhassem em 2026.",
+      "A Relay suspendeu seus serviços no início de 2027 devido a um suposto exploit de US$ 11 milhões."
     ],
-    "debentures": [],
+    "debentures": [
+      "Ares Capital oferece um rendimento de 10,7% e o atual movimento de venda de seus ativos é comparado ao cenário observado em 2022."
+    ],
     "exterior": [
-      "O artigo de 1 de janeiro de 2027 aborda a relação entre a política e os mercados.",
-      "A General Motors fortalece sua nova identidade como uma empresa de alta tecnologia que antes era conhecida por trabalhar com metal."
+      "O artigo do Seeking Alpha discute os setores vencedores e perdedores esperados para o mercado de 2027.",
+      "Um artigo do Seeking Alpha indica que a Microsoft está começando a mostrar os retornos do investimento em IA, resultando em uma atualização de avaliação.",
+      "O Seeking Alpha apresenta uma seleção das três principais ações de software para o ano de 2027."
     ],
     "imobiliario": []
   },
   "de_olho_por_categoria": {
-    "renda_fixa": "O cenário atual é marcado pela elevação dos yields de longo prazo nos EUA, que precifica uma política monetária mais restritiva por mais tempo e pressiona o custo de capital global. Essa dinâmica tende a impactar negativamente o câmbio e os juros locais no Brasil, especialmente com a Selic projetada para 12,75% no fim de 2027. A atenção deve se concentrar na próxima divulgação dos dados de inflação (CPI) e emprego (Payroll) dos Estados Unidos, bem como na reunião do Federal Reserve em janeiro de 2027, que definirão a trajetória futura dos juros americanos.",
-    "acoes": "A categoria de renda variável apresenta uma dinâmica de reprecificação onde o mercado está ajustando múltiplos em setores como tecnologia e biotecnologia, buscando sustentabilidade nos resultados operacionais após a rotação de capital de 2026. Enquanto isso, o setor financeiro, exemplificado pela PNC, passa por uma fase de crescimento que justifica sua valoração atual, contrastando com a pressão sobre margens e capex observada em empresas de semicondutores. O foco permanece na validação de se os fundamentos operacionais e a normalização dos juros reais sustentam as teses de valorização para 2027.",
-    "cripto": "A categoria apresenta uma tensão entre a consolidação institucional e os riscos de segurança: enquanto a regulação europeia fragmenta o mercado de licenças e a infraestrutura de ativos tokenizados avança com a implementação de planos pela Nasdaq e NYSE no primeiro semestre de 2027, surgem alertas críticos sobre a vulnerabilidade de algoritmos criptográficos frente à IA e a persistência de ataques serializados em redes descentralizadas como a Bittensor. O foco deve permanecer na capacidade da infraestrutura blockchain de absorver a liquidez institucional sem comprometer a integridade dos protocolos de segurança, especialmente à medida que a comunidade Bitcoin decide entre as propostas Waystone e Hashstone.",
-    "debentures": "",
-    "exterior": "O cenário global permanece tenso devido à combinação de yields de longo prazo elevados nos EUA, que pressionam o custo de capital, e à escalada de contramedidas comerciais entre Estados Unidos e China, que aumenta a aversão ao risco. Nesse contexto, a rotação de capital para setores com catalisadores concretos, como biotecnologia, e a reprecificação de riscos geográficos em empresas de tecnologia, como a TSMC, indicam que o mercado está priorizando fundamentos operacionais sobre narrativas de crescimento acelerado.",
-    "imobiliario": "O cenário combina a tese de valorização de REITs apoiada na expectativa de queda dos juros reais, que contrasta com a Selic projetada em 12,75% e IPCA em 5,38%, com o impacto da falência da principal unidade da Evergrande na China, que sinaliza uma recuperação lenta do setor imobiliário local e possível pressão sobre commodities. Os próximos passos incluem a validação da trajetória dos juros reais por meio das divulgações do IPCA e das decisões de política monetária do Fed ou Copom, além do acompanhamento do plano de reestruturação ou liquidação detalhado pela administração judicial chinesa e de possíveis novos calotes de outros desenvolvedores."
+    "renda_fixa": "O cenário de renda fixa exige atenção à dinâmica entre a Selic projetada em 12,75% e o IPCA de 5,38%, que define o custo de oportunidade para novos aportes, enquanto a aversão ao risco global impulsionada pelas preocupações do Fed pressiona os spreads de crédito de alta alavancagem. Nesse contexto, a entrada em ativos como CLOs AAA e papéis de alta rentabilidade deve ser calibrada conforme a próxima reunião do Copom e a divulgação dos dados de inflação, que podem ajustar as expectativas de manutenção ou corte da taxa Selic.",
+    "acoes": "A atenção deve se concentrar na abertura dos mercados em 2 de janeiro de 2027 e na divulgação dos primeiros relatórios trimestrais das grandes empresas de tecnologia, que confirmarão se os gastos com infraestrutura de IA estão gerando os retornos esperados. Além disso, é crucial monitorar a sustentabilidade da rotação de capital para setores de infraestrutura e biotecnologia, observando se a divergência de resultados operacionais entre líderes como Cisco e Moderna se mantém frente à pressão sobre o consumo discricionário e o software corporativo.",
+    "cripto": "O mercado enfrenta um cenário de estresse onde a queda de 43% no preço do Bitcoin em 2026 e os saídas líquidas recorde de US$ 7,3 bilhões dos ETFs indicam uma forte aversão ao risco institucional. Enquanto a dificuldade de mineração cai pela primeira vez no ano e novos exploits de segurança, como o de US$ 11 milhões na Relay, surgem, a atenção deve se concentrar nos dados macroeconômicos dos EUA de janeiro e nas decisões do Federal Reserve, que, somados aos avanços na resistência a ataques quânticos, serão determinantes para o próximo pico de preço.",
+    "debentures": "O mercado de crédito privado e high-yield enfrenta uma dinâmica de aversão ao risco impulsionada por preocupações internas do Fed sobre a eficácia da política atual, o que tende a pressionar os spreads de empresas de alta alavancagem. Nesse contexto, a queda nas cotações está criando descontos significativos, como visto na comparação do sell-off da Ares Capital com 2022, enquanto eventos específicos, como o reset do cupom da Ellington Financial previsto para 30 de janeiro de 2027, podem gerar oportunidades pontuais de rendimento.",
+    "exterior": "A atenção do mercado deve se concentrar na abertura de 2 de janeiro de 2027 e na divulgação dos primeiros relatórios trimestrais das grandes empresas de tecnologia, que são cruciais para confirmar se os gastos com infraestrutura de IA estão gerando os retornos esperados após o encerramento de 2026 com os menores ganhos desde 2022. Essa validação é fundamental para sustentar a tese de rotação de capital observada em 2026, onde setores como biotecnologia (Moderna) e infraestrutura de redes (Cisco) se destacaram em detrimento de consumo discricionário (Nike) e software corporativo (Fair Isaac), definindo o cenário para os vencedores setoriais de 2027.",
+    "imobiliario": "A atenção deve se concentrar na divulgação dos resultados trimestrais das principais operadoras de cassinos (Caesars e MGM) e da própria VICI Properties, para verificar a materialização das pressões de rentabilidade e a cobertura de aluguéis. Esse evento é crucial para testar a tese de que a estrutura de dívida majoritariamente não garantida e o payout conservador da VICI permitem absorver concessões de aluguel sem comprometer a solidez do balanço, o que poderia reprecificar o ativo para cima."
   },
-  "radar": "📊 Radar do Mercado · 01/01\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Health Services (+1,84% na média) · que mais caiu: Energy Minerals (-1,23%)\n• Ações líquidas da B3: média de +0,15% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,34%\n\n📈 Maiores altas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +13,33% (R$ 0,51)\n• MBRF3 (MARFRIG GLOBAL FOODS S.A.) +7,93% (R$ 20,01)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +6,56% (R$ 0,65)\n• BEEF3 (MINERVA S.A.) +4,70% (R$ 3,79)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +3,79% (R$ 7,94)\n• RAIZ44 (RAIZEN S.A.) +3,51% (R$ 0,21)\n• AZZA3 (AZZAS 2154 S.A.) +2,98% (R$ 14,52)\n• CASH3 (MÉLIUZ S.A.) +2,83% (R$ 3,63)\n• MGLU3 (MAGAZINE LUIZA S.A.) +2,60% (R$ 8,29)\n• RAPT4 (RANDONCORP S.A.) +2,42% (R$ 3,81)\n• MLAS3 (GRUPO MULTI S.A.) +2,35% (R$ 2,18)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) +1,92% (R$ 5,85)\n• SBFG3 (GRUPO SBF SA) +1,89% (R$ 3,78)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) +1,79% (R$ 2,84)\n• TFCO4 (TRACK &amp; FIELD CO S.A.) +1,69% (R$ 9,00)\n• RAIL3 (RUMO S.A.) +1,64% (R$ 16,07)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) +1,64% (R$ 58,95)\n• ENEV3 (ENEVA S.A) +1,43% (R$ 27,04)\n• KEPL3 (KEPLER WEBER S.A.) +1,40% (R$ 7,26)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +1,37% (R$ 1,48)\n📉 Maiores baixas — ações (top 20):\n• ABCB4 (BCO ABC BRASIL S.A.) -5,89% (R$ 22,13)\n• RAIZ55 (RAIZEN S.A.) -5,73% (R$ 0,11)\n• GFSA3 (GAFISA S.A.) -4,76% (R$ 0,20)\n• JSLG3 (JSL S.A.) -4,53% (R$ 5,69)\n• BRAV3 (BRAVA ENERGIA S.A.) -4,02% (R$ 10,75)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -3,57% (R$ 11,63)\n• LIGT3 (LIGHT S.A.) -3,42% (R$ 2,26)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -3,33% (R$ 2,61)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -2,79% (R$ 10,47)\n• VVEO3 (CM HOSPITALAR S.A.) -2,13% (R$ 0,46)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -2,10% (R$ 5,14)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,80% (R$ 1,64)\n• BMGB4 (BANCO BMG S.A.) -1,63% (R$ 4,82)\n• SHUL4 (SCHULZ S.A.) -1,56% (R$ 3,79)\n• VALE3 (VALE S.A.) -1,42% (R$ 54,06)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -1,30% (R$ 15,99)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -1,24% (R$ 21,47)\n• BRKM5 (BRASKEM S.A.) -1,22% (R$ 1,62)\n• ITUB3 (ITAU UNIBANCO HOLDING S.A.) -1,19% (R$ 44,00)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -1,19% (R$ 4,15)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• IBBP11 (FII IBBP) +25,65% (R$ 7,79)\n• ARTE11 (FII ARTE) +10,70% (R$ 6,00)\n• FNAM11 (FNAM11) +7,41% (R$ 0,00)\n• ALZC11 (FII ALIANZAC) +4,34% (R$ 6,73)\n• SNME11 (FII SNME) +3,76% (R$ 8,84)\n• VGHF11 (FII VALOR HE) +3,28% (R$ 4,09)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) +3,25% (R$ 6,68)\n• TGAR11 (FII TG ATIVO) +2,92% (R$ 30,31)\n• INHF11 (INTER HOLDING FINANCEIRA S.A.) +2,73% (R$ 9,40)\n• HIGH11 (NUIBOVHIGHBT) +1,93% (R$ 75,05)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -14,47% (R$ 0,00)\n• URPR11 (FII URCA REN — papel (high yield)) -11,32% (R$ 13,00)\n• TRXF11 (FII TRX REAL — renda urbana) -4,68% (R$ 44,97)\n• VINO11 (FII VINCI OF — tijolo: lajes) -3,79% (R$ 3,81)\n• MANA11 (FII MANATI) -3,06% (R$ 8,24)\n• MCRE11 (FII MAUA RE) -3,01% (R$ 6,45)\n• XPML11 (FII XP MALLS — tijolo: shoppings) -1,25% (R$ 91,20)\n• VIUR11 (FII VINCI IU) -1,24% (R$ 2,39)\n• SNEL11 (FII SUNO EL) -1,18% (R$ 6,70)\n• BTHF11 (FII BTHF) -1,14% (R$ 7,79)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,90%\n• Nasdaq (EUA): -0,96%\n• Dow Jones (EUA): -0,88%\n• Euro Stoxx 50 (Europa): -0,17%\n• Nikkei 225 (Japão): +0,50%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: +0,50% (US$ 49,568)\n• Ethereum: +1,19% (US$ 1,617)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
+  "radar": "📊 Radar do Mercado · 01/01\nAções e FIIs: variação do fechamento do último pregão (a B3 ainda não abriu).\n\n📊 Resumo do dia:\n• Setor que mais subiu: Health Services (+1,84% na média) · que mais caiu: Energy Minerals (-1,23%)\n• Ações líquidas da B3: média de +0,15% no último pregão\n• Fundos listados (FII/Fiagro/FI-Infra): média de +0,34%\n\n📈 Maiores altas — ações (top 20):\n• ONCO3 (ONCOCLINICAS DO BRASIL SERVICO) +13,33% (R$ 0,51)\n• MBRF3 (MARFRIG GLOBAL FOODS S.A.) +7,93% (R$ 20,01)\n• AZEV4 (AZEVEDO E TRAVASSOS S.A.) +6,56% (R$ 0,65)\n• BEEF3 (MINERVA S.A.) +4,70% (R$ 3,79)\n• ALLD3 (ALLIED TECNOLOGIA S.A.) +3,79% (R$ 7,94)\n• RAIZ44 (RAIZEN S.A.) +3,51% (R$ 0,21)\n• AZZA3 (AZZAS 2154 S.A.) +2,98% (R$ 14,52)\n• CASH3 (MÉLIUZ S.A.) +2,83% (R$ 3,63)\n• MGLU3 (MAGAZINE LUIZA S.A.) +2,60% (R$ 8,29)\n• RAPT4 (RANDONCORP S.A.) +2,42% (R$ 3,81)\n• MLAS3 (GRUPO MULTI S.A.) +2,35% (R$ 2,18)\n• WIZC3 (WIZ CO PARTICIPAÇÕES E CORRETA) +1,92% (R$ 5,85)\n• SBFG3 (GRUPO SBF SA) +1,89% (R$ 3,78)\n• DASA3 (DIAGNOSTICOS DA AMERICA S.A.) +1,79% (R$ 2,84)\n• TFCO4 (TRACK &amp; FIELD CO S.A.) +1,69% (R$ 9,00)\n• RAIL3 (RUMO S.A.) +1,64% (R$ 16,07)\n• IRBR3 (IRB - BRASIL RESSEGUROS S.A.) +1,64% (R$ 58,95)\n• ENEV3 (ENEVA S.A) +1,43% (R$ 27,04)\n• KEPL3 (KEPLER WEBER S.A.) +1,40% (R$ 7,26)\n• HBRE3 (HBR REALTY EMPREENDIMENTOS IMO) +1,37% (R$ 1,48)\n📉 Maiores baixas — ações (top 20):\n• ABCB4 (BCO ABC BRASIL S.A.) -5,89% (R$ 22,13)\n• RAIZ55 (RAIZEN S.A.) -5,73% (R$ 0,11)\n• GFSA3 (GAFISA S.A.) -4,76% (R$ 0,20)\n• JSLG3 (JSL S.A.) -4,53% (R$ 5,69)\n• BRAV3 (BRAVA ENERGIA S.A.) -4,02% (R$ 10,75)\n• BRSR6 (BCO ESTADO DO RIO GRANDE DO SU) -3,57% (R$ 11,63)\n• LIGT3 (LIGHT S.A.) -3,42% (R$ 2,26)\n• EVEN3 (EVEN CONSTRUTORA E INCORPORADO) -3,33% (R$ 2,61)\n• GGPS3 (GPS PARTICIPACOES E EMPREENDIM) -2,79% (R$ 10,47)\n• VVEO3 (CM HOSPITALAR S.A.) -2,13% (R$ 0,46)\n• HAPV3 (HAPVIDA PARTICIPACOES E INVEST) -2,10% (R$ 5,14)\n• QUAL3 (QUALICORP CONSULTORIA E CORRET) -1,80% (R$ 1,64)\n• BMGB4 (BANCO BMG S.A.) -1,63% (R$ 4,82)\n• SHUL4 (SCHULZ S.A.) -1,56% (R$ 3,79)\n• VALE3 (VALE S.A.) -1,42% (R$ 54,06)\n• INTB3 (INTELBRAS S.A. IND DE TELEC EL) -1,30% (R$ 15,99)\n• PASS3 (COMPASS GAS E ENERGIA S.A.) -1,24% (R$ 21,47)\n• BRKM5 (BRASKEM S.A.) -1,22% (R$ 1,62)\n• ITUB3 (ITAU UNIBANCO HOLDING S.A.) -1,19% (R$ 44,00)\n• PCAR3 (CIA BRASILEIRA DE DISTRIBUICAO) -1,19% (R$ 4,15)\n\n📈 Maiores altas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• IBBP11 (FII IBBP) +25,65% (R$ 7,79)\n• ARTE11 (FII ARTE) +10,70% (R$ 6,00)\n• FNAM11 (FNAM11) +7,41% (R$ 0,00)\n• ALZC11 (FII ALIANZAC) +4,34% (R$ 6,73)\n• SNME11 (FII SNME) +3,76% (R$ 8,84)\n• VGHF11 (FII VALOR HE) +3,28% (R$ 4,09)\n• XPCA11 (XP CRÉDITO AGRÍCOLA-FUNDO DE I) +3,25% (R$ 6,68)\n• TGAR11 (FII TG ATIVO) +2,92% (R$ 30,31)\n• INHF11 (INTER HOLDING FINANCEIRA S.A.) +2,73% (R$ 9,40)\n• HIGH11 (NUIBOVHIGHBT) +1,93% (R$ 75,05)\n📉 Maiores baixas — fundos listados (FII/Fiagro/FI-Infra) (top 10):\n• FNOR11 (FNOR11) -14,47% (R$ 0,00)\n• URPR11 (FII URCA REN — papel (high yield)) -11,32% (R$ 13,00)\n• TRXF11 (FII TRX REAL — renda urbana) -4,68% (R$ 44,97)\n• VINO11 (FII VINCI OF — tijolo: lajes) -3,79% (R$ 3,81)\n• MANA11 (FII MANATI) -3,06% (R$ 8,24)\n• MCRE11 (FII MAUA RE) -3,01% (R$ 6,45)\n• XPML11 (FII XP MALLS — tijolo: shoppings) -1,25% (R$ 91,20)\n• VIUR11 (FII VINCI IU) -1,24% (R$ 2,39)\n• SNEL11 (FII SUNO EL) -1,18% (R$ 6,70)\n• BTHF11 (FII BTHF) -1,14% (R$ 7,79)\n\n🌎 Mundo (último fechamento):\n• S&P 500 (EUA): -0,90%\n• Nasdaq (EUA): -0,96%\n• Dow Jones (EUA): -0,88%\n• Euro Stoxx 50 (Europa): -0,17%\n• Nikkei 225 (Japão): +0,50%\n🪙 Cripto (últimas 24h de fechamento diário):\n• Bitcoin: -0,63% (US$ 49,012)\n• Ethereum: +1,00% (US$ 1,614)\n\n💰 Proventos da sua carteira:\n• HGLG11: último provento R$ 1,17/cota em 01/12 · DY 12m ~9,8%"
 }
